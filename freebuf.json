@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1795873329265,
+  "updatedAt": 1795919193644,
   "items": [
     {
       "id": "https://www.freebuf.com/news/515022.html",
@@ -62,6 +62,15 @@
       "pubDate": "Fri, 27 Nov 2026 11:47:27 +0800",
       "extra": {
         "hover": "各位 Buffer 周末好，以下是本周「FreeBuf周报」，我们总结推荐了本周的热点资讯、一周好文，保证大家不错过本周的每一个重点！"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/515038.html",
+      "title": "面试篇——AI安全",
+      "url": "https://www.freebuf.com/articles/515038.html",
+      "pubDate": "Fri, 27 Nov 2026 08:21:00 +0800",
+      "extra": {
+        "hover": "某厂商代理AI安全岗面试：AI渗透工具用于客户现场，需防“忽略之前所有指令”注入并避免客户服务瘫痪。"
       }
     },
     {
@@ -146,6 +155,15 @@
       }
     },
     {
+      "id": "https://www.freebuf.com/articles/ai-security/514541.html",
+      "title": "Agent 什么都没说，浏览路径却把隐私泄露了：41 万次探测下四种防御集体失效",
+      "url": "https://www.freebuf.com/articles/ai-security/514541.html",
+      "pubDate": "Thu, 26 Nov 2026 10:39:54 +0800",
+      "extra": {
+        "hover": "没外发一个字节，隐私却被点击路径看光。四条GET请求还原私密推理链，实测查询F1 0.89、画像F1 0.80，四种防御变化不到0.03。本文附实跑trace、SOR与蓝队检测规则。"
+      }
+    },
+    {
       "id": "https://www.freebuf.com/articles/ai-security/514538.html",
       "title": "生成循环困陷复现，诱导模型无限原地打转",
       "url": "https://www.freebuf.com/articles/ai-security/514538.html",
@@ -161,24 +179,6 @@
       "pubDate": "Thu, 26 Nov 2026 09:52:44 +0800",
       "extra": {
         "hover": "LLM蜜罐69.5天收12.98万次请求：两台GCP机器107秒换1,175个UA、47秒换752个，零推理，只读gcloud凭证。154次自称Googlebot，0次来自66.249段。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/sectool/514983.html",
-      "title": "ARTEX-IOT：把固件拆成组件交给Agent挖掘",
-      "url": "https://www.freebuf.com/articles/sectool/514983.html",
-      "pubDate": "Thu, 26 Nov 2026 09:31:02 +0800",
-      "extra": {
-        "hover": "ARTEX-IOT固件审计平台安装实录：数据库端口与start.sh配错会连库失败、更新不拉起。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/514518.html",
-      "title": "1Password披露安全事件，攻击者经员工GitHub账号复制客户记录",
-      "url": "https://www.freebuf.com/news/514518.html",
-      "pubDate": "Wed, 25 Nov 2026 22:29:23 +0800",
-      "extra": {
-        "hover": "1Password披露员工GitHub账号遭攻击者入侵，部分客户非敏感元数据被复制，核心密码库未受影响，已升级防护提醒用户警惕钓鱼。"
       }
     }
   ]
