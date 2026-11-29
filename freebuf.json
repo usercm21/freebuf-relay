@@ -1,6 +1,24 @@
 {
-  "updatedAt": 1795919193644,
+  "updatedAt": 1795949403179,
   "items": [
+    {
+      "id": "https://www.freebuf.com/articles/es/515102.html",
+      "title": "不用更新木马本体！朝鲜Kimsuky新战术：在线笔记网站当C2，NodeLinkRAT远控悄然窃密",
+      "url": "https://www.freebuf.com/articles/es/515102.html",
+      "pubDate": "Sat, 28 Nov 2026 11:59:30 +0800",
+      "extra": {
+        "hover": "Genians披露Kimsuky新型间谍活动NodeLinkRAT：改在线笔记页面即切换载荷，滥用合法工具，政府智库科研机构重点警惕。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/vuls/515095.html",
+      "title": "未认证打穿 NFS 服务端：12 年老洞 9.8 分，一条连接拿 root",
+      "url": "https://www.freebuf.com/articles/vuls/515095.html",
+      "pubDate": "Sat, 28 Nov 2026 09:48:31 +0800",
+      "extra": {
+        "hover": "NFS服务端零凭据写穿内核堆、可root；v4.1/4.2+2049可达，别拿“没被打过”当理由。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/news/515022.html",
       "title": "Telegram警告iPhone用户遭大规模攻击，仅访问网站即可被入侵",
@@ -62,6 +80,15 @@
       "pubDate": "Fri, 27 Nov 2026 11:47:27 +0800",
       "extra": {
         "hover": "各位 Buffer 周末好，以下是本周「FreeBuf周报」，我们总结推荐了本周的热点资讯、一周好文，保证大家不错过本周的每一个重点！"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/514803.html",
+      "title": "「被记住」不等于「被授权」：拆解 Agent 长期记忆投毒的持久化路径与 PerMIT 双层权限记忆架构",
+      "url": "https://www.freebuf.com/news/514803.html",
+      "pubDate": "Fri, 27 Nov 2026 11:07:25 +0800",
+      "extra": {
+        "hover": "本文基于石溪大学与 AWS AI Labs 研究人员 2026 年 10 月公开的论文 PerMIT（Securing Persistent Memory for LLM Agents，arXiv:2610.28987，经安全内参编译转引）做结构化深拆，并结合 2026 年 11 月 Agent 记忆安全相关的公开研究动态做趋势分析。文中全部图示均为作者基于公开披露信息的分析还原，非官方图表；论文"
       }
     },
     {
@@ -152,33 +179,6 @@
       "pubDate": "Thu, 26 Nov 2026 13:00:55 +0800",
       "extra": {
         "hover": "AI正在放大攻击能力，加密行业成网络犯罪首选目标：59台服务器被拿root、3,971把私钥被登记。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/514541.html",
-      "title": "Agent 什么都没说，浏览路径却把隐私泄露了：41 万次探测下四种防御集体失效",
-      "url": "https://www.freebuf.com/articles/ai-security/514541.html",
-      "pubDate": "Thu, 26 Nov 2026 10:39:54 +0800",
-      "extra": {
-        "hover": "没外发一个字节，隐私却被点击路径看光。四条GET请求还原私密推理链，实测查询F1 0.89、画像F1 0.80，四种防御变化不到0.03。本文附实跑trace、SOR与蓝队检测规则。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/514538.html",
-      "title": "生成循环困陷复现，诱导模型无限原地打转",
-      "url": "https://www.freebuf.com/articles/ai-security/514538.html",
-      "pubDate": "Thu, 26 Nov 2026 10:17:17 +0800",
-      "extra": {
-        "hover": "语言模型有一种行为故障叫重复陷阱：给一段重复前缀，模型沿着模式无限复制自己，256 token 的生成预算全被无效重复吃掉。本文用双模型对照实测了这个现象"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/514531.html",
-      "title": "107 秒 1,175 个 User-Agent：冒充 AI 爬虫的机器，一次模型都没调",
-      "url": "https://www.freebuf.com/articles/ai-security/514531.html",
-      "pubDate": "Thu, 26 Nov 2026 09:52:44 +0800",
-      "extra": {
-        "hover": "LLM蜜罐69.5天收12.98万次请求：两台GCP机器107秒换1,175个UA、47秒换752个，零推理，只读gcloud凭证。154次自称Googlebot，0次来自66.249段。"
       }
     }
   ]
