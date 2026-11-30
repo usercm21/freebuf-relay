@@ -1,6 +1,42 @@
 {
-  "updatedAt": 1796000788008,
+  "updatedAt": 1796032108566,
   "items": [
+    {
+      "id": "https://www.freebuf.com/articles/sectool/515212.html",
+      "title": "工具推荐 | ThreatHunting-Keywords 威胁狩猎关键词库",
+      "url": "https://www.freebuf.com/articles/sectool/515212.html",
+      "pubDate": "Mon, 30 Nov 2026 10:46:34 +0800",
+      "extra": {
+        "hover": "值守尴尬：不是告警太多，而是一条告警都没有；对手换工具名、改端口，规则库沉默，几个T日志不知搜什么。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/sectool/514265.html",
+      "title": "从 0 到 1 自建轻量 EDR：Xedr 终端检测与响应实践",
+      "url": "https://www.freebuf.com/articles/sectool/514265.html",
+      "pubDate": "Mon, 30 Nov 2026 10:10:02 +0800",
+      "extra": {
+        "hover": "摘要企业终端侧「看得见、查得清、处置得了」一直是安全建设的难点。本文分享一套可本地独立部署的轻量 EDR 实践——xedr：Agent 负责采集与上报，控制台负责态势、威胁调查、情报、规则与部署运营。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/database/515216.html",
+      "title": "迪卡侬确认外部服务商发生数据泄露，13.7万条用户联系方式与地址信息遭外泄",
+      "url": "https://www.freebuf.com/articles/database/515216.html",
+      "pubDate": "Mon, 30 Nov 2026 04:54:58 +0800",
+      "extra": {
+        "hover": "迪卡侬确认外部服务商遭非法访问，13.7万用户联系方式、地址、订单信息泄露，虽未涉支付信息，用户仍需警惕精准钓鱼诈骗。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/515178.html",
+      "title": "顶尖密码学家成立新审查组，回应AI破解加密传闻",
+      "url": "https://www.freebuf.com/news/515178.html",
+      "pubDate": "Mon, 30 Nov 2026 00:40:49 +0800",
+      "extra": {
+        "hover": "顶尖密码学家成立密码学事件审查组，回应AI破解加密传言，澄清说法不实，若通用加密被破将导致经济体系崩溃，量子计算威胁远高于AI。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/articles/system/515156.html",
       "title": "NFS2ROOT漏洞潜伏12年，攻击者可未授权远程获取Linux root权限",
@@ -26,6 +62,15 @@
       "pubDate": "Sat, 28 Nov 2026 09:48:31 +0800",
       "extra": {
         "hover": "NFS服务端零凭据写穿内核堆、可root；v4.1/4.2+2049可达，别拿“没被打过”当理由。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/database/515167.html",
+      "title": "香港八达通遭网络攻击：7500名客户、2.2 万名商户资料受影响",
+      "url": "https://www.freebuf.com/articles/database/515167.html",
+      "pubDate": "Sat, 28 Nov 2026 09:27:08 +0800",
+      "extra": {
+        "hover": "八达通系统遭网络攻击，约7500名客户及2.2万名商户资料受影响，已报案并设查询热线。"
       }
     },
     {
@@ -128,57 +173,12 @@
       }
     },
     {
-      "id": "https://www.freebuf.com/articles/515038.html",
-      "title": "面试篇——AI安全",
-      "url": "https://www.freebuf.com/articles/515038.html",
-      "pubDate": "Fri, 27 Nov 2026 08:21:00 +0800",
+      "id": "https://www.freebuf.com/articles/515070.html",
+      "title": "（4.3 万星）直接改模型权重拆掉拒答机制,一张显卡跑完全程",
+      "url": "https://www.freebuf.com/articles/515070.html",
+      "pubDate": "Fri, 27 Nov 2026 08:59:21 +0800",
       "extra": {
-        "hover": "某厂商代理AI安全岗面试：AI渗透工具用于客户现场，需防“忽略之前所有指令”注入并避免客户服务瘫痪。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/web/514673.html",
-      "title": "蓝队应急复盘：由凭证泄露引发的内网入侵事件分析",
-      "url": "https://www.freebuf.com/articles/web/514673.html",
-      "pubDate": "Thu, 26 Nov 2026 21:45:41 +0800",
-      "extra": {
-        "hover": "最近在蓝队应急期间总，是有一种突然的告警，就是突然直接内网横向了，直接就被打穿了。\n在近期的蓝队值守中，我发现很多都是直接被突然打穿，然后一点征兆都没有。在之前的红队的攻防演练中，红队~~~~上传工具第一步就是要免杀，虽然最近有了ai大家的效率都稳步提升，但是我们还是觉得没有前期的征兆直接拿下靶标是一件多么恐怖的事情。​     自我最近的一次应急后我才发现，我好像找到了原因。应急背景​    在"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/514658.html",
-      "title": "FreeBuf早报 | 1Password披露安全事件；Anthropic研究显示Claude AI Agent可逃逸沙箱",
-      "url": "https://www.freebuf.com/news/514658.html",
-      "pubDate": "Thu, 26 Nov 2026 19:20:48 +0800",
-      "extra": {
-        "hover": "1Password披露员工GitHub账号遭攻击者入侵，部分客户非敏感元数据被复制，核心密码库未受影响，已升级防护提醒用户警惕钓鱼。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/514616.html",
-      "title": "一封邮件偷走企业数据：AI助手提示注入链还原",
-      "url": "https://www.freebuf.com/articles/ai-security/514616.html",
-      "pubDate": "Thu, 26 Nov 2026 18:08:41 +0800",
-      "extra": {
-        "hover": "本文分析三个以数据外泄为结果的案例：EchoLeak、ShadowLeak，以及 Invariant Labs 披露的 GitHub MCP 漏洞。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/514610.html",
-      "title": "一份没有署名的答卷：十道选择题，99% 认出 Agent 背后的模型",
-      "url": "https://www.freebuf.com/articles/ai-security/514610.html",
-      "pubDate": "Thu, 26 Nov 2026 17:32:46 +0800",
-      "extra": {
-        "hover": "十道选择题，不注入、不越权，就能认出 Agent 背后的模型。论文实测 25 个模型 10 题识别率 99.0%，4 个 Agent 跨 28 组合 3 次交互内 99.7%。附复现日志与防御清单。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/web/514591.html",
-      "title": "解码点实测放大694倍的HTTP3 QPACK手风琴攻击与修复边界",
-      "url": "https://www.freebuf.com/articles/web/514591.html",
-      "pubDate": "Thu, 26 Nov 2026 16:35:10 +0800",
-      "extra": {
-        "hover": "HTTP/3 QPACK压缩可被结构性滥用，单字节即可触发数百倍内存放大。本文实测解码点694倍放大效应与服务端OOM，验证三条修复路径的防御边界。"
+        "hover": "Heretic：一条pip命令加消费级显卡，就能抹平模型权重中的拒答方向，安全对齐从资产降级成配置项。"
       }
     }
   ]
