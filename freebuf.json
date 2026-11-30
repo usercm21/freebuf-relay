@@ -1,6 +1,33 @@
 {
-  "updatedAt": 1796032108566,
+  "updatedAt": 1796079443306,
   "items": [
+    {
+      "id": "https://www.freebuf.com/news/515334.html",
+      "title": "网安周度回顾：1Password泄露、iPhone遇袭、Drupal漏洞遭利用，加密后门博弈升级",
+      "url": "https://www.freebuf.com/news/515334.html",
+      "pubDate": "Mon, 30 Nov 2026 20:46:38 +0800",
+      "extra": {
+        "hover": "网安周报：1Password泄露、iPhone遭大规模攻击、Drupal高危漏洞被利用，多起AI、供应链攻击频发，需警惕各类安全风险。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/515306.html",
+      "title": "RabbitMQ曝出严重权限绕过漏洞，攻击者可获取管理员权限读写消息",
+      "url": "https://www.freebuf.com/news/515306.html",
+      "pubDate": "Mon, 30 Nov 2026 15:58:38 +0800",
+      "extra": {
+        "hover": "RabbitMQ曝出CVSS9.1分严重OAuth2漏洞，攻击者无需登录即可获取管理员权限，读写删队列消息甚至中断业务，官方已发修复补丁，请及时升级排查。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/515304.html",
+      "title": "暗网兜售One-Click谷歌账号劫持工具，多款Windows 0Day在售",
+      "url": "https://www.freebuf.com/news/515304.html",
+      "pubDate": "Mon, 30 Nov 2026 14:35:16 +0800",
+      "extra": {
+        "hover": "暗网兜售一键劫持谷歌账号工具、多款Windows零日漏洞工具，企业需警惕相关攻击风险，及时排查账号与终端异常。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/articles/sectool/515212.html",
       "title": "工具推荐 | ThreatHunting-Keywords 威胁狩猎关键词库",
@@ -17,6 +44,15 @@
       "pubDate": "Mon, 30 Nov 2026 10:10:02 +0800",
       "extra": {
         "hover": "摘要企业终端侧「看得见、查得清、处置得了」一直是安全建设的难点。本文分享一套可本地独立部署的轻量 EDR 实践——xedr：Agent 负责采集与上报，控制台负责态势、威胁调查、情报、规则与部署运营。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/515227.html",
+      "title": "2026年11月开源网络安全工具精选，覆盖多类安全场景",
+      "url": "https://www.freebuf.com/news/515227.html",
+      "pubDate": "Mon, 30 Nov 2026 05:00:04 +0800",
+      "extra": {
+        "hover": "本文盘点2026年11月热门开源网络安全工具，覆盖测试、代理、AI安全、漏洞防御等场景，可帮助用户有效提升整体安全防护能力。"
       }
     },
     {
@@ -143,42 +179,6 @@
       "pubDate": "Fri, 27 Nov 2026 14:52:38 +0800",
       "extra": {
         "hover": "斯洛文尼亚一肉制品厂遭网络攻击，黑客锁定制冷系统权限、将冷冻舱设为100℃，所幸及时发现，避免了25万欧元损失，若逢周末后果不堪设想。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/513465.html",
-      "title": "企业AI安全管理建设实战：从攻击面认知到落地治理",
-      "url": "https://www.freebuf.com/articles/ai-security/513465.html",
-      "pubDate": "Fri, 27 Nov 2026 14:47:10 +0800",
-      "extra": {
-        "hover": "大模型进入核心业务，传统安全体系已罩不住语义层这个新攻击面。本文基于企业一线评估实践，给出提示注入防御、Agent 特权治理、RAG 检索权限过滤等五大风险域的落地对策与分期建设路线图。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/514812.html",
-      "title": "开源AI渗透测试框架Cairn频繁现身真实攻击；1Password披露安全事件 | FreeBuf周报",
-      "url": "https://www.freebuf.com/articles/514812.html",
-      "pubDate": "Fri, 27 Nov 2026 11:47:27 +0800",
-      "extra": {
-        "hover": "各位 Buffer 周末好，以下是本周「FreeBuf周报」，我们总结推荐了本周的热点资讯、一周好文，保证大家不错过本周的每一个重点！"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/514803.html",
-      "title": "「被记住」不等于「被授权」：拆解 Agent 长期记忆投毒的持久化路径与 PerMIT 双层权限记忆架构",
-      "url": "https://www.freebuf.com/news/514803.html",
-      "pubDate": "Fri, 27 Nov 2026 11:07:25 +0800",
-      "extra": {
-        "hover": "本文基于石溪大学与 AWS AI Labs 研究人员 2026 年 10 月公开的论文 PerMIT（Securing Persistent Memory for LLM Agents，arXiv:2610.28987，经安全内参编译转引）做结构化深拆，并结合 2026 年 11 月 Agent 记忆安全相关的公开研究动态做趋势分析。文中全部图示均为作者基于公开披露信息的分析还原，非官方图表；论文"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/515070.html",
-      "title": "（4.3 万星）直接改模型权重拆掉拒答机制,一张显卡跑完全程",
-      "url": "https://www.freebuf.com/articles/515070.html",
-      "pubDate": "Fri, 27 Nov 2026 08:59:21 +0800",
-      "extra": {
-        "hover": "Heretic：一条pip命令加消费级显卡，就能抹平模型权重中的拒答方向，安全对齐从资产降级成配置项。"
       }
     }
   ]
