@@ -1,6 +1,15 @@
 {
-  "updatedAt": 1795949403179,
+  "updatedAt": 1796000788008,
   "items": [
+    {
+      "id": "https://www.freebuf.com/articles/system/515156.html",
+      "title": "NFS2ROOT漏洞潜伏12年，攻击者可未授权远程获取Linux root权限",
+      "url": "https://www.freebuf.com/articles/system/515156.html",
+      "pubDate": "Sun, 29 Nov 2026 10:01:16 +0800",
+      "extra": {
+        "hover": "潜伏12年的Linux NFS高危漏洞可让攻击者无需任何凭据远程获取root权限，CVSS9.8分，官方已发补丁，用户需尽快升级修复。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/articles/es/515102.html",
       "title": "不用更新木马本体！朝鲜Kimsuky新战术：在线笔记网站当C2，NodeLinkRAT远控悄然窃密",
@@ -17,6 +26,15 @@
       "pubDate": "Sat, 28 Nov 2026 09:48:31 +0800",
       "extra": {
         "hover": "NFS服务端零凭据写穿内核堆、可root；v4.1/4.2+2049可达，别拿“没被打过”当理由。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/vuls/515077.html",
+      "title": "如何在 Google 挖到 9 万美元的远程代码执行漏洞",
+      "url": "https://www.freebuf.com/articles/vuls/515077.html",
+      "pubDate": "Sat, 28 Nov 2026 08:52:51 +0800",
+      "extra": {
+        "hover": "Session完整性已不存在：签名密钥就藏在它签名的对象里，公开密钥+pickle即未授权RCE。"
       }
     },
     {
@@ -47,12 +65,30 @@
       }
     },
     {
+      "id": "https://www.freebuf.com/news/514886.html",
+      "title": "FreeBuf早报 | 攻击者在野利用GeoServer两漏洞；瑞士首次确认AI Agent网络攻击",
+      "url": "https://www.freebuf.com/news/514886.html",
+      "pubDate": "Fri, 27 Nov 2026 17:23:51 +0800",
+      "extra": {
+        "hover": "GeoServer两漏洞正遭在野利用，可串联成未授权RCE链获取管理员权限，用户需尽快升级至官方修复版本。"
+      }
+    },
+    {
       "id": "https://www.freebuf.com/articles/vuls/514854.html",
       "title": "AI 编程助手被写成攻击者的免确认执行器，22 个投毒仓库和一份 3.75MB 的 setup.js",
       "url": "https://www.freebuf.com/articles/vuls/514854.html",
       "pubDate": "Fri, 27 Nov 2026 15:28:22 +0800",
       "extra": {
         "hover": "这篇把两条路径、四层外壳和三条传播通道一次讲清，末尾附了能照着跑的排查命令。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/vuls/514852.html",
+      "title": "CVE-2026-133968 默认关认证的 MONAI Label 被自主 AI Agent 用 11 分钟打穿到 root",
+      "url": "https://www.freebuf.com/articles/vuls/514852.html",
+      "pubDate": "Fri, 27 Nov 2026 15:26:09 +0800",
+      "extra": {
+        "hover": "本篇导览：① 开箱默认关认证，标注员权限就能打到洞 ② 一个 image 查询参数如何拼出 datastore 之外的路径 ③ 自主 AI Agent 11 分钟从接口测绘走到任意文件写 ④ site"
       }
     },
     {
@@ -143,42 +179,6 @@
       "pubDate": "Thu, 26 Nov 2026 16:35:10 +0800",
       "extra": {
         "hover": "HTTP/3 QPACK压缩可被结构性滥用，单字节即可触发数百倍内存放大。本文实测解码点694倍放大效应与服务端OOM，验证三条修复路径的防御边界。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/514582.html",
-      "title": "MCP 客户端校验了版本和能力，唯独没管服务端往上下文里写什么",
-      "url": "https://www.freebuf.com/articles/ai-security/514582.html",
-      "pubDate": "Thu, 26 Nov 2026 16:14:11 +0800",
-      "extra": {
-        "hover": "同一段 MCP 握手，客户端校验版本、能力、字段类型，唯独不校验内容：5 万字符的工具描述和 46 个不可见字符原样进提示词，远端 55 个服务端里，4 个连不存在的版本都照收。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/vuls/514581.html",
-      "title": "PHP2Shell双漏洞深度复盘——从补丁diff到PHP-FPM内存破坏实测",
-      "url": "https://www.freebuf.com/articles/vuls/514581.html",
-      "pubDate": "Thu, 26 Nov 2026 16:13:02 +0800",
-      "extra": {
-        "hover": "PHP2Shell双CVE补丁发布即遭在野利用。本文从源码diff拆解OOM修复模型，实测PHP-FPM场景内存破坏链路，厘清SAPI差异与防御检测要点。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/web/514567.html",
-      "title": "当兑换码竞态遇上 HTTP3 单连接多路复用",
-      "url": "https://www.freebuf.com/articles/web/514567.html",
-      "pubDate": "Thu, 26 Nov 2026 15:14:08 +0800",
-      "extra": {
-        "hover": "同一份兑换码竞态逻辑，HTTP/3单连接多路复用让30个请求毫秒级齐射，仅凭单个UDP套接字即可搬空全部库存。本文实测传输层差异，给出防御调整建议。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/514693.html",
-      "title": "不用0day，也能搬空加密机构：百个AI Agent昼夜攻击实录",
-      "url": "https://www.freebuf.com/articles/514693.html",
-      "pubDate": "Thu, 26 Nov 2026 13:00:55 +0800",
-      "extra": {
-        "hover": "AI正在放大攻击能力，加密行业成网络犯罪首选目标：59台服务器被拿root、3,971把私钥被登记。"
       }
     }
   ]
