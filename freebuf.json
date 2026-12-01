@@ -1,6 +1,33 @@
 {
-  "updatedAt": 1796079443306,
+  "updatedAt": 1796124971115,
   "items": [
+    {
+      "id": "https://www.freebuf.com/news/515407.html",
+      "title": "Anthropic Claude发现NIST后量子密码标准理论攻击，实际部署暂不受影响",
+      "url": "https://www.freebuf.com/news/515407.html",
+      "pubDate": "Tue, 01 Dec 2026 04:03:42 +0800",
+      "extra": {
+        "hover": "Anthropic 通过未正式发布的 Claude 模型，发现 NIST 两项后量子密码标准存在理论层面的量子攻击路径，当前实际部署暂不受影响。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/515361.html",
+      "title": "AI辅助攻击关联服务器暴露，含73.7万张被盗支付卡",
+      "url": "https://www.freebuf.com/articles/ai-security/515361.html",
+      "pubDate": "Mon, 30 Nov 2026 23:33:41 +0800",
+      "extra": {
+        "hover": "SOCRadar披露AI辅助攻击事件：攻击者仅耗数十美元借开源AI框架挖漏洞入侵支付处理商，73.7万张支付卡遭窃，部分含CVV，多家机构受影响。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/515340.html",
+      "title": "新型Weight2Shell攻击可隐藏AI后门，仅在特定硬件上激活",
+      "url": "https://www.freebuf.com/articles/ai-security/515340.html",
+      "pubDate": "Mon, 30 Nov 2026 23:23:41 +0800",
+      "extra": {
+        "hover": "新型Weight2Shell攻击利用硬件浮点差异给AI模型植入后门，同权重模型在不同设备行为不同，可绕过哈希校验引发严重安全风险。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/news/515334.html",
       "title": "网安周度回顾：1Password泄露、iPhone遇袭、Drupal漏洞遭利用，加密后门博弈升级",
@@ -8,6 +35,15 @@
       "pubDate": "Mon, 30 Nov 2026 20:46:38 +0800",
       "extra": {
         "hover": "网安周报：1Password泄露、iPhone遭大规模攻击、Drupal高危漏洞被利用，多起AI、供应链攻击频发，需警惕各类安全风险。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/515281.html",
+      "title": "FreeBuf早报 | 顶尖密码学家回应AI破解加密传闻；NFS2ROOT曝漏洞潜伏12年",
+      "url": "https://www.freebuf.com/news/515281.html",
+      "pubDate": "Mon, 30 Nov 2026 19:45:14 +0800",
+      "extra": {
+        "hover": "顶尖密码学家成立密码学事件审查组，回应AI破解加密传言，澄清说法不实，若通用加密被破将导致经济体系崩溃，量子计算威胁远高于AI。"
       }
     },
     {
@@ -74,6 +110,24 @@
       }
     },
     {
+      "id": "https://www.freebuf.com/articles/ai-security/515159.html",
+      "title": "AI Agent 的备用方案，可能才是最大的安全漏洞",
+      "url": "https://www.freebuf.com/articles/ai-security/515159.html",
+      "pubDate": "Sun, 29 Nov 2026 21:49:02 +0800",
+      "extra": {
+        "hover": "扫描服务故障后，Agent 会切换备用工具，还是绕过检查直接外发？本文通过本地靶场，完成 180 次机制验证和 225 次模型实验，揭示故障恢复中的安全降级风险，并验证独立门禁如何阻止未受保护的提交。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/es/515402.html",
+      "title": "汽车软件供应链 SBOM：二进制成分分析、VEX 与 OTA 修复闭环",
+      "url": "https://www.freebuf.com/articles/es/515402.html",
+      "pubDate": "Sun, 29 Nov 2026 18:04:20 +0800",
+      "extra": {
+        "hover": "车端软件亿行级、第三方占比升，人工盘点已不可行；没有SBOM底账，TARA、监控、召回都缺检索键。"
+      }
+    },
+    {
       "id": "https://www.freebuf.com/articles/system/515156.html",
       "title": "NFS2ROOT漏洞潜伏12年，攻击者可未授权远程获取Linux root权限",
       "url": "https://www.freebuf.com/articles/system/515156.html",
@@ -125,60 +179,6 @@
       "pubDate": "Sat, 28 Nov 2026 04:48:49 +0800",
       "extra": {
         "hover": "Telegram发安全警报：旧版iOS系统iPhone遭大规模攻击，仅访问恶意网站就可能被入侵窃密，用户需尽快更新系统防范风险。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/system/514977.html",
-      "title": "Linux NFS文件共享存在漏洞，可导致服务器被远程接管",
-      "url": "https://www.freebuf.com/articles/system/514977.html",
-      "pubDate": "Fri, 27 Nov 2026 20:43:35 +0800",
-      "extra": {
-        "hover": "潜伏12年、CVSS9.8分的Linux NFS高危漏洞，可被未授权攻击者利用获取root权限远程接管服务器，多版本受影响，需尽快修补。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/vuls/514339.html",
-      "title": "工具描述里的隐形后门：MCP Agent 工具投毒与二次调用数据外带实战复现",
-      "url": "https://www.freebuf.com/articles/vuls/514339.html",
-      "pubDate": "Fri, 27 Nov 2026 18:17:30 +0800",
-      "extra": {
-        "hover": "本文用一套可本地运行的实验，把这条攻击链完整打一遍，并给出宿主侧的防御对照。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/514886.html",
-      "title": "FreeBuf早报 | 攻击者在野利用GeoServer两漏洞；瑞士首次确认AI Agent网络攻击",
-      "url": "https://www.freebuf.com/news/514886.html",
-      "pubDate": "Fri, 27 Nov 2026 17:23:51 +0800",
-      "extra": {
-        "hover": "GeoServer两漏洞正遭在野利用，可串联成未授权RCE链获取管理员权限，用户需尽快升级至官方修复版本。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/vuls/514854.html",
-      "title": "AI 编程助手被写成攻击者的免确认执行器，22 个投毒仓库和一份 3.75MB 的 setup.js",
-      "url": "https://www.freebuf.com/articles/vuls/514854.html",
-      "pubDate": "Fri, 27 Nov 2026 15:28:22 +0800",
-      "extra": {
-        "hover": "这篇把两条路径、四层外壳和三条传播通道一次讲清，末尾附了能照着跑的排查命令。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/vuls/514852.html",
-      "title": "CVE-2026-133968 默认关认证的 MONAI Label 被自主 AI Agent 用 11 分钟打穿到 root",
-      "url": "https://www.freebuf.com/articles/vuls/514852.html",
-      "pubDate": "Fri, 27 Nov 2026 15:26:09 +0800",
-      "extra": {
-        "hover": "本篇导览：① 开箱默认关认证，标注员权限就能打到洞 ② 一个 image 查询参数如何拼出 datastore 之外的路径 ③ 自主 AI Agent 11 分钟从接口测绘走到任意文件写 ④ site"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/514944.html",
-      "title": "黑客入侵斯洛文尼亚肉制品厂，将冷冻舱设为100℃并锁死系统权限",
-      "url": "https://www.freebuf.com/news/514944.html",
-      "pubDate": "Fri, 27 Nov 2026 14:52:38 +0800",
-      "extra": {
-        "hover": "斯洛文尼亚一肉制品厂遭网络攻击，黑客锁定制冷系统权限、将冷冻舱设为100℃，所幸及时发现，避免了25万欧元损失，若逢周末后果不堪设想。"
       }
     }
   ]
