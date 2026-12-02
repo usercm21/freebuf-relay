@@ -1,6 +1,105 @@
 {
-  "updatedAt": 1796124971115,
+  "updatedAt": 1796203445734,
   "items": [
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/515645.html",
+      "title": "微软披露AI辅助ISP攻击细节，13分钟攻陷3台对等服务器",
+      "url": "https://www.freebuf.com/articles/ai-security/515645.html",
+      "pubDate": "Wed, 02 Dec 2026 11:52:12 +0800",
+      "extra": {
+        "hover": "微软披露AI辅助ISP攻击事件：攻击者仅13分钟攻陷3台对等服务器，AI未改攻击手法却大幅提升入侵节奏，多国监管发布安全预警。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ics-articles/515614.html",
+      "title": "FAA公布全美航班停飞根因，源于远程站点路由器安装失误",
+      "url": "https://www.freebuf.com/articles/ics-articles/515614.html",
+      "pubDate": "Wed, 02 Dec 2026 04:23:03 +0800",
+      "extra": {
+        "hover": "FAA披露11月全美航班近5小时停飞根因为远程站点路由器安装失误，故障全网扩散致超150万旅客受影响，经查并非网络攻击。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/515490.html",
+      "title": "FreeBuf早报 | AI辅助攻击关联服务器暴露；RabbitMQ曝出严重权限绕过漏洞",
+      "url": "https://www.freebuf.com/news/515490.html",
+      "pubDate": "Tue, 01 Dec 2026 21:11:22 +0800",
+      "extra": {
+        "hover": "SOCRadar披露AI辅助攻击事件：攻击者仅耗数十美元借开源AI框架挖漏洞入侵支付处理商，73.7万张支付卡遭窃，部分含CVV，多家机构受影响。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/515475.html",
+      "title": "加密的思考也保不住：还原大模型隐藏推理链",
+      "url": "https://www.freebuf.com/articles/ai-security/515475.html",
+      "pubDate": "Tue, 01 Dec 2026 19:16:45 +0800",
+      "extra": {
+        "hover": "我会用真实的 AES-256-GCM 实现一个最小化的&quot;推理信封&quot;协议，把这套攻击从拿信封、跨模型重放到批量提取凭证完整跑一遍，并给出修复后的对照结果。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/es/515553.html",
+      "title": "漏洞管理需转向运行时缓解，应对AI加速攻击威胁",
+      "url": "https://www.freebuf.com/articles/es/515553.html",
+      "pubDate": "Tue, 01 Dec 2026 18:26:58 +0800",
+      "extra": {
+        "hover": "AI让普通攻击者具备国家级漏洞利用能力，传统补丁响应追不上攻击速度，漏洞管理需转向运行时缓解。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/515540.html",
+      "title": "Anthropic Claude发现格密码新弱点，当前后量子加密仍安全",
+      "url": "https://www.freebuf.com/news/515540.html",
+      "pubDate": "Tue, 01 Dec 2026 15:23:43 +0800",
+      "extra": {
+        "hover": "Anthropic通过AI模型Claude发现格密码理论新弱点，暂不威胁现有后量子加密安全，提示长期风险，需持续推进后量子密码迁移。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/515516.html",
+      "title": "黑客在Hugging Face模型中植入窃密木马，诱导用户执行恶意命令",
+      "url": "https://www.freebuf.com/articles/ai-security/515516.html",
+      "pubDate": "Tue, 01 Dec 2026 14:08:41 +0800",
+      "extra": {
+        "hover": "黑客在Hugging Face AI模型中植入窃密木马，诱导用户执行恶意命令盗取密码、加密钱包数据，相关恶意仓库已被封，请用户及时排查风险。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/515508.html",
+      "title": "加拿大检测到疑似AI工具驱动的网络入侵，涉军方战略出口许可系统",
+      "url": "https://www.freebuf.com/news/515508.html",
+      "pubDate": "Tue, 01 Dec 2026 12:08:22 +0800",
+      "extra": {
+        "hover": "加拿大政府网络遭疑似AI工具驱动的入侵，涉军方战略出口许可系统，正修复高危漏洞，暂未确认是否发生数据泄露。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/development/515480.html",
+      "title": "GitHub Copilot上线多AI协同评审功能，整合结果提升漏洞检出率",
+      "url": "https://www.freebuf.com/articles/development/515480.html",
+      "pubDate": "Tue, 01 Dec 2026 11:03:12 +0800",
+      "extra": {
+        "hover": "GitHub Copilot上线多AI协同代码评审功能，分三档服务，通过多模型交叉校验检出单模型遗漏的漏洞、降低误报，适配不同开发场景。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/515370.html",
+      "title": "分母算错了：92% 的拦截率，为什么挡不住 99% 的目录漏洞",
+      "url": "https://www.freebuf.com/articles/ai-security/515370.html",
+      "pubDate": "Tue, 01 Dec 2026 09:39:06 +0800",
+      "extra": {
+        "hover": "92% 拦截率是真的，99% 目录漏洞也是真的，差的只是分母。论文把目录安全写成 1-(1-p)^M：200 工具的错误按作者聚集，只相当于 5 次独立决策。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/system/515459.html",
+      "title": "新型usb2shell漏洞披露，恶意USB可获取Linux root权限",
+      "url": "https://www.freebuf.com/articles/system/515459.html",
+      "pubDate": "Tue, 01 Dec 2026 09:22:06 +0800",
+      "extra": {
+        "hover": "新型usb2shell漏洞可让攻击者通过恶意USB无需用户操作即获取Linux系统root最高权限，对带外露USB端口的Linux设备威胁极大。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/news/515407.html",
       "title": "Anthropic Claude发现NIST后量子密码标准理论攻击，实际部署暂不受影响",
@@ -80,105 +179,6 @@
       "pubDate": "Mon, 30 Nov 2026 10:10:02 +0800",
       "extra": {
         "hover": "摘要企业终端侧「看得见、查得清、处置得了」一直是安全建设的难点。本文分享一套可本地独立部署的轻量 EDR 实践——xedr：Agent 负责采集与上报，控制台负责态势、威胁调查、情报、规则与部署运营。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/515227.html",
-      "title": "2026年11月开源网络安全工具精选，覆盖多类安全场景",
-      "url": "https://www.freebuf.com/news/515227.html",
-      "pubDate": "Mon, 30 Nov 2026 05:00:04 +0800",
-      "extra": {
-        "hover": "本文盘点2026年11月热门开源网络安全工具，覆盖测试、代理、AI安全、漏洞防御等场景，可帮助用户有效提升整体安全防护能力。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/database/515216.html",
-      "title": "迪卡侬确认外部服务商发生数据泄露，13.7万条用户联系方式与地址信息遭外泄",
-      "url": "https://www.freebuf.com/articles/database/515216.html",
-      "pubDate": "Mon, 30 Nov 2026 04:54:58 +0800",
-      "extra": {
-        "hover": "迪卡侬确认外部服务商遭非法访问，13.7万用户联系方式、地址、订单信息泄露，虽未涉支付信息，用户仍需警惕精准钓鱼诈骗。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/515178.html",
-      "title": "顶尖密码学家成立新审查组，回应AI破解加密传闻",
-      "url": "https://www.freebuf.com/news/515178.html",
-      "pubDate": "Mon, 30 Nov 2026 00:40:49 +0800",
-      "extra": {
-        "hover": "顶尖密码学家成立密码学事件审查组，回应AI破解加密传言，澄清说法不实，若通用加密被破将导致经济体系崩溃，量子计算威胁远高于AI。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/515159.html",
-      "title": "AI Agent 的备用方案，可能才是最大的安全漏洞",
-      "url": "https://www.freebuf.com/articles/ai-security/515159.html",
-      "pubDate": "Sun, 29 Nov 2026 21:49:02 +0800",
-      "extra": {
-        "hover": "扫描服务故障后，Agent 会切换备用工具，还是绕过检查直接外发？本文通过本地靶场，完成 180 次机制验证和 225 次模型实验，揭示故障恢复中的安全降级风险，并验证独立门禁如何阻止未受保护的提交。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/es/515402.html",
-      "title": "汽车软件供应链 SBOM：二进制成分分析、VEX 与 OTA 修复闭环",
-      "url": "https://www.freebuf.com/articles/es/515402.html",
-      "pubDate": "Sun, 29 Nov 2026 18:04:20 +0800",
-      "extra": {
-        "hover": "车端软件亿行级、第三方占比升，人工盘点已不可行；没有SBOM底账，TARA、监控、召回都缺检索键。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/system/515156.html",
-      "title": "NFS2ROOT漏洞潜伏12年，攻击者可未授权远程获取Linux root权限",
-      "url": "https://www.freebuf.com/articles/system/515156.html",
-      "pubDate": "Sun, 29 Nov 2026 10:01:16 +0800",
-      "extra": {
-        "hover": "潜伏12年的Linux NFS高危漏洞可让攻击者无需任何凭据远程获取root权限，CVSS9.8分，官方已发补丁，用户需尽快升级修复。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/es/515102.html",
-      "title": "不用更新木马本体！朝鲜Kimsuky新战术：在线笔记网站当C2，NodeLinkRAT远控悄然窃密",
-      "url": "https://www.freebuf.com/articles/es/515102.html",
-      "pubDate": "Sat, 28 Nov 2026 11:59:30 +0800",
-      "extra": {
-        "hover": "Genians披露Kimsuky新型间谍活动NodeLinkRAT：改在线笔记页面即切换载荷，滥用合法工具，政府智库科研机构重点警惕。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/vuls/515095.html",
-      "title": "未认证打穿 NFS 服务端：12 年老洞 9.8 分，一条连接拿 root",
-      "url": "https://www.freebuf.com/articles/vuls/515095.html",
-      "pubDate": "Sat, 28 Nov 2026 09:48:31 +0800",
-      "extra": {
-        "hover": "NFS服务端零凭据写穿内核堆、可root；v4.1/4.2+2049可达，别拿“没被打过”当理由。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/database/515167.html",
-      "title": "香港八达通遭网络攻击：7500名客户、2.2 万名商户资料受影响",
-      "url": "https://www.freebuf.com/articles/database/515167.html",
-      "pubDate": "Sat, 28 Nov 2026 09:27:08 +0800",
-      "extra": {
-        "hover": "八达通系统遭网络攻击，约7500名客户及2.2万名商户资料受影响，已报案并设查询热线。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/vuls/515077.html",
-      "title": "如何在 Google 挖到 9 万美元的远程代码执行漏洞",
-      "url": "https://www.freebuf.com/articles/vuls/515077.html",
-      "pubDate": "Sat, 28 Nov 2026 08:52:51 +0800",
-      "extra": {
-        "hover": "Session完整性已不存在：签名密钥就藏在它签名的对象里，公开密钥+pickle即未授权RCE。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/515022.html",
-      "title": "Telegram警告iPhone用户遭大规模攻击，仅访问网站即可被入侵",
-      "url": "https://www.freebuf.com/news/515022.html",
-      "pubDate": "Sat, 28 Nov 2026 04:48:49 +0800",
-      "extra": {
-        "hover": "Telegram发安全警报：旧版iOS系统iPhone遭大规模攻击，仅访问恶意网站就可能被入侵窃密，用户需尽快更新系统防范风险。"
       }
     }
   ]
