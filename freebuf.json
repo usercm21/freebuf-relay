@@ -1,6 +1,150 @@
 {
-  "updatedAt": 1796203445734,
+  "updatedAt": 1796298859480,
   "items": [
+    {
+      "id": "https://www.freebuf.com/news/515953.html",
+      "title": "vBulletin高危漏洞PoC公开，未授权可远程执行代码",
+      "url": "https://www.freebuf.com/news/515953.html",
+      "pubDate": "Thu, 03 Dec 2026 15:03:45 +0800",
+      "extra": {
+        "hover": "vBulletin严重未授权RCE漏洞PoC已公开，单请求即可执行命令，多版本受影响、无官方临时缓解，管理员需尽快打补丁防范入侵。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/515962.html",
+      "title": "刚刚，香港发布网络安全18项措施",
+      "url": "https://www.freebuf.com/articles/515962.html",
+      "pubDate": "Thu, 03 Dec 2026 08:01:16 +0800",
+      "extra": {
+        "hover": "香港推18项网安措施应对“前所未有的疯狂网络攻击”，AI令入侵缩至半小时，逾百万人资料面临外泄风险。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/515942.html",
+      "title": "Perplexity披露AI黑客13分钟发起4.8万次请求，试图窃取云凭证",
+      "url": "https://www.freebuf.com/articles/ai-security/515942.html",
+      "pubDate": "Thu, 03 Dec 2026 07:33:04 +0800",
+      "extra": {
+        "hover": "Perplexity披露自主AI黑客13分钟发起4.8万次请求试图窃取云凭证，所有攻击均被拦截，且未造成数据泄露，关联Cairn框架多起入侵。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/515915.html",
+      "title": "CISSP走过三十年发展历程，始终是网安领域黄金标准",
+      "url": "https://www.freebuf.com/news/515915.html",
+      "pubDate": "Thu, 03 Dec 2026 06:00:32 +0800",
+      "extra": {
+        "hover": "历经三十年行业检验的ISC2 CISSP是全球公认的网络安全黄金认证，雇主认可度高、回报丰厚，是网安从业者职业晋升的硬核敲门砖。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/es/515919.html",
+      "title": "企业勒索赎金要求近乎翻倍，中位数达200万美元",
+      "url": "https://www.freebuf.com/articles/es/515919.html",
+      "pubDate": "Thu, 03 Dec 2026 05:00:56 +0800",
+      "extra": {
+        "hover": "Sophos《2026企业勒索软件态势报告》显示，企业勒索赎金中位数近翻倍达200万美元，虽恢复提速，仍存凭证入侵等防御短板。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/database/515889.html",
+      "title": "富士康确认发生数据泄露，黑客索要1500万美元威胁公开数据",
+      "url": "https://www.freebuf.com/articles/database/515889.html",
+      "pubDate": "Thu, 03 Dec 2026 04:26:35 +0800",
+      "extra": {
+        "hover": "富士康确认遭黑客入侵发生数据泄露，黑客勒索1500万美元赎金，威胁12月19日公开数据，核心业务暂未受影响。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/515859.html",
+      "title": "NSA敦促加快后量子密码落地，AI发展加剧加密破解风险",
+      "url": "https://www.freebuf.com/news/515859.html",
+      "pubDate": "Thu, 03 Dec 2026 01:51:13 +0800",
+      "extra": {
+        "hover": "NSA敦促加快后量子密码落地，AI、量子技术发展加剧加密体系破解风险，对手已在囤积加密数据待日后破译。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/515698.html",
+      "title": "FreeBuf早报 | 黑客在Hugging Face模型中植入窃密木马；新型TZRat安卓恶意软件静默劫持设备",
+      "url": "https://www.freebuf.com/news/515698.html",
+      "pubDate": "Wed, 02 Dec 2026 19:33:45 +0800",
+      "extra": {
+        "hover": "黑客在Hugging Face AI模型中植入窃密木马，诱导用户执行恶意命令盗取密码、加密钱包数据，相关恶意仓库已被封，请用户及时排查风险。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/vuls/515695.html",
+      "title": "扫地僧模型把漏洞利用练进DeepSeek，硬刚GPT-Cyber",
+      "url": "https://www.freebuf.com/articles/vuls/515695.html",
+      "pubDate": "Wed, 02 Dec 2026 19:06:08 +0800",
+      "extra": {
+        "hover": "211分是起点，不是终点。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/515724.html",
+      "title": "Django修复Django4Shell高危漏洞，可经GeoDjango表单验证触发RCE",
+      "url": "https://www.freebuf.com/news/515724.html",
+      "pubDate": "Wed, 02 Dec 2026 19:00:23 +0800",
+      "extra": {
+        "hover": "Django修复高危Django4Shell漏洞，该漏洞可经GeoDjango表单触发，默认配置即可利用，可致任意文件写入、远程代码执行，用户需尽快升级。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/515729.html",
+      "title": "Node.js发布安全警报，三个主版本线存在高危漏洞",
+      "url": "https://www.freebuf.com/news/515729.html",
+      "pubDate": "Wed, 02 Dec 2026 15:56:29 +0800",
+      "extra": {
+        "hover": "Node.js针对26.x、24.x、22.x三个LTS版本线发布高危漏洞安全警报，12月9日前后推送修复补丁，停服旧版本无安全更新需尽快迁移。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/515769.html",
+      "title": "Java4Shell（CVE-2026-114938）漏洞披露，安全团队需立即排查运行时风险",
+      "url": "https://www.freebuf.com/news/515769.html",
+      "pubDate": "Wed, 02 Dec 2026 15:04:57 +0800",
+      "extra": {
+        "hover": "高危漏洞Java4Shell（CVE-2026-114938）可致远程代码执行，野外已现攻击尝试，安全团队需立即排查内嵌Java运行时并修复。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/515714.html",
+      "title": "思科推出Sec-ACE开源基准，评估AI Agent网安实战能力",
+      "url": "https://www.freebuf.com/articles/ai-security/515714.html",
+      "pubDate": "Wed, 02 Dec 2026 14:00:38 +0800",
+      "extra": {
+        "hover": "思科发布开源Sec-ACE基准，测试AI Agent真实网络安全工作能力，结果显示无模型能通吃所有场景，拒做攻击任务的模型防御排名更靠前。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/515709.html",
+      "title": "两款OpenAI模型攻破AISI加固网络靶场，NCSC敦促机构重估风险",
+      "url": "https://www.freebuf.com/articles/ai-security/515709.html",
+      "pubDate": "Wed, 02 Dec 2026 12:31:17 +0800",
+      "extra": {
+        "hover": "OpenAI两款模型自主攻破AISI加固企业网络靶场，NCSC警告AI攻击风险陡增，敦促机构立刻重估安全态势、落实核心防御。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/system/515712.html",
+      "title": "Windows Server存在LDAP签名绕过漏洞，可导致活动目录接管",
+      "url": "https://www.freebuf.com/articles/system/515712.html",
+      "pubDate": "Wed, 02 Dec 2026 12:05:21 +0800",
+      "extra": {
+        "hover": "Windows Server存在LDAP签名绕过严重漏洞，可被NTLM中继攻击利用导致活动目录接管，管理员需及时安装补丁做好防护。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/system/515713.html",
+      "title": "EDK II固件存在18年高危漏洞，可在系统启动前接管服务器",
+      "url": "https://www.freebuf.com/articles/system/515713.html",
+      "pubDate": "Wed, 02 Dec 2026 12:02:57 +0800",
+      "extra": {
+        "hover": "EDK II固件存在潜伏18年的高危漏洞，无需交互即可在系统启动前跨网接管服务器，安全启动也无法防御，需及时更新补丁。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/articles/ai-security/515645.html",
       "title": "微软披露AI辅助ISP攻击细节，13分钟攻陷3台对等服务器",
@@ -11,174 +155,30 @@
       }
     },
     {
-      "id": "https://www.freebuf.com/articles/ics-articles/515614.html",
-      "title": "FAA公布全美航班停飞根因，源于远程站点路由器安装失误",
-      "url": "https://www.freebuf.com/articles/ics-articles/515614.html",
-      "pubDate": "Wed, 02 Dec 2026 04:23:03 +0800",
+      "id": "https://www.freebuf.com/articles/ai-security/515705.html",
+      "title": "ARTEX存在提示注入漏洞，可被利用劫持AI渗透测试Agent窃取客户凭证",
+      "url": "https://www.freebuf.com/articles/ai-security/515705.html",
+      "pubDate": "Wed, 02 Dec 2026 11:46:31 +0800",
       "extra": {
-        "hover": "FAA披露11月全美航班近5小时停飞根因为远程站点路由器安装失误，故障全网扩散致超150万旅客受影响，经查并非网络攻击。"
+        "hover": "开源AI渗透测试平台ARTEX存高危提示注入漏洞，恶意网站可劫持扫描Agent窃取客户凭证，严重可致平台失陷，用户需尽快升级修复。"
       }
     },
     {
-      "id": "https://www.freebuf.com/news/515490.html",
-      "title": "FreeBuf早报 | AI辅助攻击关联服务器暴露；RabbitMQ曝出严重权限绕过漏洞",
-      "url": "https://www.freebuf.com/news/515490.html",
-      "pubDate": "Tue, 01 Dec 2026 21:11:22 +0800",
+      "id": "https://www.freebuf.com/articles/ai-security/515697.html",
+      "title": "AI Agent开展渗透测试，普遍卡在阶段衔接环节",
+      "url": "https://www.freebuf.com/articles/ai-security/515697.html",
+      "pubDate": "Wed, 02 Dec 2026 10:46:00 +0800",
       "extra": {
-        "hover": "SOCRadar披露AI辅助攻击事件：攻击者仅耗数十美元借开源AI框架挖漏洞入侵支付处理商，73.7万张支付卡遭窃，部分含CVV，多家机构受影响。"
+        "hover": "研究发现，自主执行渗透测试的AI Agent单阶段表现良好，但跨阶段易丢失关键上下文，端到端渗透全流程成功率仅31%，难独立完成完整攻击链。"
       }
     },
     {
-      "id": "https://www.freebuf.com/articles/ai-security/515475.html",
-      "title": "加密的思考也保不住：还原大模型隐藏推理链",
-      "url": "https://www.freebuf.com/articles/ai-security/515475.html",
-      "pubDate": "Tue, 01 Dec 2026 19:16:45 +0800",
+      "id": "https://www.freebuf.com/articles/ai-security/515710.html",
+      "title": "加纳央行临时限制现金支取，Agent Swarm攻击波及多家银行",
+      "url": "https://www.freebuf.com/articles/ai-security/515710.html",
+      "pubDate": "Wed, 02 Dec 2026 10:07:32 +0800",
       "extra": {
-        "hover": "我会用真实的 AES-256-GCM 实现一个最小化的&quot;推理信封&quot;协议，把这套攻击从拿信封、跨模型重放到批量提取凭证完整跑一遍，并给出修复后的对照结果。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/es/515553.html",
-      "title": "漏洞管理需转向运行时缓解，应对AI加速攻击威胁",
-      "url": "https://www.freebuf.com/articles/es/515553.html",
-      "pubDate": "Tue, 01 Dec 2026 18:26:58 +0800",
-      "extra": {
-        "hover": "AI让普通攻击者具备国家级漏洞利用能力，传统补丁响应追不上攻击速度，漏洞管理需转向运行时缓解。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/515540.html",
-      "title": "Anthropic Claude发现格密码新弱点，当前后量子加密仍安全",
-      "url": "https://www.freebuf.com/news/515540.html",
-      "pubDate": "Tue, 01 Dec 2026 15:23:43 +0800",
-      "extra": {
-        "hover": "Anthropic通过AI模型Claude发现格密码理论新弱点，暂不威胁现有后量子加密安全，提示长期风险，需持续推进后量子密码迁移。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/515516.html",
-      "title": "黑客在Hugging Face模型中植入窃密木马，诱导用户执行恶意命令",
-      "url": "https://www.freebuf.com/articles/ai-security/515516.html",
-      "pubDate": "Tue, 01 Dec 2026 14:08:41 +0800",
-      "extra": {
-        "hover": "黑客在Hugging Face AI模型中植入窃密木马，诱导用户执行恶意命令盗取密码、加密钱包数据，相关恶意仓库已被封，请用户及时排查风险。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/515508.html",
-      "title": "加拿大检测到疑似AI工具驱动的网络入侵，涉军方战略出口许可系统",
-      "url": "https://www.freebuf.com/news/515508.html",
-      "pubDate": "Tue, 01 Dec 2026 12:08:22 +0800",
-      "extra": {
-        "hover": "加拿大政府网络遭疑似AI工具驱动的入侵，涉军方战略出口许可系统，正修复高危漏洞，暂未确认是否发生数据泄露。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/development/515480.html",
-      "title": "GitHub Copilot上线多AI协同评审功能，整合结果提升漏洞检出率",
-      "url": "https://www.freebuf.com/articles/development/515480.html",
-      "pubDate": "Tue, 01 Dec 2026 11:03:12 +0800",
-      "extra": {
-        "hover": "GitHub Copilot上线多AI协同代码评审功能，分三档服务，通过多模型交叉校验检出单模型遗漏的漏洞、降低误报，适配不同开发场景。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/515370.html",
-      "title": "分母算错了：92% 的拦截率，为什么挡不住 99% 的目录漏洞",
-      "url": "https://www.freebuf.com/articles/ai-security/515370.html",
-      "pubDate": "Tue, 01 Dec 2026 09:39:06 +0800",
-      "extra": {
-        "hover": "92% 拦截率是真的，99% 目录漏洞也是真的，差的只是分母。论文把目录安全写成 1-(1-p)^M：200 工具的错误按作者聚集，只相当于 5 次独立决策。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/system/515459.html",
-      "title": "新型usb2shell漏洞披露，恶意USB可获取Linux root权限",
-      "url": "https://www.freebuf.com/articles/system/515459.html",
-      "pubDate": "Tue, 01 Dec 2026 09:22:06 +0800",
-      "extra": {
-        "hover": "新型usb2shell漏洞可让攻击者通过恶意USB无需用户操作即获取Linux系统root最高权限，对带外露USB端口的Linux设备威胁极大。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/515407.html",
-      "title": "Anthropic Claude发现NIST后量子密码标准理论攻击，实际部署暂不受影响",
-      "url": "https://www.freebuf.com/news/515407.html",
-      "pubDate": "Tue, 01 Dec 2026 04:03:42 +0800",
-      "extra": {
-        "hover": "Anthropic 通过未正式发布的 Claude 模型，发现 NIST 两项后量子密码标准存在理论层面的量子攻击路径，当前实际部署暂不受影响。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/515361.html",
-      "title": "AI辅助攻击关联服务器暴露，含73.7万张被盗支付卡",
-      "url": "https://www.freebuf.com/articles/ai-security/515361.html",
-      "pubDate": "Mon, 30 Nov 2026 23:33:41 +0800",
-      "extra": {
-        "hover": "SOCRadar披露AI辅助攻击事件：攻击者仅耗数十美元借开源AI框架挖漏洞入侵支付处理商，73.7万张支付卡遭窃，部分含CVV，多家机构受影响。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/515340.html",
-      "title": "新型Weight2Shell攻击可隐藏AI后门，仅在特定硬件上激活",
-      "url": "https://www.freebuf.com/articles/ai-security/515340.html",
-      "pubDate": "Mon, 30 Nov 2026 23:23:41 +0800",
-      "extra": {
-        "hover": "新型Weight2Shell攻击利用硬件浮点差异给AI模型植入后门，同权重模型在不同设备行为不同，可绕过哈希校验引发严重安全风险。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/515334.html",
-      "title": "网安周度回顾：1Password泄露、iPhone遇袭、Drupal漏洞遭利用，加密后门博弈升级",
-      "url": "https://www.freebuf.com/news/515334.html",
-      "pubDate": "Mon, 30 Nov 2026 20:46:38 +0800",
-      "extra": {
-        "hover": "网安周报：1Password泄露、iPhone遭大规模攻击、Drupal高危漏洞被利用，多起AI、供应链攻击频发，需警惕各类安全风险。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/515281.html",
-      "title": "FreeBuf早报 | 顶尖密码学家回应AI破解加密传闻；NFS2ROOT曝漏洞潜伏12年",
-      "url": "https://www.freebuf.com/news/515281.html",
-      "pubDate": "Mon, 30 Nov 2026 19:45:14 +0800",
-      "extra": {
-        "hover": "顶尖密码学家成立密码学事件审查组，回应AI破解加密传言，澄清说法不实，若通用加密被破将导致经济体系崩溃，量子计算威胁远高于AI。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/515306.html",
-      "title": "RabbitMQ曝出严重权限绕过漏洞，攻击者可获取管理员权限读写消息",
-      "url": "https://www.freebuf.com/news/515306.html",
-      "pubDate": "Mon, 30 Nov 2026 15:58:38 +0800",
-      "extra": {
-        "hover": "RabbitMQ曝出CVSS9.1分严重OAuth2漏洞，攻击者无需登录即可获取管理员权限，读写删队列消息甚至中断业务，官方已发修复补丁，请及时升级排查。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/515304.html",
-      "title": "暗网兜售One-Click谷歌账号劫持工具，多款Windows 0Day在售",
-      "url": "https://www.freebuf.com/news/515304.html",
-      "pubDate": "Mon, 30 Nov 2026 14:35:16 +0800",
-      "extra": {
-        "hover": "暗网兜售一键劫持谷歌账号工具、多款Windows零日漏洞工具，企业需警惕相关攻击风险，及时排查账号与终端异常。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/sectool/515212.html",
-      "title": "工具推荐 | ThreatHunting-Keywords 威胁狩猎关键词库",
-      "url": "https://www.freebuf.com/articles/sectool/515212.html",
-      "pubDate": "Mon, 30 Nov 2026 10:46:34 +0800",
-      "extra": {
-        "hover": "值守尴尬：不是告警太多，而是一条告警都没有；对手换工具名、改端口，规则库沉默，几个T日志不知搜什么。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/sectool/514265.html",
-      "title": "从 0 到 1 自建轻量 EDR：Xedr 终端检测与响应实践",
-      "url": "https://www.freebuf.com/articles/sectool/514265.html",
-      "pubDate": "Mon, 30 Nov 2026 10:10:02 +0800",
-      "extra": {
-        "hover": "摘要企业终端侧「看得见、查得清、处置得了」一直是安全建设的难点。本文分享一套可本地独立部署的轻量 EDR 实践——xedr：Agent 负责采集与上报，控制台负责态势、威胁调查、情报、规则与部署运营。"
+        "hover": "加纳多家银行遭Agent Swarm网络攻击致支付中断，央行临时限制取现，称用户资金未受损，正处置避免数字支付信任崩塌与金融动荡。"
       }
     }
   ]
