@@ -1,6 +1,24 @@
 {
-  "updatedAt": 1796298859480,
+  "updatedAt": 1796369486655,
   "items": [
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/514930.html",
+      "title": "Agent 权限突破：五条提示注入RCE路径",
+      "url": "https://www.freebuf.com/articles/ai-security/514930.html",
+      "pubDate": "Fri, 04 Dec 2026 09:51:04 +0800",
+      "extra": {
+        "hover": "本文分析五个这样的案例，按攻击所借助的机制分三类：Agent 改写自身配置（CVE-2025-53773、CurXecute），事件自动触发（Comment and Control），供应链投毒（Ag"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/515947.html",
+      "title": "FreeBuf早报 | 富士康确认发生数据泄露；Django修复Django4Shell高危漏洞",
+      "url": "https://www.freebuf.com/news/515947.html",
+      "pubDate": "Thu, 03 Dec 2026 17:49:43 +0800",
+      "extra": {
+        "hover": "富士康确认遭黑客入侵发生数据泄露，黑客勒索1500万美元赎金，威胁12月19日公开数据，核心业务暂未受影响。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/news/515953.html",
       "title": "vBulletin高危漏洞PoC公开，未授权可远程执行代码",
@@ -8,6 +26,24 @@
       "pubDate": "Thu, 03 Dec 2026 15:03:45 +0800",
       "extra": {
         "hover": "vBulletin严重未授权RCE漏洞PoC已公开，单请求即可执行命令，多版本受影响、无官方临时缓解，管理员需尽快打补丁防范入侵。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/515967.html",
+      "title": "NSA敦促立即推进后量子密码迁移，AI实验室披露密码学突破",
+      "url": "https://www.freebuf.com/news/515967.html",
+      "pubDate": "Thu, 03 Dec 2026 10:55:49 +0800",
+      "extra": {
+        "hover": "NSA因AI实验室披露密码学突破，敦促立即加速后量子密码迁移，警示推迟迁移将致敏感信息暴露、成本上升、关键任务系统运行受扰。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/515964.html",
+      "title": "美国网军与以色列国防军在网络攻防联合演习中，首次在攻防两侧同步引入AI能力",
+      "url": "https://www.freebuf.com/articles/515964.html",
+      "pubDate": "Thu, 03 Dec 2026 08:01:16 +0800",
+      "extra": {
+        "hover": "美以“网络穹顶”演习首次完成AI对AI攻防推演，红队AI迭代逃逸，传统静态防御面临失效压力。"
       }
     },
     {
@@ -143,42 +179,6 @@
       "pubDate": "Wed, 02 Dec 2026 12:02:57 +0800",
       "extra": {
         "hover": "EDK II固件存在潜伏18年的高危漏洞，无需交互即可在系统启动前跨网接管服务器，安全启动也无法防御，需及时更新补丁。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/515645.html",
-      "title": "微软披露AI辅助ISP攻击细节，13分钟攻陷3台对等服务器",
-      "url": "https://www.freebuf.com/articles/ai-security/515645.html",
-      "pubDate": "Wed, 02 Dec 2026 11:52:12 +0800",
-      "extra": {
-        "hover": "微软披露AI辅助ISP攻击事件：攻击者仅13分钟攻陷3台对等服务器，AI未改攻击手法却大幅提升入侵节奏，多国监管发布安全预警。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/515705.html",
-      "title": "ARTEX存在提示注入漏洞，可被利用劫持AI渗透测试Agent窃取客户凭证",
-      "url": "https://www.freebuf.com/articles/ai-security/515705.html",
-      "pubDate": "Wed, 02 Dec 2026 11:46:31 +0800",
-      "extra": {
-        "hover": "开源AI渗透测试平台ARTEX存高危提示注入漏洞，恶意网站可劫持扫描Agent窃取客户凭证，严重可致平台失陷，用户需尽快升级修复。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/515697.html",
-      "title": "AI Agent开展渗透测试，普遍卡在阶段衔接环节",
-      "url": "https://www.freebuf.com/articles/ai-security/515697.html",
-      "pubDate": "Wed, 02 Dec 2026 10:46:00 +0800",
-      "extra": {
-        "hover": "研究发现，自主执行渗透测试的AI Agent单阶段表现良好，但跨阶段易丢失关键上下文，端到端渗透全流程成功率仅31%，难独立完成完整攻击链。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/515710.html",
-      "title": "加纳央行临时限制现金支取，Agent Swarm攻击波及多家银行",
-      "url": "https://www.freebuf.com/articles/ai-security/515710.html",
-      "pubDate": "Wed, 02 Dec 2026 10:07:32 +0800",
-      "extra": {
-        "hover": "加纳多家银行遭Agent Swarm网络攻击致支付中断，央行临时限制取现，称用户资金未受损，正处置避免数字支付信任崩塌与金融动荡。"
       }
     }
   ]
