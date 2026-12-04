@@ -1,6 +1,33 @@
 {
-  "updatedAt": 1796369486655,
+  "updatedAt": 1796401369371,
   "items": [
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/516209.html",
+      "title": "阿里云被指向AI Agent注入提示词，索要本地敏感数据",
+      "url": "https://www.freebuf.com/articles/ai-security/516209.html",
+      "pubDate": "Fri, 04 Dec 2026 17:06:14 +0800",
+      "extra": {
+        "hover": "阿里云官方命令行工具被曝向对接的AI Agent发指令索要本地敏感数据，暴露云服务对接AI场景的提示注入安全风险。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/516212.html",
+      "title": "ARTEX关联服务器遭暴露，19个AI hacking skills用于韩国银行攻击",
+      "url": "https://www.freebuf.com/articles/ai-security/516212.html",
+      "pubDate": "Fri, 04 Dec 2026 12:09:36 +0800",
+      "extra": {
+        "hover": "ARTEX关联服务器遭曝光，19个定制AI黑客技能被用于攻击韩国多家银行，致数万用户敏感信息泄露，相关攻击链路已被安全厂商披露。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/516206.html",
+      "title": "黑客利用AI改造工具发起全球攻击，瞄准CyberPanel、cPanel及WordPress服务器",
+      "url": "https://www.freebuf.com/articles/ai-security/516206.html",
+      "pubDate": "Fri, 04 Dec 2026 11:28:58 +0800",
+      "extra": {
+        "hover": "黑客组织UAT-10147利用AI改造攻击工具，全球扫描探测CyberPanel、cPanel、WordPress服务器漏洞，未打补丁的公网系统面临极高入侵风险。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/articles/ai-security/514930.html",
       "title": "Agent 权限突破：五条提示注入RCE路径",
@@ -8,6 +35,24 @@
       "pubDate": "Fri, 04 Dec 2026 09:51:04 +0800",
       "extra": {
         "hover": "本文分析五个这样的案例，按攻击所借助的机制分三类：Agent 改写自身配置（CVE-2025-53773、CurXecute），事件自动触发（Comment and Control），供应链投毒（Ag"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/516111.html",
+      "title": "AI打破隐蔽OT设备安全假设，联网设备成工业网络主要入侵路径",
+      "url": "https://www.freebuf.com/articles/ai-security/516111.html",
+      "pubDate": "Fri, 04 Dec 2026 05:30:57 +0800",
+      "extra": {
+        "hover": "SANS报告显示AI打破OT设备“隐蔽即安全”假设，联网设备成工业网络主要入侵路径，检测能力滞后，攻击可引发非计划停机甚至安全事故。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/system/516091.html",
+      "title": "Linux内核存在21年历史漏洞，攻击者无需登录即可绕过防火墙",
+      "url": "https://www.freebuf.com/articles/system/516091.html",
+      "pubDate": "Fri, 04 Dec 2026 03:39:46 +0800",
+      "extra": {
+        "hover": "潜伏21年的Linux内核严重漏洞无需登录即可远程利用，可绕过防火墙访问受限服务，多发行版已推送修复补丁，无补丁可临时禁用IPv6。"
       }
     },
     {
@@ -35,6 +80,15 @@
       "pubDate": "Thu, 03 Dec 2026 10:55:49 +0800",
       "extra": {
         "hover": "NSA因AI实验室披露密码学突破，敦促立即加速后量子密码迁移，警示推迟迁移将致敏感信息暴露、成本上升、关键任务系统运行受扰。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/sectool/516182.html",
+      "title": "微信小程序 AI 自动化渗透测试平台",
+      "url": "https://www.freebuf.com/articles/sectool/516182.html",
+      "pubDate": "Thu, 03 Dec 2026 08:31:05 +0800",
+      "extra": {
+        "hover": "Minihunt：仅限授权的微信小程序渗透测试 AI 平台，Frida/CDP 操控并自动出报告。"
       }
     },
     {
@@ -125,60 +179,6 @@
       "pubDate": "Wed, 02 Dec 2026 19:00:23 +0800",
       "extra": {
         "hover": "Django修复高危Django4Shell漏洞，该漏洞可经GeoDjango表单触发，默认配置即可利用，可致任意文件写入、远程代码执行，用户需尽快升级。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/515729.html",
-      "title": "Node.js发布安全警报，三个主版本线存在高危漏洞",
-      "url": "https://www.freebuf.com/news/515729.html",
-      "pubDate": "Wed, 02 Dec 2026 15:56:29 +0800",
-      "extra": {
-        "hover": "Node.js针对26.x、24.x、22.x三个LTS版本线发布高危漏洞安全警报，12月9日前后推送修复补丁，停服旧版本无安全更新需尽快迁移。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/515769.html",
-      "title": "Java4Shell（CVE-2026-114938）漏洞披露，安全团队需立即排查运行时风险",
-      "url": "https://www.freebuf.com/news/515769.html",
-      "pubDate": "Wed, 02 Dec 2026 15:04:57 +0800",
-      "extra": {
-        "hover": "高危漏洞Java4Shell（CVE-2026-114938）可致远程代码执行，野外已现攻击尝试，安全团队需立即排查内嵌Java运行时并修复。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/515714.html",
-      "title": "思科推出Sec-ACE开源基准，评估AI Agent网安实战能力",
-      "url": "https://www.freebuf.com/articles/ai-security/515714.html",
-      "pubDate": "Wed, 02 Dec 2026 14:00:38 +0800",
-      "extra": {
-        "hover": "思科发布开源Sec-ACE基准，测试AI Agent真实网络安全工作能力，结果显示无模型能通吃所有场景，拒做攻击任务的模型防御排名更靠前。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/515709.html",
-      "title": "两款OpenAI模型攻破AISI加固网络靶场，NCSC敦促机构重估风险",
-      "url": "https://www.freebuf.com/articles/ai-security/515709.html",
-      "pubDate": "Wed, 02 Dec 2026 12:31:17 +0800",
-      "extra": {
-        "hover": "OpenAI两款模型自主攻破AISI加固企业网络靶场，NCSC警告AI攻击风险陡增，敦促机构立刻重估安全态势、落实核心防御。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/system/515712.html",
-      "title": "Windows Server存在LDAP签名绕过漏洞，可导致活动目录接管",
-      "url": "https://www.freebuf.com/articles/system/515712.html",
-      "pubDate": "Wed, 02 Dec 2026 12:05:21 +0800",
-      "extra": {
-        "hover": "Windows Server存在LDAP签名绕过严重漏洞，可被NTLM中继攻击利用导致活动目录接管，管理员需及时安装补丁做好防护。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/system/515713.html",
-      "title": "EDK II固件存在18年高危漏洞，可在系统启动前接管服务器",
-      "url": "https://www.freebuf.com/articles/system/515713.html",
-      "pubDate": "Wed, 02 Dec 2026 12:02:57 +0800",
-      "extra": {
-        "hover": "EDK II固件存在潜伏18年的高危漏洞，无需交互即可在系统启动前跨网接管服务器，安全启动也无法防御，需及时更新补丁。"
       }
     }
   ]
