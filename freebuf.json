@@ -1,6 +1,24 @@
 {
-  "updatedAt": 1796445461021,
+  "updatedAt": 1796478271366,
   "items": [
+    {
+      "id": "https://www.freebuf.com/news/516307.html",
+      "title": "商业iPhone间谍软件UltraMob潜入App Store，潜伏六个月未被发现",
+      "url": "https://www.freebuf.com/news/516307.html",
+      "pubDate": "Sat, 05 Dec 2026 11:25:22 +0800",
+      "extra": {
+        "hover": "商业iPhone间谍软件UltraMob伪装成工具应用潜入App Store，潜伏六个月未被发现，可窃取聊天、位置等敏感数据，现已被苹果下架。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/516308.html",
+      "title": "NIST呼吁紧急转向量子安全加密，Anthropic研究推动迁移提速",
+      "url": "https://www.freebuf.com/news/516308.html",
+      "pubDate": "Sat, 05 Dec 2026 06:47:40 +0800",
+      "extra": {
+        "hover": "受量子攻击风险倒逼，NIST呼吁紧急淘汰易被量子破解的加密算法，加快迁移至后量子加密标准，科技巨头集体响应支持。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/articles/ai-security/516209.html",
       "title": "阿里云被指向AI Agent注入提示词，索要本地敏感数据",
@@ -35,6 +53,15 @@
       "pubDate": "Fri, 04 Dec 2026 12:09:36 +0800",
       "extra": {
         "hover": "ARTEX关联服务器遭曝光，19个定制AI黑客技能被用于攻击韩国多家银行，致数万用户敏感信息泄露，相关攻击链路已被安全厂商披露。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/vuls/516289.html",
+      "title": "$1,500 AI 系统提示词泄露：使用这个 Burp Suite 配置",
+      "url": "https://www.freebuf.com/articles/vuls/516289.html",
+      "pubDate": "Fri, 04 Dec 2026 11:50:15 +0800",
+      "extra": {
+        "hover": "第三方域名泄露AI系统提示词与员工邮箱，赏金$1,500；Burp别只盯主域，关掉过滤器！"
       }
     },
     {
@@ -92,6 +119,15 @@
       }
     },
     {
+      "id": "https://www.freebuf.com/articles/516303.html",
+      "title": "AI 自主攻防走到哪一步了？来自 CyberKing 决赛的观察与思考",
+      "url": "https://www.freebuf.com/articles/516303.html",
+      "pubDate": "Thu, 03 Dec 2026 12:46:43 +0800",
+      "extra": {
+        "hover": "12支AI智能体共享靶场混战：拿下据点只是开始，守住才能称王；10/10踩蜜罐交出本机信息。"
+      }
+    },
+    {
       "id": "https://www.freebuf.com/news/515967.html",
       "title": "NSA敦促立即推进后量子密码迁移，AI实验室披露密码学突破",
       "url": "https://www.freebuf.com/news/515967.html",
@@ -143,42 +179,6 @@
       "pubDate": "Thu, 03 Dec 2026 06:00:32 +0800",
       "extra": {
         "hover": "历经三十年行业检验的ISC2 CISSP是全球公认的网络安全黄金认证，雇主认可度高、回报丰厚，是网安从业者职业晋升的硬核敲门砖。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/es/515919.html",
-      "title": "企业勒索赎金要求近乎翻倍，中位数达200万美元",
-      "url": "https://www.freebuf.com/articles/es/515919.html",
-      "pubDate": "Thu, 03 Dec 2026 05:00:56 +0800",
-      "extra": {
-        "hover": "Sophos《2026企业勒索软件态势报告》显示，企业勒索赎金中位数近翻倍达200万美元，虽恢复提速，仍存凭证入侵等防御短板。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/database/515889.html",
-      "title": "富士康确认发生数据泄露，黑客索要1500万美元威胁公开数据",
-      "url": "https://www.freebuf.com/articles/database/515889.html",
-      "pubDate": "Thu, 03 Dec 2026 04:26:35 +0800",
-      "extra": {
-        "hover": "富士康确认遭黑客入侵发生数据泄露，黑客勒索1500万美元赎金，威胁12月19日公开数据，核心业务暂未受影响。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/515859.html",
-      "title": "NSA敦促加快后量子密码落地，AI发展加剧加密破解风险",
-      "url": "https://www.freebuf.com/news/515859.html",
-      "pubDate": "Thu, 03 Dec 2026 01:51:13 +0800",
-      "extra": {
-        "hover": "NSA敦促加快后量子密码落地，AI、量子技术发展加剧加密体系破解风险，对手已在囤积加密数据待日后破译。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/515698.html",
-      "title": "FreeBuf早报 | 黑客在Hugging Face模型中植入窃密木马；新型TZRat安卓恶意软件静默劫持设备",
-      "url": "https://www.freebuf.com/news/515698.html",
-      "pubDate": "Wed, 02 Dec 2026 19:33:45 +0800",
-      "extra": {
-        "hover": "黑客在Hugging Face AI模型中植入窃密木马，诱导用户执行恶意命令盗取密码、加密钱包数据，相关恶意仓库已被封，请用户及时排查风险。"
       }
     }
   ]
