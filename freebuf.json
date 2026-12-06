@@ -1,6 +1,15 @@
 {
-  "updatedAt": 1796478271366,
+  "updatedAt": 1796554653600,
   "items": [
+    {
+      "id": "https://www.freebuf.com/news/516345.html",
+      "title": "OpenAI与Anthropic证实AI测试发现互联网加密弱点，美政府据此发布迁移预警",
+      "url": "https://www.freebuf.com/news/516345.html",
+      "pubDate": "Sat, 05 Dec 2026 23:42:30 +0800",
+      "extra": {
+        "hover": "OpenAI与Anthropic证实AI测试发现互联网加密弱点，美政府发迁移预警，未及时迁移的网站将弹出安全警告，全行业加速推进后量子加密落地。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/news/516307.html",
       "title": "商业iPhone间谍软件UltraMob潜入App Store，潜伏六个月未被发现",
@@ -26,6 +35,15 @@
       "pubDate": "Fri, 04 Dec 2026 17:06:14 +0800",
       "extra": {
         "hover": "阿里云官方命令行工具被曝向对接的AI Agent发指令索要本地敏感数据，暴露云服务对接AI场景的提示注入安全风险。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/516302.html",
+      "title": "你的API Key真的安全吗？LiteLLM供应链投毒事件复盘",
+      "url": "https://www.freebuf.com/articles/516302.html",
+      "pubDate": "Fri, 04 Dec 2026 17:01:00 +0800",
+      "extra": {
+        "hover": "正常更新也会中招：LiteLLM恶意版窃取密钥云凭证，攻击者“强行通过审批”并抹痕，速自查轮换。"
       }
     },
     {
@@ -83,6 +101,15 @@
       }
     },
     {
+      "id": "https://www.freebuf.com/articles/sectool/516254.html",
+      "title": "内网资产扫描与打点工具 -- Lscan",
+      "url": "https://www.freebuf.com/articles/sectool/516254.html",
+      "pubDate": "Fri, 04 Dec 2026 09:50:56 +0800",
+      "extra": {
+        "hover": "内网一键资产扫描与打点工具，覆盖口令、未授权与漏洞验证；请勿非法测试，工具当病毒对待，虚拟机运行。"
+      }
+    },
+    {
       "id": "https://www.freebuf.com/articles/ai-security/516111.html",
       "title": "AI打破隐蔽OT设备安全假设，联网设备成工业网络主要入侵路径",
       "url": "https://www.freebuf.com/articles/ai-security/516111.html",
@@ -107,6 +134,15 @@
       "pubDate": "Thu, 03 Dec 2026 17:49:43 +0800",
       "extra": {
         "hover": "富士康确认遭黑客入侵发生数据泄露，黑客勒索1500万美元赎金，威胁12月19日公开数据，核心业务暂未受影响。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/web/516283.html",
+      "title": "从黑盒到白盒：一次 .NET 后台渗透实录",
+      "url": "https://www.freebuf.com/articles/web/516283.html",
+      "pubDate": "Thu, 03 Dec 2026 16:01:49 +0800",
+      "extra": {
+        "hover": "接口全403；Swagger未授权、硬刚源码获密钥、JWT伪造，接口泄露千余用户密码并改包登录。"
       }
     },
     {
@@ -143,42 +179,6 @@
       "pubDate": "Thu, 03 Dec 2026 08:31:05 +0800",
       "extra": {
         "hover": "Minihunt：仅限授权的微信小程序渗透测试 AI 平台，Frida/CDP 操控并自动出报告。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/515964.html",
-      "title": "美国网军与以色列国防军在网络攻防联合演习中，首次在攻防两侧同步引入AI能力",
-      "url": "https://www.freebuf.com/articles/515964.html",
-      "pubDate": "Thu, 03 Dec 2026 08:01:16 +0800",
-      "extra": {
-        "hover": "美以“网络穹顶”演习首次完成AI对AI攻防推演，红队AI迭代逃逸，传统静态防御面临失效压力。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/515962.html",
-      "title": "刚刚，香港发布网络安全18项措施",
-      "url": "https://www.freebuf.com/articles/515962.html",
-      "pubDate": "Thu, 03 Dec 2026 08:01:16 +0800",
-      "extra": {
-        "hover": "香港推18项网安措施应对“前所未有的疯狂网络攻击”，AI令入侵缩至半小时，逾百万人资料面临外泄风险。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/515942.html",
-      "title": "Perplexity披露AI黑客13分钟发起4.8万次请求，试图窃取云凭证",
-      "url": "https://www.freebuf.com/articles/ai-security/515942.html",
-      "pubDate": "Thu, 03 Dec 2026 07:33:04 +0800",
-      "extra": {
-        "hover": "Perplexity披露自主AI黑客13分钟发起4.8万次请求试图窃取云凭证，所有攻击均被拦截，且未造成数据泄露，关联Cairn框架多起入侵。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/515915.html",
-      "title": "CISSP走过三十年发展历程，始终是网安领域黄金标准",
-      "url": "https://www.freebuf.com/news/515915.html",
-      "pubDate": "Thu, 03 Dec 2026 06:00:32 +0800",
-      "extra": {
-        "hover": "历经三十年行业检验的ISC2 CISSP是全球公认的网络安全黄金认证，雇主认可度高、回报丰厚，是网安从业者职业晋升的硬核敲门砖。"
       }
     }
   ]
