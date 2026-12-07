@@ -1,6 +1,51 @@
 {
-  "updatedAt": 1796554653600,
+  "updatedAt": 1796636954654,
   "items": [
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/516555.html",
+      "title": "研究：将恶意请求植入AI Agent计划，可绕过安全拒绝机制",
+      "url": "https://www.freebuf.com/articles/ai-security/516555.html",
+      "pubDate": "Mon, 07 Dec 2026 05:30:09 +0800",
+      "extra": {
+        "hover": "研究证实：将恶意请求植入AI Agent内部文档可绕过安全拒绝机制，聊天场景防护严密的模型执行任务时易遭提示注入攻击，可造成实际损害。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/516456.html",
+      "title": "Exchange 0Day漏洞遭在野利用，针对Outlook网页邮箱用户",
+      "url": "https://www.freebuf.com/news/516456.html",
+      "pubDate": "Mon, 07 Dec 2026 03:55:05 +0800",
+      "extra": {
+        "hover": "微软Exchange Server高危0day漏洞遭在野利用，可劫持OWA邮件会话，官方仅发临时缓解，停服旧版本永久存安全风险。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/516437.html",
+      "title": "NSA要求AI实验室暂停AI密码研究，正酝酿更严格管控措施",
+      "url": "https://www.freebuf.com/articles/ai-security/516437.html",
+      "pubDate": "Mon, 07 Dec 2026 01:47:37 +0800",
+      "extra": {
+        "hover": "NSA要求头部AI实验室暂停AI赋能加密研究、拟推严管，专家斥数学无垄断、管控不切实际，相关预警曾引发加密货币暴跌。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/web/516408.html",
+      "title": "蓝队视角的内存马查杀：Arthas 在 Tomcat 入侵分析中的实战应用",
+      "url": "https://www.freebuf.com/articles/web/516408.html",
+      "pubDate": "Sun, 06 Dec 2026 16:00:15 +0800",
+      "extra": {
+        "hover": "凌晨3点Tomcat告警，安全设备没报却不知Webshell在哪；内存马让传统查杀失效。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/es/516410.html",
+      "title": "重磅APT深度｜RedOps行动曝光：越南海莲花WeaveLotus瞄准东南亚军政机构，开源组件与弱口令成为国家级间谍突破口",
+      "url": "https://www.freebuf.com/articles/es/516410.html",
+      "pubDate": "Sun, 06 Dec 2026 11:56:01 +0800",
+      "extra": {
+        "hover": "海莲花RedOps不用零日，靠开源旧漏洞、默认密码攻入东南亚军政机构，批量窃取国防财政涉密文件。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/news/516345.html",
       "title": "OpenAI与Anthropic证实AI测试发现互联网加密弱点，美政府据此发布迁移预警",
@@ -26,6 +71,15 @@
       "pubDate": "Sat, 05 Dec 2026 06:47:40 +0800",
       "extra": {
         "hover": "受量子攻击风险倒逼，NIST呼吁紧急淘汰易被量子破解的加密算法，加快迁移至后量子加密标准，科技巨头集体响应支持。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/516170.html",
+      "title": "FreeBuf早报 | 企业勒索赎金要求近乎翻倍，中位数达200万美元；黑客正积极利用Acronis备份漏洞，未授权访问服务器敏感数据",
+      "url": "https://www.freebuf.com/news/516170.html",
+      "pubDate": "Fri, 04 Dec 2026 17:46:05 +0800",
+      "extra": {
+        "hover": "Sophos《2026企业勒索软件态势报告》显示，企业勒索赎金中位数近翻倍达200万美元，虽恢复提速，仍存凭证入侵等防御短板。"
       }
     },
     {
@@ -125,60 +179,6 @@
       "pubDate": "Fri, 04 Dec 2026 03:39:46 +0800",
       "extra": {
         "hover": "潜伏21年的Linux内核严重漏洞无需登录即可远程利用，可绕过防火墙访问受限服务，多发行版已推送修复补丁，无补丁可临时禁用IPv6。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/515947.html",
-      "title": "FreeBuf早报 | 富士康确认发生数据泄露；Django修复Django4Shell高危漏洞",
-      "url": "https://www.freebuf.com/news/515947.html",
-      "pubDate": "Thu, 03 Dec 2026 17:49:43 +0800",
-      "extra": {
-        "hover": "富士康确认遭黑客入侵发生数据泄露，黑客勒索1500万美元赎金，威胁12月19日公开数据，核心业务暂未受影响。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/web/516283.html",
-      "title": "从黑盒到白盒：一次 .NET 后台渗透实录",
-      "url": "https://www.freebuf.com/articles/web/516283.html",
-      "pubDate": "Thu, 03 Dec 2026 16:01:49 +0800",
-      "extra": {
-        "hover": "接口全403；Swagger未授权、硬刚源码获密钥、JWT伪造，接口泄露千余用户密码并改包登录。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/515953.html",
-      "title": "vBulletin高危漏洞PoC公开，未授权可远程执行代码",
-      "url": "https://www.freebuf.com/news/515953.html",
-      "pubDate": "Thu, 03 Dec 2026 15:03:45 +0800",
-      "extra": {
-        "hover": "vBulletin严重未授权RCE漏洞PoC已公开，单请求即可执行命令，多版本受影响、无官方临时缓解，管理员需尽快打补丁防范入侵。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/516303.html",
-      "title": "AI 自主攻防走到哪一步了？来自 CyberKing 决赛的观察与思考",
-      "url": "https://www.freebuf.com/articles/516303.html",
-      "pubDate": "Thu, 03 Dec 2026 12:46:43 +0800",
-      "extra": {
-        "hover": "12支AI智能体共享靶场混战：拿下据点只是开始，守住才能称王；10/10踩蜜罐交出本机信息。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/515967.html",
-      "title": "NSA敦促立即推进后量子密码迁移，AI实验室披露密码学突破",
-      "url": "https://www.freebuf.com/news/515967.html",
-      "pubDate": "Thu, 03 Dec 2026 10:55:49 +0800",
-      "extra": {
-        "hover": "NSA因AI实验室披露密码学突破，敦促立即加速后量子密码迁移，警示推迟迁移将致敏感信息暴露、成本上升、关键任务系统运行受扰。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/sectool/516182.html",
-      "title": "微信小程序 AI 自动化渗透测试平台",
-      "url": "https://www.freebuf.com/articles/sectool/516182.html",
-      "pubDate": "Thu, 03 Dec 2026 08:31:05 +0800",
-      "extra": {
-        "hover": "Minihunt：仅限授权的微信小程序渗透测试 AI 平台，Frida/CDP 操控并自动出报告。"
       }
     }
   ]
