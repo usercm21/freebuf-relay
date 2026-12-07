@@ -1,6 +1,51 @@
 {
-  "updatedAt": 1796636954654,
+  "updatedAt": 1796685816800,
   "items": [
+    {
+      "id": "https://www.freebuf.com/news/516617.html",
+      "title": "攻击者利用NVIDIA GPU漏洞入侵韩国国家AI数据中心，植入恶意软件",
+      "url": "https://www.freebuf.com/news/516617.html",
+      "pubDate": "Mon, 07 Dec 2026 09:54:03 +0800",
+      "extra": {
+        "hover": "攻击者利用NVIDIA GPU驱动漏洞攻破韩国国家AI数据中心，在部分虚拟机监控程序上植入恶意软件，暂未确认个人数据泄露，正开展排查处置。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/516612.html",
+      "title": "微软活动目录高危漏洞PoC发布，可致攻击者获取SYSTEM权限",
+      "url": "https://www.freebuf.com/news/516612.html",
+      "pubDate": "Mon, 07 Dec 2026 09:42:39 +0800",
+      "extra": {
+        "hover": "微软活动目录高危漏洞CVE-2026-118148 PoC已公开，低权限攻击者无需交互即可获Windows最高SYSTEM权限，管理员需尽快安装补丁。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/516621.html",
+      "title": "LG新能源遭遇网络攻击，全球15家电池厂暂停生产",
+      "url": "https://www.freebuf.com/news/516621.html",
+      "pubDate": "Mon, 07 Dec 2026 09:01:33 +0800",
+      "extra": {
+        "hover": "全球电池巨头LG新能源遭网络攻击，为防风险主动关停旗下15家工厂，目前7家已复产，暂未确认工控系统遭入侵，正推进剩余厂区复产。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/516587.html",
+      "title": "攻击者利用AntiFox AI工具入侵微软IIS服务器，窃取AWS凭证",
+      "url": "https://www.freebuf.com/news/516587.html",
+      "pubDate": "Mon, 07 Dec 2026 07:23:36 +0800",
+      "extra": {
+        "hover": "攻击者利用AntiFox AI工具入侵微软IIS服务器，植入Webshell窃取AWS生产密钥、操作S3数据，相关机构已发布检测处置指引。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/development/516568.html",
+      "title": "开源静态分析工具Zizmor发布，无需运行流水线检测CI/CD配置风险",
+      "url": "https://www.freebuf.com/articles/development/516568.html",
+      "pubDate": "Mon, 07 Dec 2026 06:00:06 +0800",
+      "extra": {
+        "hover": "开源静态分析工具Zizmor无需运行CI/CD流水线，即可离线检测GitHub Actions配置漏洞，防范凭据泄露、任意代码执行风险。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/articles/ai-security/516555.html",
       "title": "研究：将恶意请求植入AI Agent计划，可绕过安全拒绝机制",
@@ -26,6 +71,15 @@
       "pubDate": "Mon, 07 Dec 2026 01:47:37 +0800",
       "extra": {
         "hover": "NSA要求头部AI实验室暂停AI赋能加密研究、拟推严管，专家斥数学无垄断、管控不切实际，相关预警曾引发加密货币暴跌。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/515209.html",
+      "title": "AI Agent人工审批与守卫模型的失效分析",
+      "url": "https://www.freebuf.com/articles/ai-security/515209.html",
+      "pubDate": "Sun, 06 Dec 2026 18:12:47 +0800",
+      "extra": {
+        "hover": "本文分析的三个案例都已经进入执行阶段，攻击者针对的是执行前的最后几道检查。"
       }
     },
     {
@@ -56,12 +110,30 @@
       }
     },
     {
+      "id": "https://www.freebuf.com/articles/516361.html",
+      "title": "Agent 安全防御的自演化机制：从安全记忆到运行时策略自动生成",
+      "url": "https://www.freebuf.com/articles/516361.html",
+      "pubDate": "Sat, 05 Dec 2026 20:08:34 +0800",
+      "extra": {
+        "hover": "自演化安全防御让Agent从失败中学习，但策略投毒、自投毒与过度泛化可能使系统越学习越不安全。"
+      }
+    },
+    {
       "id": "https://www.freebuf.com/news/516307.html",
       "title": "商业iPhone间谍软件UltraMob潜入App Store，潜伏六个月未被发现",
       "url": "https://www.freebuf.com/news/516307.html",
       "pubDate": "Sat, 05 Dec 2026 11:25:22 +0800",
       "extra": {
         "hover": "商业iPhone间谍软件UltraMob伪装成工具应用潜入App Store，潜伏六个月未被发现，可窃取聊天、位置等敏感数据，现已被苹果下架。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/516393.html",
+      "title": "富士康中国员工数据疑似泄露，攻击者暗网索要1亿元赎金",
+      "url": "https://www.freebuf.com/news/516393.html",
+      "pubDate": "Sat, 05 Dec 2026 09:00:12 +0800",
+      "extra": {
+        "hover": "White Armor宣称窃取55GB敏感数据并索要1亿元赎金，威胁公开；鸿海证实部分系统遭攻击。"
       }
     },
     {
@@ -107,78 +179,6 @@
       "pubDate": "Fri, 04 Dec 2026 13:53:39 +0800",
       "extra": {
         "hover": "各位 Buffer 周末好，以下是本周「FreeBuf周报」，我们总结推荐了本周的热点资讯、一周好文，保证大家不错过本周的每一个重点！"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/system/516220.html",
-      "title": "新型Linux后门CJDoor曝光，可通过加密网络隐秘控制设备",
-      "url": "https://www.freebuf.com/articles/system/516220.html",
-      "pubDate": "Fri, 04 Dec 2026 13:27:46 +0800",
-      "extra": {
-        "hover": "新型Linux后门CJDoor曝光，可通过加密P2P网络隐秘控制设备，监听UDP端口规避常规监控，隐蔽性强，排查取证难度高。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/516212.html",
-      "title": "ARTEX关联服务器遭暴露，19个AI hacking skills用于韩国银行攻击",
-      "url": "https://www.freebuf.com/articles/ai-security/516212.html",
-      "pubDate": "Fri, 04 Dec 2026 12:09:36 +0800",
-      "extra": {
-        "hover": "ARTEX关联服务器遭曝光，19个定制AI黑客技能被用于攻击韩国多家银行，致数万用户敏感信息泄露，相关攻击链路已被安全厂商披露。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/vuls/516289.html",
-      "title": "$1,500 AI 系统提示词泄露：使用这个 Burp Suite 配置",
-      "url": "https://www.freebuf.com/articles/vuls/516289.html",
-      "pubDate": "Fri, 04 Dec 2026 11:50:15 +0800",
-      "extra": {
-        "hover": "第三方域名泄露AI系统提示词与员工邮箱，赏金$1,500；Burp别只盯主域，关掉过滤器！"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/516206.html",
-      "title": "黑客利用AI改造工具发起全球攻击，瞄准CyberPanel、cPanel及WordPress服务器",
-      "url": "https://www.freebuf.com/articles/ai-security/516206.html",
-      "pubDate": "Fri, 04 Dec 2026 11:28:58 +0800",
-      "extra": {
-        "hover": "黑客组织UAT-10147利用AI改造攻击工具，全球扫描探测CyberPanel、cPanel、WordPress服务器漏洞，未打补丁的公网系统面临极高入侵风险。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/514930.html",
-      "title": "Agent 权限突破：五条提示注入RCE路径",
-      "url": "https://www.freebuf.com/articles/ai-security/514930.html",
-      "pubDate": "Fri, 04 Dec 2026 09:51:04 +0800",
-      "extra": {
-        "hover": "本文分析五个这样的案例，按攻击所借助的机制分三类：Agent 改写自身配置（CVE-2025-53773、CurXecute），事件自动触发（Comment and Control），供应链投毒（Ag"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/sectool/516254.html",
-      "title": "内网资产扫描与打点工具 -- Lscan",
-      "url": "https://www.freebuf.com/articles/sectool/516254.html",
-      "pubDate": "Fri, 04 Dec 2026 09:50:56 +0800",
-      "extra": {
-        "hover": "内网一键资产扫描与打点工具，覆盖口令、未授权与漏洞验证；请勿非法测试，工具当病毒对待，虚拟机运行。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/516111.html",
-      "title": "AI打破隐蔽OT设备安全假设，联网设备成工业网络主要入侵路径",
-      "url": "https://www.freebuf.com/articles/ai-security/516111.html",
-      "pubDate": "Fri, 04 Dec 2026 05:30:57 +0800",
-      "extra": {
-        "hover": "SANS报告显示AI打破OT设备“隐蔽即安全”假设，联网设备成工业网络主要入侵路径，检测能力滞后，攻击可引发非计划停机甚至安全事故。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/system/516091.html",
-      "title": "Linux内核存在21年历史漏洞，攻击者无需登录即可绕过防火墙",
-      "url": "https://www.freebuf.com/articles/system/516091.html",
-      "pubDate": "Fri, 04 Dec 2026 03:39:46 +0800",
-      "extra": {
-        "hover": "潜伏21年的Linux内核严重漏洞无需登录即可远程利用，可绕过防火墙访问受限服务，多发行版已推送修复补丁，无补丁可临时禁用IPv6。"
       }
     }
   ]
