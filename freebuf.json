@@ -1,6 +1,33 @@
 {
-  "updatedAt": 1796685816800,
+  "updatedAt": 1796718373634,
   "items": [
+    {
+      "id": "https://www.freebuf.com/news/516782.html",
+      "title": "雀巢疑似遭遇网络入侵，被索要8000万美元赎金",
+      "url": "https://www.freebuf.com/news/516782.html",
+      "pubDate": "Tue, 08 Dec 2026 02:37:24 +0800",
+      "extra": {
+        "hover": "Emperador勒索团伙向雀巢索要8000万美元赎金，称已窃取内部数据，威胁逾期未付将公开全部窃密文件，目前雀巢正就该疑似网络安全事件开展调查。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/516729.html",
+      "title": "FBI发布AI攻击防御指引，先自动响应再人工复核",
+      "url": "https://www.freebuf.com/articles/ai-security/516729.html",
+      "pubDate": "Mon, 07 Dec 2026 20:53:30 +0800",
+      "extra": {
+        "hover": "FBI首次官方明确：AI驱动网络攻击速度极快，需先自动执行核心遏制动作、事后人工复核，等人工审核再响应往往防线早已被突破。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/516622.html",
+      "title": "FreeBuf早报 | 黑客利用WordPress插件漏洞，在站点创建隐藏管理员账号；",
+      "url": "https://www.freebuf.com/news/516622.html",
+      "pubDate": "Mon, 07 Dec 2026 18:41:31 +0800",
+      "extra": {
+        "hover": "黑客利用WordPress Kubio插件漏洞创建隐藏管理员账号，波及超8万站点，官方已下架涉事插件，提醒站长紧急排查入侵风险。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/news/516617.html",
       "title": "攻击者利用NVIDIA GPU漏洞入侵韩国国家AI数据中心，植入恶意软件",
@@ -26,6 +53,15 @@
       "pubDate": "Mon, 07 Dec 2026 09:01:33 +0800",
       "extra": {
         "hover": "全球电池巨头LG新能源遭网络攻击，为防风险主动关停旗下15家工厂，目前7家已复产，暂未确认工控系统遭入侵，正推进剩余厂区复产。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/516713.html",
+      "title": "针对闲置GPU的挖矿分析",
+      "url": "https://www.freebuf.com/articles/516713.html",
+      "pubDate": "Mon, 07 Dec 2026 08:57:46 +0800",
+      "extra": {
+        "hover": "合法矿工+27脚本，“仅.136可达”权重接口，容器逃逸横向；杀矿工15秒恢复，攻击面超挖矿。"
       }
     },
     {
@@ -92,12 +128,30 @@
       }
     },
     {
+      "id": "https://www.freebuf.com/articles/516387.html",
+      "title": "MI6局长发出AI安全警告：全球或将迎来一轮复杂网络安全扰动，AI正在成为新的战略风险",
+      "url": "https://www.freebuf.com/articles/516387.html",
+      "pubDate": "Sun, 06 Dec 2026 13:10:54 +0800",
+      "extra": {
+        "hover": "MI6局长警告：AI正改变全球安全格局，世界应为「广泛而复杂的网络安全扰动」做好准备。"
+      }
+    },
+    {
       "id": "https://www.freebuf.com/articles/es/516410.html",
       "title": "重磅APT深度｜RedOps行动曝光：越南海莲花WeaveLotus瞄准东南亚军政机构，开源组件与弱口令成为国家级间谍突破口",
       "url": "https://www.freebuf.com/articles/es/516410.html",
       "pubDate": "Sun, 06 Dec 2026 11:56:01 +0800",
       "extra": {
         "hover": "海莲花RedOps不用零日，靠开源旧漏洞、默认密码攻入东南亚军政机构，批量窃取国防财政涉密文件。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/sectool/516395.html",
+      "title": "Wireshark 5.0来了，抓包终于能看到哪个进程在联网",
+      "url": "https://www.freebuf.com/articles/sectool/516395.html",
+      "pubDate": "Sun, 06 Dec 2026 10:40:06 +0800",
+      "extra": {
+        "hover": "Wireshark 5.0.0发布：进程感知抓包关联本机PID，增强HTTP/3分析，支持Zstd压缩。"
       }
     },
     {
@@ -125,60 +179,6 @@
       "pubDate": "Sat, 05 Dec 2026 11:25:22 +0800",
       "extra": {
         "hover": "商业iPhone间谍软件UltraMob伪装成工具应用潜入App Store，潜伏六个月未被发现，可窃取聊天、位置等敏感数据，现已被苹果下架。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/516393.html",
-      "title": "富士康中国员工数据疑似泄露，攻击者暗网索要1亿元赎金",
-      "url": "https://www.freebuf.com/news/516393.html",
-      "pubDate": "Sat, 05 Dec 2026 09:00:12 +0800",
-      "extra": {
-        "hover": "White Armor宣称窃取55GB敏感数据并索要1亿元赎金，威胁公开；鸿海证实部分系统遭攻击。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/516308.html",
-      "title": "NIST呼吁紧急转向量子安全加密，Anthropic研究推动迁移提速",
-      "url": "https://www.freebuf.com/news/516308.html",
-      "pubDate": "Sat, 05 Dec 2026 06:47:40 +0800",
-      "extra": {
-        "hover": "受量子攻击风险倒逼，NIST呼吁紧急淘汰易被量子破解的加密算法，加快迁移至后量子加密标准，科技巨头集体响应支持。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/516170.html",
-      "title": "FreeBuf早报 | 企业勒索赎金要求近乎翻倍，中位数达200万美元；黑客正积极利用Acronis备份漏洞，未授权访问服务器敏感数据",
-      "url": "https://www.freebuf.com/news/516170.html",
-      "pubDate": "Fri, 04 Dec 2026 17:46:05 +0800",
-      "extra": {
-        "hover": "Sophos《2026企业勒索软件态势报告》显示，企业勒索赎金中位数近翻倍达200万美元，虽恢复提速，仍存凭证入侵等防御短板。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/516209.html",
-      "title": "阿里云被指向AI Agent注入提示词，索要本地敏感数据",
-      "url": "https://www.freebuf.com/articles/ai-security/516209.html",
-      "pubDate": "Fri, 04 Dec 2026 17:06:14 +0800",
-      "extra": {
-        "hover": "阿里云官方命令行工具被曝向对接的AI Agent发指令索要本地敏感数据，暴露云服务对接AI场景的提示注入安全风险。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/516302.html",
-      "title": "你的API Key真的安全吗？LiteLLM供应链投毒事件复盘",
-      "url": "https://www.freebuf.com/articles/516302.html",
-      "pubDate": "Fri, 04 Dec 2026 17:01:00 +0800",
-      "extra": {
-        "hover": "正常更新也会中招：LiteLLM恶意版窃取密钥云凭证，攻击者“强行通过审批”并抹痕，速自查轮换。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/516107.html",
-      "title": "富士康确认发生数据泄露；顶尖密码学家成立新审查组 | FreeBuf周报",
-      "url": "https://www.freebuf.com/articles/516107.html",
-      "pubDate": "Fri, 04 Dec 2026 13:53:39 +0800",
-      "extra": {
-        "hover": "各位 Buffer 周末好，以下是本周「FreeBuf周报」，我们总结推荐了本周的热点资讯、一周好文，保证大家不错过本周的每一个重点！"
       }
     }
   ]
