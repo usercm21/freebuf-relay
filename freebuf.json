@@ -1,6 +1,69 @@
 {
-  "updatedAt": 1796792920659,
+  "updatedAt": 1796842513369,
   "items": [
+    {
+      "id": "https://www.freebuf.com/articles/system/517136.html",
+      "title": "IIS2Bleed：研究人员将7.5分Windows漏洞转化为IIS服务器未授权RCE",
+      "url": "https://www.freebuf.com/articles/system/517136.html",
+      "pubDate": "Wed, 09 Dec 2026 12:34:21 +0800",
+      "extra": {
+        "hover": "研究人员将微软评7.5分的Windows漏洞IIS2Bleed转化为未授权RCE，默认配置即可触发，危害严重，管理员需尽快安装补丁修复。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/517188.html",
+      "title": "英国政府发布国家网络行动计划，拟禁止公共机构支付勒索赎金",
+      "url": "https://www.freebuf.com/news/517188.html",
+      "pubDate": "Wed, 09 Dec 2026 11:10:50 +0800",
+      "extra": {
+        "hover": "英国2026年12月推出国家网络行动计划，距宣布拟禁止公共机构、部分关键基础设施运营商支付勒索赎金仅6天，配套强制上报、AI防护等举措严打勒索软件攻击。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/517091.html",
+      "title": "Anthropic更新Claude使用政策，禁止开发密码破解新方法",
+      "url": "https://www.freebuf.com/articles/ai-security/517091.html",
+      "pubDate": "Wed, 09 Dec 2026 10:22:38 +0800",
+      "extra": {
+        "hover": "Anthropic更新Claude使用规则，禁止用其研发密码破解方法，AI已可自主发现加密体系弱点、威胁网络安全，倒逼行业加快加密迁移、收紧AI安全管控。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/517157.html",
+      "title": "Kubernetes披露两个高危漏洞，可执行代码并窃取集群Secrets",
+      "url": "https://www.freebuf.com/news/517157.html",
+      "pubDate": "Wed, 09 Dec 2026 08:56:14 +0800",
+      "extra": {
+        "hover": "Kubernetes披露两个高危漏洞，已认证攻击者可借此执行代码、窃取集群Secrets，官方已发布补丁，暂未发现在野利用，运维需及时升级。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/517161.html",
+      "title": "联想USB-C扩展坞可被篡改伪装为隐藏键盘，攻击多台接入笔记本",
+      "url": "https://www.freebuf.com/news/517161.html",
+      "pubDate": "Wed, 09 Dec 2026 08:45:06 +0800",
+      "extra": {
+        "hover": "联想USB-C扩展坞存安全缺陷，可被篡改为隐藏键盘向多台接入笔记本发送恶意指令，重装系统也难清除，目前暂无修复方案，企业需警惕共享工位外设风险。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/database/517176.html",
+      "title": "雀巢遭网络攻击，被勒索8000 万美元",
+      "url": "https://www.freebuf.com/articles/database/517176.html",
+      "pubDate": "Wed, 09 Dec 2026 08:20:57 +0800",
+      "extra": {
+        "hover": "雀巢调查网安事件；团伙称窃36万文件索8000万美元并威胁12月26日公开；多地攻击致停产、港口受扰。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/517179.html",
+      "title": "AI智能体进入攻击链，关基防御如何应对“机器速度”——从CISA最新警报看攻击组织方式的变化",
+      "url": "https://www.freebuf.com/articles/517179.html",
+      "pubDate": "Wed, 09 Dec 2026 08:02:13 +0800",
+      "extra": {
+        "hover": "CISA警报：智能体数小时拿特权，关基窗口被极限压缩；说不清为何暴露即关停，按“机器速度”重塑防线。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/articles/web/517022.html",
       "title": "我如何在 www.google.com 上发现一个 RCE 漏洞",
@@ -35,6 +98,15 @@
       "pubDate": "Tue, 08 Dec 2026 10:25:55 +0800",
       "extra": {
         "hover": "TeamViewer修复CVSS满分10.0的可导致远程代码执行的高危漏洞链，已上线临时防护，强烈敦促用户立即升级，临时防护不可替代安全更新。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/vuls/517183.html",
+      "title": "AI不是“自动黑客”，而是老手的“加速器”——CrowdStrike披露Apereo CAS五天三案",
+      "url": "https://www.freebuf.com/articles/vuls/517183.html",
+      "pubDate": "Tue, 08 Dec 2026 08:26:13 +0800",
+      "extra": {
+        "hover": "五天三案！CAS未公开SpEL漏洞连陷三组织，“机器速度”代理攻击令防守窗口收窄，AI放大老手能力。"
       }
     },
     {
@@ -101,84 +173,12 @@
       }
     },
     {
-      "id": "https://www.freebuf.com/news/516587.html",
-      "title": "攻击者利用AntiFox AI工具入侵微软IIS服务器，窃取AWS凭证",
-      "url": "https://www.freebuf.com/news/516587.html",
-      "pubDate": "Mon, 07 Dec 2026 07:23:36 +0800",
+      "id": "https://www.freebuf.com/articles/sectool/516869.html",
+      "title": "实测Open Suite：开源Burp替代品75秒扫完100项审计打出2万请求，10个高危",
+      "url": "https://www.freebuf.com/articles/sectool/516869.html",
+      "pubDate": "Mon, 07 Dec 2026 08:56:35 +0800",
       "extra": {
-        "hover": "攻击者利用AntiFox AI工具入侵微软IIS服务器，植入Webshell窃取AWS生产密钥、操作S3数据，相关机构已发布检测处置指引。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/development/516568.html",
-      "title": "开源静态分析工具Zizmor发布，无需运行流水线检测CI/CD配置风险",
-      "url": "https://www.freebuf.com/articles/development/516568.html",
-      "pubDate": "Mon, 07 Dec 2026 06:00:06 +0800",
-      "extra": {
-        "hover": "开源静态分析工具Zizmor无需运行CI/CD流水线，即可离线检测GitHub Actions配置漏洞，防范凭据泄露、任意代码执行风险。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/516555.html",
-      "title": "研究：将恶意请求植入AI Agent计划，可绕过安全拒绝机制",
-      "url": "https://www.freebuf.com/articles/ai-security/516555.html",
-      "pubDate": "Mon, 07 Dec 2026 05:30:09 +0800",
-      "extra": {
-        "hover": "研究证实：将恶意请求植入AI Agent内部文档可绕过安全拒绝机制，聊天场景防护严密的模型执行任务时易遭提示注入攻击，可造成实际损害。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/516456.html",
-      "title": "Exchange 0Day漏洞遭在野利用，针对Outlook网页邮箱用户",
-      "url": "https://www.freebuf.com/news/516456.html",
-      "pubDate": "Mon, 07 Dec 2026 03:55:05 +0800",
-      "extra": {
-        "hover": "微软Exchange Server高危0day漏洞遭在野利用，可劫持OWA邮件会话，官方仅发临时缓解，停服旧版本永久存安全风险。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/516437.html",
-      "title": "NSA要求AI实验室暂停AI密码研究，正酝酿更严格管控措施",
-      "url": "https://www.freebuf.com/articles/ai-security/516437.html",
-      "pubDate": "Mon, 07 Dec 2026 01:47:37 +0800",
-      "extra": {
-        "hover": "NSA要求头部AI实验室暂停AI赋能加密研究、拟推严管，专家斥数学无垄断、管控不切实际，相关预警曾引发加密货币暴跌。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/515209.html",
-      "title": "AI Agent人工审批与守卫模型的失效分析",
-      "url": "https://www.freebuf.com/articles/ai-security/515209.html",
-      "pubDate": "Sun, 06 Dec 2026 18:12:47 +0800",
-      "extra": {
-        "hover": "本文分析的三个案例都已经进入执行阶段，攻击者针对的是执行前的最后几道检查。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/web/516408.html",
-      "title": "蓝队视角的内存马查杀：Arthas 在 Tomcat 入侵分析中的实战应用",
-      "url": "https://www.freebuf.com/articles/web/516408.html",
-      "pubDate": "Sun, 06 Dec 2026 16:00:15 +0800",
-      "extra": {
-        "hover": "凌晨3点Tomcat告警，安全设备没报却不知Webshell在哪；内存马让传统查杀失效。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/516387.html",
-      "title": "MI6局长发出AI安全警告：全球或将迎来一轮复杂网络安全扰动，AI正在成为新的战略风险",
-      "url": "https://www.freebuf.com/articles/516387.html",
-      "pubDate": "Sun, 06 Dec 2026 13:10:54 +0800",
-      "extra": {
-        "hover": "MI6局长警告：AI正改变全球安全格局，世界应为「广泛而复杂的网络安全扰动」做好准备。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/es/516410.html",
-      "title": "重磅APT深度｜RedOps行动曝光：越南海莲花WeaveLotus瞄准东南亚军政机构，开源组件与弱口令成为国家级间谍突破口",
-      "url": "https://www.freebuf.com/articles/es/516410.html",
-      "pubDate": "Sun, 06 Dec 2026 11:56:01 +0800",
-      "extra": {
-        "hover": "海莲花RedOps不用零日，靠开源旧漏洞、默认密码攻入东南亚军政机构，批量窃取国防财政涉密文件。"
+        "hover": "开源Burp替代实测：75秒2万请求，真站开Balanced档就是事故。"
       }
     }
   ]
