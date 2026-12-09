@@ -1,6 +1,42 @@
 {
-  "updatedAt": 1796718373634,
+  "updatedAt": 1796792920659,
   "items": [
+    {
+      "id": "https://www.freebuf.com/articles/web/517022.html",
+      "title": "我如何在 www.google.com 上发现一个 RCE 漏洞",
+      "url": "https://www.freebuf.com/articles/web/517022.html",
+      "pubDate": "Tue, 08 Dec 2026 23:06:05 +0800",
+      "extra": {
+        "hover": "表单把我的答案编译为模板，SSTI在www.google.com上运行了我的Python代码。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/system/516912.html",
+      "title": "Linux两周发布超2300份CVE公告，含存在9年的TCP端口劫持漏洞",
+      "url": "https://www.freebuf.com/articles/system/516912.html",
+      "pubDate": "Tue, 08 Dec 2026 16:50:18 +0800",
+      "extra": {
+        "hover": "Linux两周发布超2300份CVE公告，含潜伏9年、本地无权限即可利用的TCP端口劫持高危漏洞，用户需尽快升级内核防范攻击风险。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/516836.html",
+      "title": "FreeBuf早报 | LG新能源遭遇网络攻击，全球15家电池厂暂停生产",
+      "url": "https://www.freebuf.com/news/516836.html",
+      "pubDate": "Tue, 08 Dec 2026 16:23:16 +0800",
+      "extra": {
+        "hover": "全球电池巨头LG新能源遭网络攻击，为防风险主动关停旗下15家工厂，目前7家已复产，暂未确认工控系统遭入侵，正推进剩余厂区复产。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/516891.html",
+      "title": "TeamViewer修复最高危漏洞链，可导致远程代码执行",
+      "url": "https://www.freebuf.com/news/516891.html",
+      "pubDate": "Tue, 08 Dec 2026 10:25:55 +0800",
+      "extra": {
+        "hover": "TeamViewer修复CVSS满分10.0的可导致远程代码执行的高危漏洞链，已上线临时防护，强烈敦促用户立即升级，临时防护不可替代安全更新。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/news/516782.html",
       "title": "雀巢疑似遭遇网络入侵，被索要8000万美元赎金",
@@ -143,42 +179,6 @@
       "pubDate": "Sun, 06 Dec 2026 11:56:01 +0800",
       "extra": {
         "hover": "海莲花RedOps不用零日，靠开源旧漏洞、默认密码攻入东南亚军政机构，批量窃取国防财政涉密文件。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/sectool/516395.html",
-      "title": "Wireshark 5.0来了，抓包终于能看到哪个进程在联网",
-      "url": "https://www.freebuf.com/articles/sectool/516395.html",
-      "pubDate": "Sun, 06 Dec 2026 10:40:06 +0800",
-      "extra": {
-        "hover": "Wireshark 5.0.0发布：进程感知抓包关联本机PID，增强HTTP/3分析，支持Zstd压缩。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/516345.html",
-      "title": "OpenAI与Anthropic证实AI测试发现互联网加密弱点，美政府据此发布迁移预警",
-      "url": "https://www.freebuf.com/news/516345.html",
-      "pubDate": "Sat, 05 Dec 2026 23:42:30 +0800",
-      "extra": {
-        "hover": "OpenAI与Anthropic证实AI测试发现互联网加密弱点，美政府发迁移预警，未及时迁移的网站将弹出安全警告，全行业加速推进后量子加密落地。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/516361.html",
-      "title": "Agent 安全防御的自演化机制：从安全记忆到运行时策略自动生成",
-      "url": "https://www.freebuf.com/articles/516361.html",
-      "pubDate": "Sat, 05 Dec 2026 20:08:34 +0800",
-      "extra": {
-        "hover": "自演化安全防御让Agent从失败中学习，但策略投毒、自投毒与过度泛化可能使系统越学习越不安全。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/516307.html",
-      "title": "商业iPhone间谍软件UltraMob潜入App Store，潜伏六个月未被发现",
-      "url": "https://www.freebuf.com/news/516307.html",
-      "pubDate": "Sat, 05 Dec 2026 11:25:22 +0800",
-      "extra": {
-        "hover": "商业iPhone间谍软件UltraMob伪装成工具应用潜入App Store，潜伏六个月未被发现，可窃取聊天、位置等敏感数据，现已被苹果下架。"
       }
     }
   ]
