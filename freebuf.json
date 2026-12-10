@@ -1,6 +1,60 @@
 {
-  "updatedAt": 1796842513369,
+  "updatedAt": 1796889833935,
   "items": [
+    {
+      "id": "https://www.freebuf.com/news/517349.html",
+      "title": "派拓网络警告PAN-OS遭在野利用，可触发防火墙崩溃",
+      "url": "https://www.freebuf.com/news/517349.html",
+      "pubDate": "Thu, 10 Dec 2026 05:37:40 +0800",
+      "extra": {
+        "hover": "派拓网络警告高危PAN-OS漏洞已遭在野利用，未打补丁设备可被攻击致崩溃断网，另有root提权风险，需尽快打补丁加固。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/517337.html",
+      "title": "NGINX曝出新型漏洞，无需登录即可泄露服务器内存",
+      "url": "https://www.freebuf.com/news/517337.html",
+      "pubDate": "Thu, 10 Dec 2026 04:49:06 +0800",
+      "extra": {
+        "hover": "NGINX曝出CVE-2026-141133高危漏洞，攻击者无需登录即可读取服务器内存数据，多版本受影响，需及时升级防范。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/517271.html",
+      "title": "微软NemesIIS高危漏洞补丁发布数小时，即遭大规模利用",
+      "url": "https://www.freebuf.com/news/517271.html",
+      "pubDate": "Wed, 09 Dec 2026 23:31:28 +0800",
+      "extra": {
+        "hover": "微软IIS高危NemesIIS漏洞补丁发布数小时即遭大规模利用，无需认证即可执行代码，已现勒索攻击前置迹象，务必尽快安装补丁并重启系统。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/system/517253.html",
+      "title": "Linux glibc曝26年历史漏洞，攻击者可提权执行代码",
+      "url": "https://www.freebuf.com/articles/system/517253.html",
+      "pubDate": "Wed, 09 Dec 2026 16:19:47 +0800",
+      "extra": {
+        "hover": "Linux glibc曝出存在26年的高危漏洞，可被利用提权、执行恶意代码，管理员需及时排查修复相关风险。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/517238.html",
+      "title": "当漏洞挖掘被AI接管，安全工程师的护城河还剩什么？",
+      "url": "https://www.freebuf.com/articles/517238.html",
+      "pubDate": "Wed, 09 Dec 2026 15:44:00 +0800",
+      "extra": {
+        "hover": "AI接管基础攻防和代码审计，安全经验还有用吗？五道护城河：业务风险、信任、AI流水线、人性、落地。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/517221.html",
+      "title": "黑客囤积数百GitHub账号数月，集中散播Mops Stealer窃密程序",
+      "url": "https://www.freebuf.com/news/517221.html",
+      "pubDate": "Wed, 09 Dec 2026 12:50:53 +0800",
+      "extra": {
+        "hover": "黑客囤积数百休眠GitHub账号集中散播Mops Stealer窃密程序，伪装成游戏作弊器等窃取浏览器、钱包、AI工具等多类敏感凭证，平台处置后仍有大量恶意副本残留。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/articles/system/517136.html",
       "title": "IIS2Bleed：研究人员将7.5分Windows漏洞转化为IIS服务器未授权RCE",
@@ -8,6 +62,15 @@
       "pubDate": "Wed, 09 Dec 2026 12:34:21 +0800",
       "extra": {
         "hover": "研究人员将微软评7.5分的Windows漏洞IIS2Bleed转化为未授权RCE，默认配置即可触发，危害严重，管理员需尽快安装补丁修复。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/517063.html",
+      "title": "FreeBuf早报 | 美国司法部公布追加起诉书，Megaspeed涉数十亿美元英伟达芯片走私",
+      "url": "https://www.freebuf.com/news/517063.html",
+      "pubDate": "Wed, 09 Dec 2026 11:10:52 +0800",
+      "extra": {
+        "hover": "美司法部提起刑事指控，Megaspeed涉数十亿美元英伟达AI芯片对华走私，关联英伟达CEO涉间谍绯闻案。"
       }
     },
     {
@@ -26,6 +89,24 @@
       "pubDate": "Wed, 09 Dec 2026 10:22:38 +0800",
       "extra": {
         "hover": "Anthropic更新Claude使用规则，禁止用其研发密码破解方法，AI已可自主发现加密体系弱点、威胁网络安全，倒逼行业加快加密迁移、收紧AI安全管控。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/vuls/515860.html",
+      "title": "一个 AI 网关，偷走全公司的模型密钥",
+      "url": "https://www.freebuf.com/articles/vuls/515860.html",
+      "pubDate": "Wed, 09 Dec 2026 10:13:50 +0800",
+      "extra": {
+        "hover": "这条链最值得记住的是：AI 网关不是管道，是凭证和信任的集中点。企业把最敏感的东西——所有模型的密钥、所有对话内容——交给了它，却往往只把它当成一个转发工具来运维。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/vuls/515861.html",
+      "title": "从 SELECT 到 SYSADMIN：SQL Copilot 提权",
+      "url": "https://www.freebuf.com/articles/vuls/515861.html",
+      "pubDate": "Wed, 09 Dec 2026 10:13:26 +0800",
+      "extra": {
+        "hover": "这些研究指向同一个结论：Copilot 生成的 SQL 能不能被信任，取决于执行前的那一道守卫够不够结实。而现实中很多守卫，弱得超乎想象。"
       }
     },
     {
@@ -74,6 +155,15 @@
       }
     },
     {
+      "id": "https://www.freebuf.com/articles/517264.html",
+      "title": "从涉诈站点到域控：五台机器、十一步，一条走通的链",
+      "url": "https://www.freebuf.com/articles/517264.html",
+      "pubDate": "Tue, 08 Dec 2026 17:07:16 +0800",
+      "extra": {
+        "hover": "仿冒投资返利诈骗靶场，境外Ubuntu套转发；改个名字就成域管，备份泄露比getshell更难收场。"
+      }
+    },
+    {
       "id": "https://www.freebuf.com/articles/system/516912.html",
       "title": "Linux两周发布超2300份CVE公告，含存在9年的TCP端口劫持漏洞",
       "url": "https://www.freebuf.com/articles/system/516912.html",
@@ -89,96 +179,6 @@
       "pubDate": "Tue, 08 Dec 2026 16:23:16 +0800",
       "extra": {
         "hover": "全球电池巨头LG新能源遭网络攻击，为防风险主动关停旗下15家工厂，目前7家已复产，暂未确认工控系统遭入侵，正推进剩余厂区复产。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/516891.html",
-      "title": "TeamViewer修复最高危漏洞链，可导致远程代码执行",
-      "url": "https://www.freebuf.com/news/516891.html",
-      "pubDate": "Tue, 08 Dec 2026 10:25:55 +0800",
-      "extra": {
-        "hover": "TeamViewer修复CVSS满分10.0的可导致远程代码执行的高危漏洞链，已上线临时防护，强烈敦促用户立即升级，临时防护不可替代安全更新。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/vuls/517183.html",
-      "title": "AI不是“自动黑客”，而是老手的“加速器”——CrowdStrike披露Apereo CAS五天三案",
-      "url": "https://www.freebuf.com/articles/vuls/517183.html",
-      "pubDate": "Tue, 08 Dec 2026 08:26:13 +0800",
-      "extra": {
-        "hover": "五天三案！CAS未公开SpEL漏洞连陷三组织，“机器速度”代理攻击令防守窗口收窄，AI放大老手能力。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/516782.html",
-      "title": "雀巢疑似遭遇网络入侵，被索要8000万美元赎金",
-      "url": "https://www.freebuf.com/news/516782.html",
-      "pubDate": "Tue, 08 Dec 2026 02:37:24 +0800",
-      "extra": {
-        "hover": "Emperador勒索团伙向雀巢索要8000万美元赎金，称已窃取内部数据，威胁逾期未付将公开全部窃密文件，目前雀巢正就该疑似网络安全事件开展调查。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/516729.html",
-      "title": "FBI发布AI攻击防御指引，先自动响应再人工复核",
-      "url": "https://www.freebuf.com/articles/ai-security/516729.html",
-      "pubDate": "Mon, 07 Dec 2026 20:53:30 +0800",
-      "extra": {
-        "hover": "FBI首次官方明确：AI驱动网络攻击速度极快，需先自动执行核心遏制动作、事后人工复核，等人工审核再响应往往防线早已被突破。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/516622.html",
-      "title": "FreeBuf早报 | 黑客利用WordPress插件漏洞，在站点创建隐藏管理员账号；",
-      "url": "https://www.freebuf.com/news/516622.html",
-      "pubDate": "Mon, 07 Dec 2026 18:41:31 +0800",
-      "extra": {
-        "hover": "黑客利用WordPress Kubio插件漏洞创建隐藏管理员账号，波及超8万站点，官方已下架涉事插件，提醒站长紧急排查入侵风险。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/516617.html",
-      "title": "攻击者利用NVIDIA GPU漏洞入侵韩国国家AI数据中心，植入恶意软件",
-      "url": "https://www.freebuf.com/news/516617.html",
-      "pubDate": "Mon, 07 Dec 2026 09:54:03 +0800",
-      "extra": {
-        "hover": "攻击者利用NVIDIA GPU驱动漏洞攻破韩国国家AI数据中心，在部分虚拟机监控程序上植入恶意软件，暂未确认个人数据泄露，正开展排查处置。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/516612.html",
-      "title": "微软活动目录高危漏洞PoC发布，可致攻击者获取SYSTEM权限",
-      "url": "https://www.freebuf.com/news/516612.html",
-      "pubDate": "Mon, 07 Dec 2026 09:42:39 +0800",
-      "extra": {
-        "hover": "微软活动目录高危漏洞CVE-2026-118148 PoC已公开，低权限攻击者无需交互即可获Windows最高SYSTEM权限，管理员需尽快安装补丁。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/516621.html",
-      "title": "LG新能源遭遇网络攻击，全球15家电池厂暂停生产",
-      "url": "https://www.freebuf.com/news/516621.html",
-      "pubDate": "Mon, 07 Dec 2026 09:01:33 +0800",
-      "extra": {
-        "hover": "全球电池巨头LG新能源遭网络攻击，为防风险主动关停旗下15家工厂，目前7家已复产，暂未确认工控系统遭入侵，正推进剩余厂区复产。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/516713.html",
-      "title": "针对闲置GPU的挖矿分析",
-      "url": "https://www.freebuf.com/articles/516713.html",
-      "pubDate": "Mon, 07 Dec 2026 08:57:46 +0800",
-      "extra": {
-        "hover": "合法矿工+27脚本，“仅.136可达”权重接口，容器逃逸横向；杀矿工15秒恢复，攻击面超挖矿。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/sectool/516869.html",
-      "title": "实测Open Suite：开源Burp替代品75秒扫完100项审计打出2万请求，10个高危",
-      "url": "https://www.freebuf.com/articles/sectool/516869.html",
-      "pubDate": "Mon, 07 Dec 2026 08:56:35 +0800",
-      "extra": {
-        "hover": "开源Burp替代实测：75秒2万请求，真站开Balanced档就是事故。"
       }
     }
   ]
