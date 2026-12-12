@@ -1,6 +1,15 @@
 {
-  "updatedAt": 1797008441953,
+  "updatedAt": 1797064944014,
   "items": [
+    {
+      "id": "https://www.freebuf.com/articles/system/517816.html",
+      "title": "AI 攻击背景下的处理器安全",
+      "url": "https://www.freebuf.com/articles/system/517816.html",
+      "pubDate": "Sat, 12 Dec 2026 09:14:48 +0800",
+      "extra": {
+        "hover": "AI可自动利用补丁漏洞，入侵不到三小时获高权限；处理器漏洞又能绕过软件防护，须从设计阶段防御。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/articles/517770.html",
       "title": "拆解Pentera Apps测试逻辑，还原AI Agent攻击推理流程",
@@ -8,6 +17,15 @@
       "pubDate": "Fri, 11 Dec 2026 18:10:00 +0800",
       "extra": {
         "hover": "Pentera的AI渗透Agent实测发现，零售站点结账流程存在致命漏洞，攻击者仅花1美分就能买走599.99美元的电视，还能伪造管理员权限。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/517801.html",
+      "title": "PhantomPulse RAT新增进程内PowerShell能力，采用加密区块链C2通信",
+      "url": "https://www.freebuf.com/news/517801.html",
+      "pubDate": "Fri, 11 Dec 2026 16:08:55 +0800",
+      "extra": {
+        "hover": "PhantomPulse RAT新增进程内PowerShell能力，采用加密区块链C2通信，直接削弱防御方原有检测、阻断手段，隐蔽性大幅提升。"
       }
     },
     {
@@ -161,24 +179,6 @@
       "pubDate": "Wed, 09 Dec 2026 15:44:00 +0800",
       "extra": {
         "hover": "AI接管基础攻防和代码审计，安全经验还有用吗？五道护城河：业务风险、信任、AI流水线、人性、落地。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/517221.html",
-      "title": "黑客囤积数百GitHub账号数月，集中散播Mops Stealer窃密程序",
-      "url": "https://www.freebuf.com/news/517221.html",
-      "pubDate": "Wed, 09 Dec 2026 12:50:53 +0800",
-      "extra": {
-        "hover": "黑客囤积数百休眠GitHub账号集中散播Mops Stealer窃密程序，伪装成游戏作弊器等窃取浏览器、钱包、AI工具等多类敏感凭证，平台处置后仍有大量恶意副本残留。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/system/517136.html",
-      "title": "IIS2Bleed：研究人员将7.5分Windows漏洞转化为IIS服务器未授权RCE",
-      "url": "https://www.freebuf.com/articles/system/517136.html",
-      "pubDate": "Wed, 09 Dec 2026 12:34:21 +0800",
-      "extra": {
-        "hover": "研究人员将微软评7.5分的Windows漏洞IIS2Bleed转化为未授权RCE，默认配置即可触发，危害严重，管理员需尽快安装补丁修复。"
       }
     }
   ]
