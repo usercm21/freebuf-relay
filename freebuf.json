@@ -1,6 +1,24 @@
 {
-  "updatedAt": 1797064944014,
+  "updatedAt": 1797169929389,
   "items": [
+    {
+      "id": "https://www.freebuf.com/news/517851.html",
+      "title": "微软披露ShadowWraith Windows后门，可在内存中编译运行C#代码",
+      "url": "https://www.freebuf.com/news/517851.html",
+      "pubDate": "Sat, 12 Dec 2026 15:14:28 +0800",
+      "extra": {
+        "hover": "微软披露疑似俄Turla组织的ShadowWraith Windows后门，可内存编译C#代码，正攻击亚中东、乌克兰目标。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/517877.html",
+      "title": "美国拟推 AI 模型下载实名制，开源 AI 走向去中心化？",
+      "url": "https://www.freebuf.com/articles/517877.html",
+      "pubDate": "Sat, 12 Dec 2026 14:08:28 +0800",
+      "extra": {
+        "hover": "MiniMax以“Save it.”公布磁力链接，回应TRACE Act；平台违规最高罚5万美元。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/articles/system/517816.html",
       "title": "AI 攻击背景下的处理器安全",
@@ -29,18 +47,18 @@
       }
     },
     {
-      "id": "https://www.freebuf.com/articles/vuls/515860.html",
+      "id": "https://www.freebuf.com/articles/ai-security/515860.html",
       "title": "一个 AI 网关，偷走全公司的模型密钥",
-      "url": "https://www.freebuf.com/articles/vuls/515860.html",
+      "url": "https://www.freebuf.com/articles/ai-security/515860.html",
       "pubDate": "Fri, 11 Dec 2026 14:18:18 +0800",
       "extra": {
         "hover": "这条链最值得记住的是：AI 网关不是管道，是凭证和信任的集中点。企业把最敏感的东西——所有模型的密钥、所有对话内容——交给了它，却往往只把它当成一个转发工具来运维。"
       }
     },
     {
-      "id": "https://www.freebuf.com/articles/vuls/515861.html",
+      "id": "https://www.freebuf.com/articles/ai-security/515861.html",
       "title": "从 SELECT 到 SYSADMIN：SQL Copilot 提权",
-      "url": "https://www.freebuf.com/articles/vuls/515861.html",
+      "url": "https://www.freebuf.com/articles/ai-security/515861.html",
       "pubDate": "Fri, 11 Dec 2026 14:16:36 +0800",
       "extra": {
         "hover": "这些研究指向同一个结论：Copilot 生成的 SQL 能不能被信任，取决于执行前的那一道守卫够不够结实。而现实中很多守卫，弱得超乎想象。"
@@ -161,24 +179,6 @@
       "pubDate": "Wed, 09 Dec 2026 23:31:28 +0800",
       "extra": {
         "hover": "微软IIS高危NemesIIS漏洞补丁发布数小时即遭大规模利用，无需认证即可执行代码，已现勒索攻击前置迹象，务必尽快安装补丁并重启系统。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/system/517253.html",
-      "title": "Linux glibc曝26年历史漏洞，攻击者可提权执行代码",
-      "url": "https://www.freebuf.com/articles/system/517253.html",
-      "pubDate": "Wed, 09 Dec 2026 16:19:47 +0800",
-      "extra": {
-        "hover": "Linux glibc曝出存在26年的高危漏洞，可被利用提权、执行恶意代码，管理员需及时排查修复相关风险。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/517238.html",
-      "title": "当漏洞挖掘被AI接管，安全工程师的护城河还剩什么？",
-      "url": "https://www.freebuf.com/articles/517238.html",
-      "pubDate": "Wed, 09 Dec 2026 15:44:00 +0800",
-      "extra": {
-        "hover": "AI接管基础攻防和代码审计，安全经验还有用吗？五道护城河：业务风险、信任、AI流水线、人性、落地。"
       }
     }
   ]
