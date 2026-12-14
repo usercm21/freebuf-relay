@@ -1,6 +1,33 @@
 {
-  "updatedAt": 1797223756895,
+  "updatedAt": 1797284689774,
   "items": [
+    {
+      "id": "https://www.freebuf.com/articles/development/518056.html",
+      "title": "CISA预警Vite编码不当RCE漏洞，漏洞已遭在野利用",
+      "url": "https://www.freebuf.com/articles/development/518056.html",
+      "pubDate": "Mon, 14 Dec 2026 08:41:22 +0800",
+      "extra": {
+        "hover": "CISA预警Vite高危RCE漏洞已遭在野利用，无需认证即可远程执行代码，官方已发布修复版本，相关方需尽快升级、排查入侵痕迹。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/518042.html",
+      "title": "AiSOC发布开源AI安全运营中心，AI负责调查人工最终决策",
+      "url": "https://www.freebuf.com/news/518042.html",
+      "pubDate": "Mon, 14 Dec 2026 07:00:23 +0800",
+      "extra": {
+        "hover": "开源AI安全运营中心AiSOC发布，AI承担告警调查，全流程可追溯，因暂无法证明AI自主处置的可靠性，所有响应需经人工审批，规则重质不重量，无付费锁定。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/517993.html",
+      "title": "攻击者通过ARTEX利用NemesIIS漏洞，13小时入侵80余台美国政府服务器",
+      "url": "https://www.freebuf.com/news/517993.html",
+      "pubDate": "Mon, 14 Dec 2026 04:36:29 +0800",
+      "extra": {
+        "hover": "攻击者利用NemesIIS高危漏洞仅13小时就入侵81台美国各级政府服务器并植入Webshell，该漏洞CVSS评分9.8，已被CISA纳入重点风险清单。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/news/517851.html",
       "title": "微软披露ShadowWraith Windows后门，可在内存中编译运行C#代码",
@@ -152,33 +179,6 @@
       "pubDate": "Thu, 10 Dec 2026 19:34:59 +0800",
       "extra": {
         "hover": "微软IIS高危NemesIIS漏洞补丁发布数小时即遭大规模利用，无需认证即可执行代码，已现勒索攻击前置迹象，务必尽快安装补丁并重启系统。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/517496.html",
-      "title": "MopMonk AI发布网络安全专用LLM，漏洞利用能力提升58%",
-      "url": "https://www.freebuf.com/articles/ai-security/517496.html",
-      "pubDate": "Thu, 10 Dec 2026 15:16:09 +0800",
-      "extra": {
-        "hover": "MopMonk AI发布专攻漏洞利用的网络安全大模型，能力较基座提升58%，超部分前沿模型，或降低恶意攻击门槛，需严格管控。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/517729.html",
-      "title": "安卓逆向 -- libtprt.so 反 Frida 机制分析与绕过",
-      "url": "https://www.freebuf.com/articles/517729.html",
-      "pubDate": "Thu, 10 Dec 2026 14:44:50 +0800",
-      "extra": {
-        "hover": "libtprt.so 如何检测 Frida？开启即卡死、il2cpp 不加载；对比 frida/florida 找特征绕过。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/vuls/517575.html",
-      "title": "NemesIIS 检测 Playbook",
-      "url": "https://www.freebuf.com/articles/vuls/517575.html",
-      "pubDate": "Thu, 10 Dec 2026 10:59:34 +0800",
-      "extra": {
-        "hover": "检测狩猎分诊：攻击者只需特制GET、无需登录；IIS/ASP.NET RCE修复到利用仅一天。"
       }
     }
   ]
