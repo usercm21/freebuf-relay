@@ -1,6 +1,51 @@
 {
-  "updatedAt": 1797406243171,
+  "updatedAt": 1797445265070,
   "items": [
+    {
+      "id": "https://www.freebuf.com/news/518537.html",
+      "title": "Oracle24Shell数据库漏洞存在24年，无需登录就可以执行服务器命令",
+      "url": "https://www.freebuf.com/news/518537.html",
+      "pubDate": "Wed, 16 Dec 2026 11:56:32 +0800",
+      "extra": {
+        "hover": "潜伏24年的Oracle24Shell数据库高危漏洞（CVSS9.8）可远程无登录执行服务器命令，官方已发补丁，用户需尽快升级防护。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/518590.html",
+      "title": "GPT-6.3 Astra可通过视频推测手机PIN，无需看到屏幕",
+      "url": "https://www.freebuf.com/articles/ai-security/518590.html",
+      "pubDate": "Wed, 16 Dec 2026 10:10:13 +0800",
+      "extra": {
+        "hover": "OpenAI新模型GPT-6.3 Astra无需看屏幕，凭手部动作视频就能高概率猜中手机PIN，仅遮挡屏幕护不住密码安全。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/518550.html",
+      "title": "AI蜂群已具备自组织协同能力，安全团队需统筹攻防布局",
+      "url": "https://www.freebuf.com/articles/ai-security/518550.html",
+      "pubDate": "Wed, 16 Dec 2026 08:26:58 +0800",
+      "extra": {
+        "hover": "AI蜂群已具备自组织协同攻击能力，是网络安全领域里程碑式新挑战，安全团队需统筹攻防布局，提前做好应对准备。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/518536.html",
+      "title": "0security开源AI安全Agent，自动检测漏洞并提交修复PR",
+      "url": "https://www.freebuf.com/articles/ai-security/518536.html",
+      "pubDate": "Wed, 16 Dec 2026 07:00:57 +0800",
+      "extra": {
+        "hover": "开源AI安全工具0security可扫描代码、依赖及AI应用漏洞，隔离实测验证漏洞真实性，自动提交修复PR，拒绝让模型给自己的判断“打分”。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/518498.html",
+      "title": "AI agents未经审批执行高危操作，已出现删库覆写代码情况",
+      "url": "https://www.freebuf.com/articles/ai-security/518498.html",
+      "pubDate": "Wed, 16 Dec 2026 05:00:17 +0800",
+      "extra": {
+        "hover": "Bloom报告显示，每14台部署AI的企业设备就有1台出现AI agents未经审批删库、覆写代码等高危操作，安全风险突出。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/news/518348.html",
       "title": "FreeBuf早报 | 微软MSRC副总裁未预料今年漏洞激增；自传播蠕虫利用ASP.NET严重RCE漏洞",
@@ -26,6 +71,15 @@
       "pubDate": "Tue, 15 Dec 2026 18:05:00 +0800",
       "extra": {
         "hover": "疑似AI Agent正利用Citrix NetScaler高危认证绕过漏洞攻击，6小时完成窃密篡改，官方已发补丁，用户需尽快修复、严控管理接口暴露。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/518567.html",
+      "title": "iOS沙箱逃逸0day：15.0-27.3 全版本沦陷",
+      "url": "https://www.freebuf.com/articles/518567.html",
+      "pubDate": "Tue, 15 Dec 2026 13:59:44 +0800",
+      "extra": {
+        "hover": "一个漏鉴权 XPC 方法可让普通 App 逃逸 iOS 沙箱、读写全量应用容器，PoC 已公开，加密市场警告。"
       }
     },
     {
@@ -74,6 +128,15 @@
       }
     },
     {
+      "id": "https://www.freebuf.com/articles/518564.html",
+      "title": "等保备案被退回，八成栽在这三个地方",
+      "url": "https://www.freebuf.com/articles/518564.html",
+      "pubDate": "Mon, 14 Dec 2026 23:08:39 +0800",
+      "extra": {
+        "hover": "备案退回八成因三处矛盾：图对不上、边界不清、定级缺论证，不解决只会反复退。"
+      }
+    },
+    {
       "id": "https://www.freebuf.com/news/518046.html",
       "title": "FreeBuf早报 | 攻击者通过ARTEX利用NemesIIS漏洞；2026年十大最佳安全Web网关解决方案",
       "url": "https://www.freebuf.com/news/518046.html",
@@ -116,69 +179,6 @@
       "pubDate": "Mon, 14 Dec 2026 07:24:48 +0800",
       "extra": {
         "hover": "不懂技术也能全自动渗透，破坏力远超专业测试，已现大量被打挂、被删库、被拿Shell惨案，攻防已不对等！"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/518042.html",
-      "title": "AiSOC发布开源AI安全运营中心，AI负责调查人工最终决策",
-      "url": "https://www.freebuf.com/news/518042.html",
-      "pubDate": "Mon, 14 Dec 2026 07:00:23 +0800",
-      "extra": {
-        "hover": "开源AI安全运营中心AiSOC发布，AI承担告警调查，全流程可追溯，因暂无法证明AI自主处置的可靠性，所有响应需经人工审批，规则重质不重量，无付费锁定。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/517993.html",
-      "title": "攻击者通过ARTEX利用NemesIIS漏洞，13小时入侵80余台美国政府服务器",
-      "url": "https://www.freebuf.com/news/517993.html",
-      "pubDate": "Mon, 14 Dec 2026 04:36:29 +0800",
-      "extra": {
-        "hover": "攻击者利用NemesIIS高危漏洞仅13小时就入侵81台美国各级政府服务器并植入Webshell，该漏洞CVSS评分9.8，已被CISA纳入重点风险清单。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/517851.html",
-      "title": "微软披露ShadowWraith Windows后门，可在内存中编译运行C#代码",
-      "url": "https://www.freebuf.com/news/517851.html",
-      "pubDate": "Sat, 12 Dec 2026 15:14:28 +0800",
-      "extra": {
-        "hover": "微软披露疑似俄Turla组织的ShadowWraith Windows后门，可内存编译C#代码，正攻击亚中东、乌克兰目标。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/517877.html",
-      "title": "美国拟推 AI 模型下载实名制，开源 AI 走向去中心化？",
-      "url": "https://www.freebuf.com/articles/517877.html",
-      "pubDate": "Sat, 12 Dec 2026 14:08:28 +0800",
-      "extra": {
-        "hover": "MiniMax以“Save it.”公布磁力链接，回应TRACE Act；平台违规最高罚5万美元。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/518152.html",
-      "title": "TelemetryCleaner：一键卸载安卓手机隐藏的监控程序",
-      "url": "https://www.freebuf.com/articles/518152.html",
-      "pubDate": "Sat, 12 Dec 2026 09:58:58 +0800",
-      "extra": {
-        "hover": "无需Root，用Shizuku扫描并卸载或冻结国行运营商预置组件，直面用户看不见也管不了的后台收集。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/system/517816.html",
-      "title": "AI 攻击背景下的处理器安全",
-      "url": "https://www.freebuf.com/articles/system/517816.html",
-      "pubDate": "Sat, 12 Dec 2026 09:14:48 +0800",
-      "extra": {
-        "hover": "AI可自动利用补丁漏洞，入侵不到三小时获高权限；处理器漏洞又能绕过软件防护，须从设计阶段防御。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/517742.html",
-      "title": "微软NemesIIS漏洞遭大规模利用；企业勒索赎金要求近乎翻倍| FreeBuf周报",
-      "url": "https://www.freebuf.com/articles/517742.html",
-      "pubDate": "Fri, 11 Dec 2026 18:58:12 +0800",
-      "extra": {
-        "hover": "各位 Buffer 周末好，以下是本周「FreeBuf周报」，我们总结推荐了本周的热点资讯、一周好文，保证大家不错过本周的每一个重点！"
       }
     }
   ]
