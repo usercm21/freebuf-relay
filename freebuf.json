@@ -1,6 +1,42 @@
 {
-  "updatedAt": 1797445265070,
+  "updatedAt": 1797467325231,
   "items": [
+    {
+      "id": "https://www.freebuf.com/news/518666.html",
+      "title": "新型Rust后门Pendlock仅在攻击者批准设备运行，规避安全检测",
+      "url": "https://www.freebuf.com/news/518666.html",
+      "pubDate": "Wed, 16 Dec 2026 20:46:11 +0800",
+      "extra": {
+        "hover": "新型Rust后门Pendlock仅在攻击者批准的设备上运行，绑定单台设备规避安全检测，关联勒索组织，已入侵多国机构。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/518624.html",
+      "title": "两名Redis工程师GitHub账号遭劫持，攻击瞄准Linux软件包签名密钥",
+      "url": "https://www.freebuf.com/news/518624.html",
+      "pubDate": "Wed, 16 Dec 2026 18:24:08 +0800",
+      "extra": {
+        "hover": "两名Redis工程师GitHub账号遭劫持，Linux软件包签名密钥或遭泄露，用户需暂停自动升级、固定版本防范恶意投毒。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/network/518611.html",
+      "title": "重建全球软件安全基础，跳出逐洞补丁循环",
+      "url": "https://www.freebuf.com/articles/network/518611.html",
+      "pubDate": "Wed, 16 Dec 2026 17:16:04 +0800",
+      "extra": {
+        "hover": "逐洞补丁模式已彻底失效，AI加速下漏洞发现速度远超修复节奏，全行业刹车失灵撞向风险高墙，必须重建原生安全软件栈，从根源铲除整类漏洞。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/518592.html",
+      "title": "黑客利用CVSS 10.0分SAP NetWeaver漏洞，定向攻击特权账户",
+      "url": "https://www.freebuf.com/news/518592.html",
+      "pubDate": "Wed, 16 Dec 2026 15:54:02 +0800",
+      "extra": {
+        "hover": "黑客正利用CVSS 10.0分的SAP NetWeaver高危漏洞，无需授权即可冒充特权账户完全接管系统，补丁发布仅一月即遭在野攻击，企业需紧急排查。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/news/518537.html",
       "title": "Oracle24Shell数据库漏洞存在24年，无需登录就可以执行服务器命令",
@@ -83,6 +119,15 @@
       }
     },
     {
+      "id": "https://www.freebuf.com/articles/518433.html",
+      "title": "人工智能产业的另一面：灰黑产与刑事犯罪的新高地",
+      "url": "https://www.freebuf.com/articles/518433.html",
+      "pubDate": "Tue, 15 Dec 2026 12:12:05 +0800",
+      "extra": {
+        "hover": "AI成灰黑产新高地：有人辩称“页面上能看到”，却伪造签名盗算力、制黄、诈骗洗钱，最高面临20年监禁。"
+      }
+    },
+    {
       "id": "https://www.freebuf.com/articles/ai-security/518357.html",
       "title": "AI红队常遗漏5条攻击路径，均有真实案例支撑",
       "url": "https://www.freebuf.com/articles/ai-security/518357.html",
@@ -134,51 +179,6 @@
       "pubDate": "Mon, 14 Dec 2026 23:08:39 +0800",
       "extra": {
         "hover": "备案退回八成因三处矛盾：图对不上、边界不清、定级缺论证，不解决只会反复退。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/518046.html",
-      "title": "FreeBuf早报 | 攻击者通过ARTEX利用NemesIIS漏洞；2026年十大最佳安全Web网关解决方案",
-      "url": "https://www.freebuf.com/news/518046.html",
-      "pubDate": "Mon, 14 Dec 2026 16:22:26 +0800",
-      "extra": {
-        "hover": "攻击者利用NemesIIS高危漏洞仅13小时就入侵81台美国各级政府服务器并植入Webshell，该漏洞CVSS评分9.8，已被CISA纳入重点风险清单。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/development/518056.html",
-      "title": "CISA预警Vite编码不当RCE漏洞，漏洞已遭在野利用",
-      "url": "https://www.freebuf.com/articles/development/518056.html",
-      "pubDate": "Mon, 14 Dec 2026 08:41:22 +0800",
-      "extra": {
-        "hover": "CISA预警Vite高危RCE漏洞已遭在野利用，无需认证即可远程执行代码，官方已发布修复版本，相关方需尽快升级、排查入侵痕迹。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/vuls/518159.html",
-      "title": "全年漏洞暴涨 474%！深度剖析微软 12 月补丁日：从 IIS 动态编译注入到混合云 Syncjacking 提权",
-      "url": "https://www.freebuf.com/articles/vuls/518159.html",
-      "pubDate": "Mon, 14 Dec 2026 08:27:32 +0800",
-      "extra": {
-        "hover": "微软12月补丁日爆出1,526个CVE创纪录，6个重点漏洞中2个已在野利用，Web侧IIS漏洞可单请求RCE，攻击者正狂刷0-Day。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/endpoint/518341.html",
-      "title": "微软如何把这款Windows后门ShadowWraith从内存里“挖”出来？",
-      "url": "https://www.freebuf.com/articles/endpoint/518341.html",
-      "pubDate": "Mon, 14 Dec 2026 08:13:59 +0800",
-      "extra": {
-        "hover": "微软.NET后门ShadowWraith可内存编译C#、四层加密；未命名漏洞，防御靠检测狩猎。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/518164.html",
-      "title": "ARTEX 式多智能体渗透已成常态，传统防御失效，语义诱导、蜜罐牵制、针对 AI 渗透 Agent 的新型蓝队对抗手段",
-      "url": "https://www.freebuf.com/articles/518164.html",
-      "pubDate": "Mon, 14 Dec 2026 07:24:48 +0800",
-      "extra": {
-        "hover": "不懂技术也能全自动渗透，破坏力远超专业测试，已现大量被打挂、被删库、被拿Shell惨案，攻防已不对等！"
       }
     }
   ]
