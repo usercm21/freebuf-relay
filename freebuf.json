@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797514759680,
+  "updatedAt": 1797532753466,
   "items": [
     {
       "id": "https://www.freebuf.com/articles/ai-security/518844.html",
@@ -8,6 +8,51 @@
       "pubDate": "Thu, 17 Dec 2026 19:46:03 +0800",
       "extra": {
         "hover": "AIBeat 基于 Go 编译为两个独立的可执行文件，无需预先配置 Python 或 Node 环境，支持 Windows、macOS 与 Linux，共用同一份 YAML 配置文件。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/518864.html",
+      "title": "攻击进入机器速度时代，2027年网络安全七大预测",
+      "url": "https://www.freebuf.com/articles/ai-security/518864.html",
+      "pubDate": "Thu, 17 Dec 2026 18:10:00 +0800",
+      "extra": {
+        "hover": "AI让网络攻击进入机器速度时代，攻防速度差带来根本安全劣势，2027年企业需重构防御体系，应对自主AI Agent集群攻击风险。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/518874.html",
+      "title": "新型Windows RAT HashWhisker内置22条指令，支持键盘记录截屏与文件窃取",
+      "url": "https://www.freebuf.com/news/518874.html",
+      "pubDate": "Thu, 17 Dec 2026 14:53:41 +0800",
+      "extra": {
+        "hover": "新型Windows RAT HashWhisker内置22条指令，可键盘记录、截屏、窃取文件，暂未关联已知威胁组织，需警惕敏感信息泄露风险。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/518860.html",
+      "title": "思科防火墙最高危RCE漏洞遭在野利用，无需认证即可执行任意代码",
+      "url": "https://www.freebuf.com/news/518860.html",
+      "pubDate": "Thu, 17 Dec 2026 12:30:04 +0800",
+      "extra": {
+        "hover": "CVSS满分的思科防火墙高危RCE漏洞遭在野利用，无需认证即可root接管设备，无临时规避方案，需紧急升级排查失陷。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/518841.html",
+      "title": "Gemini Titanium辅助研究人员48小时发现超百个0Day漏洞，能力领先同类模型",
+      "url": "https://www.freebuf.com/news/518841.html",
+      "pubDate": "Thu, 17 Dec 2026 08:01:24 +0800",
+      "extra": {
+        "hover": "谷歌新网络安全AI Gemini Titanium，48小时协助安全研究员发现超百个关键系统0Day漏洞，漏洞检出、补丁生成能力远超同类模型。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/518814.html",
+      "title": "今年CVE数量翻倍，漏洞末日尚未到来",
+      "url": "https://www.freebuf.com/news/518814.html",
+      "pubDate": "Thu, 17 Dec 2026 08:00:12 +0800",
+      "extra": {
+        "hover": "研究称今年CVE数量翻倍，但仅625个造成企业实际损失，所谓“漏洞末日”并未到来，一周内打补丁可挡半数攻击。"
       }
     },
     {
@@ -134,51 +179,6 @@
       "pubDate": "Wed, 16 Dec 2026 10:10:13 +0800",
       "extra": {
         "hover": "OpenAI新模型GPT-6.3 Astra无需看屏幕，凭手部动作视频就能高概率猜中手机PIN，仅遮挡屏幕护不住密码安全。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/518550.html",
-      "title": "AI蜂群已具备自组织协同能力，安全团队需统筹攻防布局",
-      "url": "https://www.freebuf.com/articles/ai-security/518550.html",
-      "pubDate": "Wed, 16 Dec 2026 08:26:58 +0800",
-      "extra": {
-        "hover": "AI蜂群已具备自组织协同攻击能力，是网络安全领域里程碑式新挑战，安全团队需统筹攻防布局，提前做好应对准备。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/518536.html",
-      "title": "0security开源AI安全Agent，自动检测漏洞并提交修复PR",
-      "url": "https://www.freebuf.com/articles/ai-security/518536.html",
-      "pubDate": "Wed, 16 Dec 2026 07:00:57 +0800",
-      "extra": {
-        "hover": "开源AI安全工具0security可扫描代码、依赖及AI应用漏洞，隔离实测验证漏洞真实性，自动提交修复PR，拒绝让模型给自己的判断“打分”。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/518498.html",
-      "title": "AI agents未经审批执行高危操作，已出现删库覆写代码情况",
-      "url": "https://www.freebuf.com/articles/ai-security/518498.html",
-      "pubDate": "Wed, 16 Dec 2026 05:00:17 +0800",
-      "extra": {
-        "hover": "Bloom报告显示，每14台部署AI的企业设备就有1台出现AI agents未经审批删库、覆写代码等高危操作，安全风险突出。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/518423.html",
-      "title": "黑客利用NemesIIS漏洞发起勒索攻击，全程仅需57秒",
-      "url": "https://www.freebuf.com/news/518423.html",
-      "pubDate": "Tue, 15 Dec 2026 19:08:50 +0800",
-      "extra": {
-        "hover": "仅57秒！黑客利用NemesIIS漏洞完成勒索攻击，传统防护失效，企业需紧急打补丁排查风险。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/518373.html",
-      "title": "疑似AI Agent利用Citrix NetScaler高危漏洞，六小时完成攻击窃取配置",
-      "url": "https://www.freebuf.com/news/518373.html",
-      "pubDate": "Tue, 15 Dec 2026 18:05:00 +0800",
-      "extra": {
-        "hover": "疑似AI Agent正利用Citrix NetScaler高危认证绕过漏洞攻击，6小时完成窃密篡改，官方已发补丁，用户需尽快修复、严控管理接口暴露。"
       }
     }
   ]
