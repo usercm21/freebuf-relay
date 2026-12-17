@@ -1,6 +1,24 @@
 {
-  "updatedAt": 1797467325231,
+  "updatedAt": 1797488846828,
   "items": [
+    {
+      "id": "https://www.freebuf.com/articles/system/518678.html",
+      "title": "Linux内核Dirty Wrap漏洞披露，无权限用户可跨主流发行版获取root",
+      "url": "https://www.freebuf.com/articles/system/518678.html",
+      "pubDate": "Thu, 17 Dec 2026 00:56:51 +0800",
+      "extra": {
+        "hover": "Linux内核曝Dirty Wrap高危漏洞，无权限用户可获root权限、实现容器逃逸，主流发行版受影响，修复补丁已发布。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/518695.html",
+      "title": "据报AI攻击利用NemesIIS漏洞，入侵美国司法部系统",
+      "url": "https://www.freebuf.com/articles/ai-security/518695.html",
+      "pubDate": "Wed, 16 Dec 2026 22:01:39 +0800",
+      "extra": {
+        "hover": "AI驱动攻击利用微软NemesIIS高危漏洞入侵美司法部应急系统，该漏洞已遭大规模利用，出现自传播蠕虫，仅打补丁难消风险。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/news/518666.html",
       "title": "新型Rust后门Pendlock仅在攻击者批准设备运行，规避安全检测",
@@ -11,12 +29,30 @@
       }
     },
     {
+      "id": "https://www.freebuf.com/articles/network/518680.html",
+      "title": "AI推高加密失效风险，威胁程度或超千年虫问题",
+      "url": "https://www.freebuf.com/articles/network/518680.html",
+      "pubDate": "Wed, 16 Dec 2026 19:47:31 +0800",
+      "extra": {
+        "hover": "AI推高现有加密体系失效风险，威胁甚于千年虫，“先截获后解密”攻击已现，企业加密升级缺盘点、缺资金、缺人才，应对窗口极为紧迫。"
+      }
+    },
+    {
       "id": "https://www.freebuf.com/news/518624.html",
       "title": "两名Redis工程师GitHub账号遭劫持，攻击瞄准Linux软件包签名密钥",
       "url": "https://www.freebuf.com/news/518624.html",
       "pubDate": "Wed, 16 Dec 2026 18:24:08 +0800",
       "extra": {
         "hover": "两名Redis工程师GitHub账号遭劫持，Linux软件包签名密钥或遭泄露，用户需暂停自动升级、固定版本防范恶意投毒。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/518671.html",
+      "title": "OpenAI展示自适应漏洞利用AI技术，攻击中可动态调整执行策略",
+      "url": "https://www.freebuf.com/articles/ai-security/518671.html",
+      "pubDate": "Wed, 16 Dec 2026 17:32:44 +0800",
+      "extra": {
+        "hover": "OpenAI展示可在攻击执行中动态调整策略的自适应漏洞利用AI，传统利用程序全部失效的高负载场景下它次次成功，高复杂度漏洞风险需重估。"
       }
     },
     {
@@ -35,6 +71,15 @@
       "pubDate": "Wed, 16 Dec 2026 15:54:02 +0800",
       "extra": {
         "hover": "黑客正利用CVSS 10.0分的SAP NetWeaver高危漏洞，无需授权即可冒充特权账户完全接管系统，补丁发布仅一月即遭在野攻击，企业需紧急排查。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/518487.html",
+      "title": "FreeBuf早报 | 微软警告Windows更新可能致PC无法启动，已发布带外紧急补丁",
+      "url": "https://www.freebuf.com/news/518487.html",
+      "pubDate": "Wed, 16 Dec 2026 13:27:38 +0800",
+      "extra": {
+        "hover": "微软发布紧急带外补丁，修复此前Windows热补丁导致企业PC签名校验失败、无法启动的故障，补丁安装后无需重启即可生效。"
       }
     },
     {
@@ -134,51 +179,6 @@
       "pubDate": "Tue, 15 Dec 2026 11:02:46 +0800",
       "extra": {
         "hover": "AI红队常漏5条绕开模型的外围攻击路径，已有多起真实攻击案例，别等入侵复盘才后知后觉发现测试盲区。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/518324.html",
-      "title": "ModSecurity修复高危漏洞，攻击者无需登录就可窃密致Apache崩溃",
-      "url": "https://www.freebuf.com/news/518324.html",
-      "pubDate": "Tue, 15 Dec 2026 09:14:46 +0800",
-      "extra": {
-        "hover": "ModSecurity曝出高危漏洞，攻击者无需登录即可窃取服务器机密、致Apache崩溃，官方已发布修复补丁，请相关用户尽快升级。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/518389.html",
-      "title": "探访黑帽大会网络运营中心，处置会议现场各类网络威胁",
-      "url": "https://www.freebuf.com/news/518389.html",
-      "pubDate": "Tue, 15 Dec 2026 09:11:00 +0800",
-      "extra": {
-        "hover": "黑帽欧洲大会设专属网络运营中心，安全分析师轮班值守，拦截恶意攻击、处置网络风险，为参会安全从业者、白帽及恶意黑客筑牢高难度场景下的网络防线。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/518331.html",
-      "title": "AI辅助供应链攻击借道依茨软件传播，波及数百家机构",
-      "url": "https://www.freebuf.com/articles/ai-security/518331.html",
-      "pubDate": "Tue, 15 Dec 2026 08:29:01 +0800",
-      "extra": {
-        "hover": "AI辅助供应链攻击攻陷道依茨软件更新渠道，两小时迭代7次恶意脚本，大幅压缩防御窗口，波及数百家机构超千台设备大肆窃取敏感凭证。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/518310.html",
-      "title": "微软MSRC副总裁Tom Gallagher坦言未预料今年漏洞激增，详解补丁响应与防护建议",
-      "url": "https://www.freebuf.com/news/518310.html",
-      "pubDate": "Tue, 15 Dec 2026 07:30:30 +0800",
-      "extra": {
-        "hover": "微软MSRC副总裁坦言未预料今年漏洞激增，详解补丁响应机制，提及AI赋能漏洞响应流程，为企业尤其是小型IT团队给出补丁部署、安全防护建议。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/518564.html",
-      "title": "等保备案被退回，八成栽在这三个地方",
-      "url": "https://www.freebuf.com/articles/518564.html",
-      "pubDate": "Mon, 14 Dec 2026 23:08:39 +0800",
-      "extra": {
-        "hover": "备案退回八成因三处矛盾：图对不上、边界不清、定级缺论证，不解决只会反复退。"
       }
     }
   ]
