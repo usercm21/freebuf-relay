@@ -1,6 +1,15 @@
 {
-  "updatedAt": 1797532753466,
+  "updatedAt": 1797558088552,
   "items": [
+    {
+      "id": "https://www.freebuf.com/news/518905.html",
+      "title": "Node.js 26 JSON.parse曝高危漏洞，可未授权远程执行代码",
+      "url": "https://www.freebuf.com/news/518905.html",
+      "pubDate": "Fri, 18 Dec 2026 01:18:21 +0800",
+      "extra": {
+        "hover": "Node.js 26版本JSON.parse曝CVSS9.8分高危漏洞，可未授权远程执行代码，官方敦促用户尽快升级修复，22、24 LTS版本不受影响。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/articles/ai-security/518844.html",
       "title": "国产开源工具AIBeat入选海外热门AI安全榜单，主攻Agent运行时评测",
@@ -20,6 +29,15 @@
       }
     },
     {
+      "id": "https://www.freebuf.com/news/518893.html",
+      "title": "Candiru间谍软件利用zero-click RCE漏洞，通过好友申请攻击安卓微信",
+      "url": "https://www.freebuf.com/news/518893.html",
+      "pubDate": "Thu, 17 Dec 2026 16:13:19 +0800",
+      "extra": {
+        "hover": "间谍厂商Candiru利用安卓微信零点击漏洞，仅收到好友申请就可能被植入恶意代码，腾讯已完成修复，请尽快升级最新版本。"
+      }
+    },
+    {
       "id": "https://www.freebuf.com/news/518874.html",
       "title": "新型Windows RAT HashWhisker内置22条指令，支持键盘记录截屏与文件窃取",
       "url": "https://www.freebuf.com/news/518874.html",
@@ -35,6 +53,15 @@
       "pubDate": "Thu, 17 Dec 2026 12:30:04 +0800",
       "extra": {
         "hover": "CVSS满分的思科防火墙高危RCE漏洞遭在野利用，无需认证即可root接管设备，无临时规避方案，需紧急升级排查失陷。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/518730.html",
+      "title": "FreeBuf早报 | 黑客利用CVSS 10.0分SAP NetWeaver漏洞，定向攻击特权账户",
+      "url": "https://www.freebuf.com/news/518730.html",
+      "pubDate": "Thu, 17 Dec 2026 10:57:53 +0800",
+      "extra": {
+        "hover": "黑客正利用CVSS 10.0分的SAP NetWeaver高危漏洞，无需授权即可冒充特权账户完全接管系统，补丁发布仅一月即遭在野攻击，企业需紧急排查。"
       }
     },
     {
@@ -152,33 +179,6 @@
       "pubDate": "Wed, 16 Dec 2026 15:54:02 +0800",
       "extra": {
         "hover": "黑客正利用CVSS 10.0分的SAP NetWeaver高危漏洞，无需授权即可冒充特权账户完全接管系统，补丁发布仅一月即遭在野攻击，企业需紧急排查。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/518487.html",
-      "title": "FreeBuf早报 | 微软警告Windows更新可能致PC无法启动，已发布带外紧急补丁",
-      "url": "https://www.freebuf.com/news/518487.html",
-      "pubDate": "Wed, 16 Dec 2026 13:27:38 +0800",
-      "extra": {
-        "hover": "微软发布紧急带外补丁，修复此前Windows热补丁导致企业PC签名校验失败、无法启动的故障，补丁安装后无需重启即可生效。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/518537.html",
-      "title": "Oracle24Shell数据库漏洞存在24年，无需登录就可以执行服务器命令",
-      "url": "https://www.freebuf.com/news/518537.html",
-      "pubDate": "Wed, 16 Dec 2026 11:56:32 +0800",
-      "extra": {
-        "hover": "潜伏24年的Oracle24Shell数据库高危漏洞（CVSS9.8）可远程无登录执行服务器命令，官方已发补丁，用户需尽快升级防护。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/518590.html",
-      "title": "GPT-6.3 Astra可通过视频推测手机PIN，无需看到屏幕",
-      "url": "https://www.freebuf.com/articles/ai-security/518590.html",
-      "pubDate": "Wed, 16 Dec 2026 10:10:13 +0800",
-      "extra": {
-        "hover": "OpenAI新模型GPT-6.3 Astra无需看屏幕，凭手部动作视频就能高概率猜中手机PIN，仅遮挡屏幕护不住密码安全。"
       }
     }
   ]
