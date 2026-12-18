@@ -1,6 +1,15 @@
 {
-  "updatedAt": 1797558088552,
+  "updatedAt": 1797578266187,
   "items": [
+    {
+      "id": "https://www.freebuf.com/news/518964.html",
+      "title": "博通披露VMware Kubernetes高危漏洞，有限权限可访问全集群敏感数据",
+      "url": "https://www.freebuf.com/news/518964.html",
+      "pubDate": "Fri, 18 Dec 2026 03:54:25 +0800",
+      "extra": {
+        "hover": "博通披露VMware Kubernetes存在CVSS9.9分高危漏洞，有限权限攻击者可越权访问含密码凭证在内的全集群敏感数据，目前仅公布临时缓解方案，暂无正式补丁。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/news/518905.html",
       "title": "Node.js 26 JSON.parse曝高危漏洞，可未授权远程执行代码",
@@ -170,15 +179,6 @@
       "pubDate": "Wed, 16 Dec 2026 17:16:04 +0800",
       "extra": {
         "hover": "逐洞补丁模式已彻底失效，AI加速下漏洞发现速度远超修复节奏，全行业刹车失灵撞向风险高墙，必须重建原生安全软件栈，从根源铲除整类漏洞。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/518592.html",
-      "title": "黑客利用CVSS 10.0分SAP NetWeaver漏洞，定向攻击特权账户",
-      "url": "https://www.freebuf.com/news/518592.html",
-      "pubDate": "Wed, 16 Dec 2026 15:54:02 +0800",
-      "extra": {
-        "hover": "黑客正利用CVSS 10.0分的SAP NetWeaver高危漏洞，无需授权即可冒充特权账户完全接管系统，补丁发布仅一月即遭在野攻击，企业需紧急排查。"
       }
     }
   ]
