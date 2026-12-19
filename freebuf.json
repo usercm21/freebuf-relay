@@ -1,6 +1,15 @@
 {
-  "updatedAt": 1797644130408,
+  "updatedAt": 1797685023270,
   "items": [
+    {
+      "id": "https://www.freebuf.com/articles/system/519186.html",
+      "title": "谷歌发现Linux内核高危漏洞新触发方式，无需依赖MPTCP",
+      "url": "https://www.freebuf.com/articles/system/519186.html",
+      "pubDate": "Sat, 19 Dec 2026 12:53:54 +0800",
+      "extra": {
+        "hover": "谷歌证实Linux内核TCP高危漏洞无需MPTCP即可触发，CVSS9.8分，关闭MPTCP无防护效果，需尽快升级修复内核。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/articles/519040.html",
       "title": "GPT-6.3 Astra可通过视频推测手机PIN；微软警告Windows更新可能致PC无法启动｜FreeBuf周报",
@@ -170,15 +179,6 @@
       "pubDate": "Wed, 16 Dec 2026 22:01:39 +0800",
       "extra": {
         "hover": "AI驱动攻击利用微软NemesIIS高危漏洞入侵美司法部应急系统，该漏洞已遭大规模利用，出现自传播蠕虫，仅打补丁难消风险。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/518666.html",
-      "title": "新型Rust后门Pendlock仅在攻击者批准设备运行，规避安全检测",
-      "url": "https://www.freebuf.com/news/518666.html",
-      "pubDate": "Wed, 16 Dec 2026 20:46:11 +0800",
-      "extra": {
-        "hover": "新型Rust后门Pendlock仅在攻击者批准的设备上运行，绑定单台设备规避安全检测，关联勒索组织，已入侵多国机构。"
       }
     }
   ]
