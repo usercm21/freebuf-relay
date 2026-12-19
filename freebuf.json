@@ -1,6 +1,15 @@
 {
-  "updatedAt": 1797602581880,
+  "updatedAt": 1797644130408,
   "items": [
+    {
+      "id": "https://www.freebuf.com/articles/519040.html",
+      "title": "GPT-6.3 Astra可通过视频推测手机PIN；微软警告Windows更新可能致PC无法启动｜FreeBuf周报",
+      "url": "https://www.freebuf.com/articles/519040.html",
+      "pubDate": "Fri, 18 Dec 2026 14:47:36 +0800",
+      "extra": {
+        "hover": "各位 Buffer 周末好，以下是本周「FreeBuf周报」，我们总结推荐了本周的热点资讯、一周好文，保证大家不错过本周的每一个重点！热点资讯1. GPT-6.3 Astra可通过视频推测手机PIN，无需看到屏幕GPT-6.3 Astra仅凭手部视频10次内猜中4/5手机PIN，通用模型降低攻击门槛；仅遮挡屏幕已不足，公共场合应避免被拍到输入并启用人脸、指纹等防护。【外刊-阅读原文】2. 黑客利用"
+      }
+    },
     {
       "id": "https://www.freebuf.com/articles/database/519013.html",
       "title": "1Password入侵事件始于虚假面试，客户账户数据遭窃取",
@@ -170,15 +179,6 @@
       "pubDate": "Wed, 16 Dec 2026 20:46:11 +0800",
       "extra": {
         "hover": "新型Rust后门Pendlock仅在攻击者批准的设备上运行，绑定单台设备规避安全检测，关联勒索组织，已入侵多国机构。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/network/518680.html",
-      "title": "AI推高加密失效风险，威胁程度或超千年虫问题",
-      "url": "https://www.freebuf.com/articles/network/518680.html",
-      "pubDate": "Wed, 16 Dec 2026 19:47:31 +0800",
-      "extra": {
-        "hover": "AI推高现有加密体系失效风险，威胁甚于千年虫，“先截获后解密”攻击已现，企业加密升级缺盘点、缺资金、缺人才，应对窗口极为紧迫。"
       }
     }
   ]
