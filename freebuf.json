@@ -1,6 +1,24 @@
 {
-  "updatedAt": 1797753478832,
+  "updatedAt": 1797775953009,
   "items": [
+    {
+      "id": "https://www.freebuf.com/articles/es/519264.html",
+      "title": "Anthropic安全负责人：AI时代，防守方现在该启动的7个安全项目",
+      "url": "https://www.freebuf.com/articles/es/519264.html",
+      "pubDate": "Sun, 20 Dec 2026 14:24:49 +0800",
+      "extra": {
+        "hover": "token失窃3小时攻陷云环境，漏洞修补严重滞后；七大防御项目能否借AI翻盘？"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/519279.html",
+      "title": "僵尸网络农场利用美国住宅IP，实施33万起虚假iPhone抽奖诈骗",
+      "url": "https://www.freebuf.com/news/519279.html",
+      "pubDate": "Sun, 20 Dec 2026 10:32:02 +0800",
+      "extra": {
+        "hover": "僵尸网络农场利用美国住宅IP实施33万起虚假iPhone抽奖诈骗，套取用户信息，诱导用户落入最高月费近40美元的自动扣费订阅陷阱。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/articles/system/519186.html",
       "title": "谷歌发现Linux内核高危漏洞新触发方式，无需依赖MPTCP",
@@ -161,24 +179,6 @@
       "pubDate": "Thu, 17 Dec 2026 04:48:00 +0800",
       "extra": {
         "hover": "思科ASA、FTD设备遭CVSS满分10分0day在野利用，远程无需认证即可获取root权限，无临时规避方案，请尽快升级修复。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/system/518753.html",
-      "title": "Linux内核漏洞Dirty Wrap可获取root权限，潜伏8年利用仅需数秒",
-      "url": "https://www.freebuf.com/articles/system/518753.html",
-      "pubDate": "Thu, 17 Dec 2026 04:18:03 +0800",
-      "extra": {
-        "hover": "潜伏8年的Linux内核漏洞Dirty Wrap可让无特权用户秒获root、逃逸Docker容器，磁盘完好也可能遭入侵，需紧急升级修复。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/system/518678.html",
-      "title": "Linux内核Dirty Wrap漏洞披露，无权限用户可跨主流发行版获取root",
-      "url": "https://www.freebuf.com/articles/system/518678.html",
-      "pubDate": "Thu, 17 Dec 2026 00:56:51 +0800",
-      "extra": {
-        "hover": "Linux内核曝Dirty Wrap高危漏洞，无权限用户可获root权限、实现容器逃逸，主流发行版受影响，修复补丁已发布。"
       }
     }
   ]
