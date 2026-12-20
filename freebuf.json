@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797685023270,
+  "updatedAt": 1797753478832,
   "items": [
     {
       "id": "https://www.freebuf.com/articles/system/519186.html",
@@ -8,6 +8,15 @@
       "pubDate": "Sat, 19 Dec 2026 12:53:54 +0800",
       "extra": {
         "hover": "谷歌证实Linux内核TCP高危漏洞无需MPTCP即可触发，CVSS9.8分，关闭MPTCP无防护效果，需尽快升级修复内核。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/519188.html",
+      "title": "DeepSeek发布网安模型",
+      "url": "https://www.freebuf.com/articles/519188.html",
+      "pubDate": "Sat, 19 Dec 2026 09:05:28 +0800",
+      "extra": {
+        "hover": "DeepSeek网安模型传闻再起，申请链接未见，能力增强未知，但现有版本已能满足日常安全。"
       }
     },
     {
@@ -170,15 +179,6 @@
       "pubDate": "Thu, 17 Dec 2026 00:56:51 +0800",
       "extra": {
         "hover": "Linux内核曝Dirty Wrap高危漏洞，无权限用户可获root权限、实现容器逃逸，主流发行版受影响，修复补丁已发布。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/518695.html",
-      "title": "据报AI攻击利用NemesIIS漏洞，入侵美国司法部系统",
-      "url": "https://www.freebuf.com/articles/ai-security/518695.html",
-      "pubDate": "Wed, 16 Dec 2026 22:01:39 +0800",
-      "extra": {
-        "hover": "AI驱动攻击利用微软NemesIIS高危漏洞入侵美司法部应急系统，该漏洞已遭大规模利用，出现自传播蠕虫，仅打补丁难消风险。"
       }
     }
   ]
