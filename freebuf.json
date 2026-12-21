@@ -1,6 +1,15 @@
 {
-  "updatedAt": 1797835978888,
+  "updatedAt": 1797871073298,
   "items": [
+    {
+      "id": "https://www.freebuf.com/articles/519430.html",
+      "title": "斗象科技正式认领扫地僧模型：漏洞可利用性是AI安全分水岭",
+      "url": "https://www.freebuf.com/articles/519430.html",
+      "pubDate": "Mon, 21 Dec 2026 16:42:03 +0800",
+      "extra": {
+        "hover": "斗象科技正式认领此前在业界引发广泛关注的网络安全大模型（Cyber Model）──扫地僧模型MopMonk-DS-1.0-Preview。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/news/518984.html",
       "title": "FreeBuf早报 | Candiru间谍软件利用zero-click RCE漏洞通过好友申请攻击安卓微信",
@@ -8,6 +17,33 @@
       "pubDate": "Mon, 21 Dec 2026 10:23:00 +0800",
       "extra": {
         "hover": "间谍厂商Candiru利用安卓微信零点击漏洞，仅收到好友申请就可能被植入恶意代码，腾讯已完成修复，请尽快升级最新版本。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/519405.html",
+      "title": "RedAmon开源AI渗透测试框架发布，可自动利用漏洞提交修复PR",
+      "url": "https://www.freebuf.com/articles/519405.html",
+      "pubDate": "Mon, 21 Dec 2026 06:30:56 +0800",
+      "extra": {
+        "hover": "不同于仅输出漏洞列表的普通扫描器，开源AI渗透测试框架RedAmon可自动利用漏洞、提交修复PR，内置防滥用机制，坚持免费开源。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/519406.html",
+      "title": "浏览器标签页可通过GPU侧信道互窥，三大主流浏览器均受影响",
+      "url": "https://www.freebuf.com/news/519406.html",
+      "pubDate": "Mon, 21 Dec 2026 06:00:02 +0800",
+      "extra": {
+        "hover": "研究人员披露GPUScope GPU侧信道攻击，可跨标签页窥伺用户浏览内容，三大主流浏览器均受影响，用户面临直接风险，暂无官方补丁。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/database/519388.html",
+      "title": "劳力士澳大利亚确认数据泄露，提醒客户警惕潜在钓鱼攻击",
+      "url": "https://www.freebuf.com/articles/database/519388.html",
+      "pubDate": "Mon, 21 Dec 2026 04:15:02 +0800",
+      "extra": {
+        "hover": "劳力士澳大利亚遭非法入侵发生数据泄露，客户基础信息被窃（无金融数据），官方紧急提醒警惕钓鱼诈骗风险。"
       }
     },
     {
@@ -143,42 +179,6 @@
       "pubDate": "Thu, 17 Dec 2026 18:10:00 +0800",
       "extra": {
         "hover": "AI让网络攻击进入机器速度时代，攻防速度差带来根本安全劣势，2027年企业需重构防御体系，应对自主AI Agent集群攻击风险。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/518893.html",
-      "title": "Candiru间谍软件利用zero-click RCE漏洞，通过好友申请攻击安卓微信",
-      "url": "https://www.freebuf.com/news/518893.html",
-      "pubDate": "Thu, 17 Dec 2026 16:13:19 +0800",
-      "extra": {
-        "hover": "间谍厂商Candiru利用安卓微信零点击漏洞，仅收到好友申请就可能被植入恶意代码，腾讯已完成修复，请尽快升级最新版本。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/518874.html",
-      "title": "新型Windows RAT HashWhisker内置22条指令，支持键盘记录截屏与文件窃取",
-      "url": "https://www.freebuf.com/news/518874.html",
-      "pubDate": "Thu, 17 Dec 2026 14:53:41 +0800",
-      "extra": {
-        "hover": "新型Windows RAT HashWhisker内置22条指令，可键盘记录、截屏、窃取文件，暂未关联已知威胁组织，需警惕敏感信息泄露风险。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/518860.html",
-      "title": "思科防火墙最高危RCE漏洞遭在野利用，无需认证即可执行任意代码",
-      "url": "https://www.freebuf.com/news/518860.html",
-      "pubDate": "Thu, 17 Dec 2026 12:30:04 +0800",
-      "extra": {
-        "hover": "CVSS满分的思科防火墙高危RCE漏洞遭在野利用，无需认证即可root接管设备，无临时规避方案，需紧急升级排查失陷。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/518730.html",
-      "title": "FreeBuf早报 | 黑客利用CVSS 10.0分SAP NetWeaver漏洞，定向攻击特权账户",
-      "url": "https://www.freebuf.com/news/518730.html",
-      "pubDate": "Thu, 17 Dec 2026 10:57:53 +0800",
-      "extra": {
-        "hover": "黑客正利用CVSS 10.0分的SAP NetWeaver高危漏洞，无需授权即可冒充特权账户完全接管系统，补丁发布仅一月即遭在野攻击，企业需紧急排查。"
       }
     }
   ]
