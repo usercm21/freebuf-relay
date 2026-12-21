@@ -1,6 +1,42 @@
 {
-  "updatedAt": 1797775953009,
+  "updatedAt": 1797835978888,
   "items": [
+    {
+      "id": "https://www.freebuf.com/news/518984.html",
+      "title": "FreeBuf早报 | Candiru间谍软件利用zero-click RCE漏洞通过好友申请攻击安卓微信",
+      "url": "https://www.freebuf.com/news/518984.html",
+      "pubDate": "Mon, 21 Dec 2026 10:23:00 +0800",
+      "extra": {
+        "hover": "间谍厂商Candiru利用安卓微信零点击漏洞，仅收到好友申请就可能被植入恶意代码，腾讯已完成修复，请尽快升级最新版本。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/519379.html",
+      "title": "网传GPT-6.3 Astra解锁BitLocker锁定Windows PC，无需恢复密钥",
+      "url": "https://www.freebuf.com/news/519379.html",
+      "pubDate": "Mon, 21 Dec 2026 03:46:43 +0800",
+      "extra": {
+        "hover": "网传GPT-6.3 Astra无需密钥解锁BitLocker锁定的Windows设备，实则未破解加密机制，备份恢复密钥仍是最可靠方案。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/network/519330.html",
+      "title": "AI破解RSA谣言不实，后量子加密迁移存控制权隐忧",
+      "url": "https://www.freebuf.com/articles/network/519330.html",
+      "pubDate": "Sun, 20 Dec 2026 17:51:38 +0800",
+      "extra": {
+        "hover": "AI攻破RSA系谣言：没人撬坏现有加密锁，只是备用锁磕了坑，后量子迁移需警惕密钥控制权旁落风险。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/519326.html",
+      "title": "Acronis Backup两漏洞遭在野利用，可提升cPanel服务器访问权限",
+      "url": "https://www.freebuf.com/news/519326.html",
+      "pubDate": "Sun, 20 Dec 2026 16:25:32 +0800",
+      "extra": {
+        "hover": "Acronis Backup插件两高危漏洞正遭在野利用，攻击者可借此提权控制cPanel服务器，威胁共享主机安全，官方已发补丁，请管理员尽快升级排查。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/articles/es/519264.html",
       "title": "Anthropic安全负责人：AI时代，防守方现在该启动的7个安全项目",
@@ -143,42 +179,6 @@
       "pubDate": "Thu, 17 Dec 2026 10:57:53 +0800",
       "extra": {
         "hover": "黑客正利用CVSS 10.0分的SAP NetWeaver高危漏洞，无需授权即可冒充特权账户完全接管系统，补丁发布仅一月即遭在野攻击，企业需紧急排查。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/518841.html",
-      "title": "Gemini Titanium辅助研究人员48小时发现超百个0Day漏洞，能力领先同类模型",
-      "url": "https://www.freebuf.com/news/518841.html",
-      "pubDate": "Thu, 17 Dec 2026 08:01:24 +0800",
-      "extra": {
-        "hover": "谷歌新网络安全AI Gemini Titanium，48小时协助安全研究员发现超百个关键系统0Day漏洞，漏洞检出、补丁生成能力远超同类模型。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/518814.html",
-      "title": "今年CVE数量翻倍，漏洞末日尚未到来",
-      "url": "https://www.freebuf.com/news/518814.html",
-      "pubDate": "Thu, 17 Dec 2026 08:00:12 +0800",
-      "extra": {
-        "hover": "研究称今年CVE数量翻倍，但仅625个造成企业实际损失，所谓“漏洞末日”并未到来，一周内打补丁可挡半数攻击。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/web/518764.html",
-      "title": "漏洞利用并非始于安全公告，最快40分钟即现大范围探测",
-      "url": "https://www.freebuf.com/articles/web/518764.html",
-      "pubDate": "Thu, 17 Dec 2026 05:30:41 +0800",
-      "extra": {
-        "hover": "Fastly报告显示，漏洞利用并非始于安全公告，最快技术细节公开40分钟即现大范围探测，老旧漏洞仍是高频攻击目标，AI爬虫更易直达源站带来风险。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/518751.html",
-      "title": "攻击者正利用思科ASA与FTD高危0Day漏洞，无需认证即可获取root权限",
-      "url": "https://www.freebuf.com/news/518751.html",
-      "pubDate": "Thu, 17 Dec 2026 04:48:00 +0800",
-      "extra": {
-        "hover": "思科ASA、FTD设备遭CVSS满分10分0day在野利用，远程无需认证即可获取root权限，无临时规避方案，请尽快升级修复。"
       }
     }
   ]
