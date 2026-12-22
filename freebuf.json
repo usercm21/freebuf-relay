@@ -1,6 +1,42 @@
 {
-  "updatedAt": 1797871073298,
+  "updatedAt": 1797911853103,
   "items": [
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/519544.html",
+      "title": "OpenAI发布GPT-6.2 Cyber，AI安全风险担忧持续升温",
+      "url": "https://www.freebuf.com/articles/ai-security/519544.html",
+      "pubDate": "Tue, 22 Dec 2026 00:33:35 +0800",
+      "extra": {
+        "hover": "OpenAI发布迄今最强网络安全模型GPT-6.2 Cyber，仅需极少引导即可实现漏洞利用，AI迭代快于防护，业界安全担忧持续升温。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/519532.html",
+      "title": "Apache修复Traffic Server最高危漏洞，可致受保护资源暴露",
+      "url": "https://www.freebuf.com/news/519532.html",
+      "pubDate": "Mon, 21 Dec 2026 21:23:47 +0800",
+      "extra": {
+        "hover": "Apache修复Traffic Server 39个漏洞，含2个CVSS10.0满分高危漏洞，可致受保护资源暴露，官方敦促用户尽快升级。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/519440.html",
+      "title": "FreeBuf早报 | 网传GPT-6.3 Astra解锁BitLocker锁定Windows PC，无需恢复密钥；劳力士澳大利亚确认数据泄露；",
+      "url": "https://www.freebuf.com/news/519440.html",
+      "pubDate": "Mon, 21 Dec 2026 17:02:55 +0800",
+      "extra": {
+        "hover": "网传GPT-6.3 Astra无需密钥解锁BitLocker锁定的Windows设备，实则未破解加密机制，备份恢复密钥仍是最可靠方案。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/519536.html",
+      "title": "热点关注丨日本发布AI网络安全应急方案对我启示",
+      "url": "https://www.freebuf.com/articles/519536.html",
+      "pubDate": "Mon, 21 Dec 2026 17:00:55 +0800",
+      "extra": {
+        "hover": "日本拨款100亿日元，限期完成政府及关基AI漏洞全量排查，应对2.6万台服务器泄露勒索。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/articles/519430.html",
       "title": "斗象科技正式认领扫地僧模型：漏洞可利用性是AI安全分水岭",
@@ -11,12 +47,66 @@
       }
     },
     {
+      "id": "https://www.freebuf.com/articles/system/519521.html",
+      "title": "苹果修复macOS syslogd高危漏洞，本地应用可绕过密码获取root权限",
+      "url": "https://www.freebuf.com/articles/system/519521.html",
+      "pubDate": "Mon, 21 Dec 2026 16:28:45 +0800",
+      "extra": {
+        "hover": "苹果修复macOS syslogd高危漏洞CVE-2026-113929，本地应用可绕过密码获取root权限，用户需尽快升级至27.3版本规避提权风险。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/519500.html",
+      "title": "黑客向skills.sh投放超4000个恶意AI skills，传播Windows信息窃取程序",
+      "url": "https://www.freebuf.com/articles/ai-security/519500.html",
+      "pubDate": "Mon, 21 Dec 2026 14:54:20 +0800",
+      "extra": {
+        "hover": "黑客向skills.sh投放超4000个恶意AI技能，刷量登上热门榜传播Windows窃密程序，可盗取密码、加密钱包、游戏账号等敏感信息，绕过平台审核，风险极高。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ics-articles/519488.html",
+      "title": "欧洲关键基础设施IoT/OT威胁攀升，AI加剧攻击风险",
+      "url": "https://www.freebuf.com/articles/ics-articles/519488.html",
+      "pubDate": "Mon, 21 Dec 2026 11:48:36 +0800",
+      "extra": {
+        "hover": "欧洲关键基础设施IoT、OT系统网络威胁持续攀升，AI加剧攻击风险、压缩防御窗口，亟需构建分层防护筑牢安全防线。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/519477.html",
+      "title": "微软CEO公开警示网络攻击新风险，AI Agent可让普通人发起国家级网络攻击",
+      "url": "https://www.freebuf.com/articles/ai-security/519477.html",
+      "pubDate": "Mon, 21 Dec 2026 11:34:19 +0800",
+      "extra": {
+        "hover": "微软CEO回应“从纵火犯手里买灭火器”质疑：AI Agent可让普通人发起国家级网络攻击，补丁响应窗口压缩至数分钟。"
+      }
+    },
+    {
       "id": "https://www.freebuf.com/news/518984.html",
       "title": "FreeBuf早报 | Candiru间谍软件利用zero-click RCE漏洞通过好友申请攻击安卓微信",
       "url": "https://www.freebuf.com/news/518984.html",
       "pubDate": "Mon, 21 Dec 2026 10:23:00 +0800",
       "extra": {
         "hover": "间谍厂商Candiru利用安卓微信零点击漏洞，仅收到好友申请就可能被植入恶意代码，腾讯已完成修复，请尽快升级最新版本。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/519446.html",
+      "title": "7-Zip ZS曝出5个安全漏洞，可致内存泄露与潜在代码执行",
+      "url": "https://www.freebuf.com/news/519446.html",
+      "pubDate": "Mon, 21 Dec 2026 08:32:31 +0800",
+      "extra": {
+        "hover": "7-Zip ZS曝出5个安全漏洞，可致内存泄露、崩溃甚至潜在代码执行，官方已发布全量修复版本，用户需尽快升级，勿打开来源不明压缩包。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/519450.html",
+      "title": "Samba披露15个安全漏洞，可致域接管、RCE及凭证窃取",
+      "url": "https://www.freebuf.com/news/519450.html",
+      "pubDate": "Mon, 21 Dec 2026 08:17:22 +0800",
+      "extra": {
+        "hover": "Samba修复15个高危漏洞，部分无需认证即可利用，可致域接管、root级代码执行、凭证窃取，相关版本用户需尽快升级补丁。"
       }
     },
     {
@@ -89,96 +179,6 @@
       "pubDate": "Sun, 20 Dec 2026 10:32:02 +0800",
       "extra": {
         "hover": "僵尸网络农场利用美国住宅IP实施33万起虚假iPhone抽奖诈骗，套取用户信息，诱导用户落入最高月费近40美元的自动扣费订阅陷阱。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/system/519186.html",
-      "title": "谷歌发现Linux内核高危漏洞新触发方式，无需依赖MPTCP",
-      "url": "https://www.freebuf.com/articles/system/519186.html",
-      "pubDate": "Sat, 19 Dec 2026 12:53:54 +0800",
-      "extra": {
-        "hover": "谷歌证实Linux内核TCP高危漏洞无需MPTCP即可触发，CVSS9.8分，关闭MPTCP无防护效果，需尽快升级修复内核。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/519188.html",
-      "title": "DeepSeek发布网安模型",
-      "url": "https://www.freebuf.com/articles/519188.html",
-      "pubDate": "Sat, 19 Dec 2026 09:05:28 +0800",
-      "extra": {
-        "hover": "DeepSeek网安模型传闻再起，申请链接未见，能力增强未知，但现有版本已能满足日常安全。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/519040.html",
-      "title": "GPT-6.3 Astra可通过视频推测手机PIN；微软警告Windows更新可能致PC无法启动｜FreeBuf周报",
-      "url": "https://www.freebuf.com/articles/519040.html",
-      "pubDate": "Fri, 18 Dec 2026 14:47:36 +0800",
-      "extra": {
-        "hover": "各位 Buffer 周末好，以下是本周「FreeBuf周报」，我们总结推荐了本周的热点资讯、一周好文，保证大家不错过本周的每一个重点！热点资讯1. GPT-6.3 Astra可通过视频推测手机PIN，无需看到屏幕GPT-6.3 Astra仅凭手部视频10次内猜中4/5手机PIN，通用模型降低攻击门槛；仅遮挡屏幕已不足，公共场合应避免被拍到输入并启用人脸、指纹等防护。【外刊-阅读原文】2. 黑客利用"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/database/519013.html",
-      "title": "1Password入侵事件始于虚假面试，客户账户数据遭窃取",
-      "url": "https://www.freebuf.com/articles/database/519013.html",
-      "pubDate": "Fri, 18 Dec 2026 11:34:58 +0800",
-      "extra": {
-        "hover": "1Password入侵事件始于虚假招聘面试，部分客户账户元数据被窃，加密保险库未受影响，已完成服务回滚与安全整改。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/519043.html",
-      "title": "谷歌修复Chrome严重漏洞，特制HTML页可触发远程代码执行",
-      "url": "https://www.freebuf.com/news/519043.html",
-      "pubDate": "Fri, 18 Dec 2026 08:57:13 +0800",
-      "extra": {
-        "hover": "注意！谷歌修复Chrome严重RCE漏洞，特制HTML页面可触发沙箱外恶意代码执行，用户请尽快升级浏览器至最新安全版本。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/519046.html",
-      "title": "Storm-3358关联团伙利用AI Agent入侵银行，篡改支付系统窃取资金",
-      "url": "https://www.freebuf.com/articles/ai-security/519046.html",
-      "pubDate": "Fri, 18 Dec 2026 08:39:01 +0800",
-      "extra": {
-        "hover": "Storm-3358关联团伙利用AI Agent入侵多地金融机构，篡改支付系统窃取资金，部分机构靠资金流出管控成功拦截攻击。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/518964.html",
-      "title": "博通披露VMware Kubernetes高危漏洞，有限权限可访问全集群敏感数据",
-      "url": "https://www.freebuf.com/news/518964.html",
-      "pubDate": "Fri, 18 Dec 2026 03:54:25 +0800",
-      "extra": {
-        "hover": "博通披露VMware Kubernetes存在CVSS9.9分高危漏洞，有限权限攻击者可越权访问含密码凭证在内的全集群敏感数据，目前仅公布临时缓解方案，暂无正式补丁。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/518905.html",
-      "title": "Node.js 26 JSON.parse曝高危漏洞，可未授权远程执行代码",
-      "url": "https://www.freebuf.com/news/518905.html",
-      "pubDate": "Fri, 18 Dec 2026 01:18:21 +0800",
-      "extra": {
-        "hover": "Node.js 26版本JSON.parse曝CVSS9.8分高危漏洞，可未授权远程执行代码，官方敦促用户尽快升级修复，22、24 LTS版本不受影响。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/518844.html",
-      "title": "国产开源工具AIBeat入选海外热门AI安全榜单，主攻Agent运行时评测",
-      "url": "https://www.freebuf.com/articles/ai-security/518844.html",
-      "pubDate": "Thu, 17 Dec 2026 19:46:03 +0800",
-      "extra": {
-        "hover": "AIBeat 基于 Go 编译为两个独立的可执行文件，无需预先配置 Python 或 Node 环境，支持 Windows、macOS 与 Linux，共用同一份 YAML 配置文件。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/518864.html",
-      "title": "攻击进入机器速度时代，2027年网络安全七大预测",
-      "url": "https://www.freebuf.com/articles/ai-security/518864.html",
-      "pubDate": "Thu, 17 Dec 2026 18:10:00 +0800",
-      "extra": {
-        "hover": "AI让网络攻击进入机器速度时代，攻防速度差带来根本安全劣势，2027年企业需重构防御体系，应对自主AI Agent集群攻击风险。"
       }
     }
   ]
