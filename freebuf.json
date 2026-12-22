@@ -1,6 +1,33 @@
 {
-  "updatedAt": 1797911853103,
+  "updatedAt": 1797937836940,
   "items": [
+    {
+      "id": "https://www.freebuf.com/news/519597.html",
+      "title": "苹果修复iPhone 0Day漏洞，疑似已在定向攻击中被利用",
+      "url": "https://www.freebuf.com/news/519597.html",
+      "pubDate": "Tue, 22 Dec 2026 08:09:40 +0800",
+      "extra": {
+        "hover": "苹果推送全产品线安全更新，修复疑似已遭定向攻击利用的高风险iPhone零日漏洞，建议用户尽快升级防护。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/519630.html",
+      "title": "开放权重AI模型网攻能力逼近顶尖闭源模型，差距仅3-4个月",
+      "url": "https://www.freebuf.com/articles/ai-security/519630.html",
+      "pubDate": "Tue, 22 Dec 2026 07:17:13 +0800",
+      "extra": {
+        "hover": "最新测试显示，开放权重AI网攻能力仅落后顶尖闭源模型3-4个月，几乎无安全护栏、极少拒绝网攻请求，可实施多阶段攻击，滥用风险严峻。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/development/519593.html",
+      "title": "GitHub预警漏洞报告激增，数千安全隐患或被遗漏",
+      "url": "https://www.freebuf.com/articles/development/519593.html",
+      "pubDate": "Tue, 22 Dec 2026 03:11:34 +0800",
+      "extra": {
+        "hover": "GitHub警告：私有漏洞报告提交量暴涨8倍，远超开源维护者审核承载能力，数千重要安全漏洞或被遗漏，潜藏重大安全风险。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/articles/ai-security/519544.html",
       "title": "OpenAI发布GPT-6.2 Cyber，AI安全风险担忧持续升温",
@@ -152,33 +179,6 @@
       "pubDate": "Sun, 20 Dec 2026 17:51:38 +0800",
       "extra": {
         "hover": "AI攻破RSA系谣言：没人撬坏现有加密锁，只是备用锁磕了坑，后量子迁移需警惕密钥控制权旁落风险。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/519326.html",
-      "title": "Acronis Backup两漏洞遭在野利用，可提升cPanel服务器访问权限",
-      "url": "https://www.freebuf.com/news/519326.html",
-      "pubDate": "Sun, 20 Dec 2026 16:25:32 +0800",
-      "extra": {
-        "hover": "Acronis Backup插件两高危漏洞正遭在野利用，攻击者可借此提权控制cPanel服务器，威胁共享主机安全，官方已发补丁，请管理员尽快升级排查。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/es/519264.html",
-      "title": "Anthropic安全负责人：AI时代，防守方现在该启动的7个安全项目",
-      "url": "https://www.freebuf.com/articles/es/519264.html",
-      "pubDate": "Sun, 20 Dec 2026 14:24:49 +0800",
-      "extra": {
-        "hover": "token失窃3小时攻陷云环境，漏洞修补严重滞后；七大防御项目能否借AI翻盘？"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/519279.html",
-      "title": "僵尸网络农场利用美国住宅IP，实施33万起虚假iPhone抽奖诈骗",
-      "url": "https://www.freebuf.com/news/519279.html",
-      "pubDate": "Sun, 20 Dec 2026 10:32:02 +0800",
-      "extra": {
-        "hover": "僵尸网络农场利用美国住宅IP实施33万起虚假iPhone抽奖诈骗，套取用户信息，诱导用户落入最高月费近40美元的自动扣费订阅陷阱。"
       }
     }
   ]
