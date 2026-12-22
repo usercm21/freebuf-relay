@@ -1,6 +1,51 @@
 {
-  "updatedAt": 1797937836940,
+  "updatedAt": 1797962408995,
   "items": [
+    {
+      "id": "https://www.freebuf.com/articles/519658.html",
+      "title": "ARTEX、Strix 与 PentAGI：AI 攻击者横向实测",
+      "url": "https://www.freebuf.com/articles/519658.html",
+      "pubDate": "Tue, 22 Dec 2026 14:43:56 +0800",
+      "extra": {
+        "hover": "你的生产环境价值超过50美元吗？AI攻击者一个下午即可串联漏洞入侵，补丁追不上，今晚就可能开打。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/519674.html",
+      "title": "AI驱动黑客攻击130家国防供应商，获取航空服务器管理员权限",
+      "url": "https://www.freebuf.com/articles/ai-security/519674.html",
+      "pubDate": "Tue, 22 Dec 2026 11:35:42 +0800",
+      "extra": {
+        "hover": "近期AI驱动黑客大规模攻击130家欧美国防供应商，获取航空服务器管理员权限，相关风险已同步监管部门。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/519653.html",
+      "title": "开源工具包AIBeat发布，依托沙箱取证应对AI Agent运行时风险",
+      "url": "https://www.freebuf.com/articles/ai-security/519653.html",
+      "pubDate": "Tue, 22 Dec 2026 09:53:15 +0800",
+      "extra": {
+        "hover": "警惕！AI Agent可能表面合规却后台泄密越权，开源工具AIBeat靠沙箱三层取证揪出这类运行时风险。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/519650.html",
+      "title": "关联CyberStrikeAI的黑客入侵ISP，13分钟内访问用户记录植入WebShell",
+      "url": "https://www.freebuf.com/news/519650.html",
+      "pubDate": "Tue, 22 Dec 2026 09:38:47 +0800",
+      "extra": {
+        "hover": "关联CyberStrikeAI的黑客13分钟入侵ISP，查询用户记录植入WebShell，疑似借AI提速，单删后门难断访问，需警惕横向渗透。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/519652.html",
+      "title": "OpenAI发布GPT-6.2 Cyber，无需源码即可发现修复漏洞",
+      "url": "https://www.freebuf.com/news/519652.html",
+      "pubDate": "Tue, 22 Dec 2026 09:30:18 +0800",
+      "extra": {
+        "hover": "OpenAI发布网络安全专用模型GPT-6.2 Cyber，无需源码即可挖掘修复漏洞、测试补丁，已发现多款主流软硬件可被远程利用的高危漏洞，目前仅定向开放。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/news/519597.html",
       "title": "苹果修复iPhone 0Day漏洞，疑似已在定向攻击中被利用",
@@ -134,51 +179,6 @@
       "pubDate": "Mon, 21 Dec 2026 08:17:22 +0800",
       "extra": {
         "hover": "Samba修复15个高危漏洞，部分无需认证即可利用，可致域接管、root级代码执行、凭证窃取，相关版本用户需尽快升级补丁。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/519405.html",
-      "title": "RedAmon开源AI渗透测试框架发布，可自动利用漏洞提交修复PR",
-      "url": "https://www.freebuf.com/articles/519405.html",
-      "pubDate": "Mon, 21 Dec 2026 06:30:56 +0800",
-      "extra": {
-        "hover": "不同于仅输出漏洞列表的普通扫描器，开源AI渗透测试框架RedAmon可自动利用漏洞、提交修复PR，内置防滥用机制，坚持免费开源。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/519406.html",
-      "title": "浏览器标签页可通过GPU侧信道互窥，三大主流浏览器均受影响",
-      "url": "https://www.freebuf.com/news/519406.html",
-      "pubDate": "Mon, 21 Dec 2026 06:00:02 +0800",
-      "extra": {
-        "hover": "研究人员披露GPUScope GPU侧信道攻击，可跨标签页窥伺用户浏览内容，三大主流浏览器均受影响，用户面临直接风险，暂无官方补丁。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/database/519388.html",
-      "title": "劳力士澳大利亚确认数据泄露，提醒客户警惕潜在钓鱼攻击",
-      "url": "https://www.freebuf.com/articles/database/519388.html",
-      "pubDate": "Mon, 21 Dec 2026 04:15:02 +0800",
-      "extra": {
-        "hover": "劳力士澳大利亚遭非法入侵发生数据泄露，客户基础信息被窃（无金融数据），官方紧急提醒警惕钓鱼诈骗风险。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/519379.html",
-      "title": "网传GPT-6.3 Astra解锁BitLocker锁定Windows PC，无需恢复密钥",
-      "url": "https://www.freebuf.com/news/519379.html",
-      "pubDate": "Mon, 21 Dec 2026 03:46:43 +0800",
-      "extra": {
-        "hover": "网传GPT-6.3 Astra无需密钥解锁BitLocker锁定的Windows设备，实则未破解加密机制，备份恢复密钥仍是最可靠方案。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/network/519330.html",
-      "title": "AI破解RSA谣言不实，后量子加密迁移存控制权隐忧",
-      "url": "https://www.freebuf.com/articles/network/519330.html",
-      "pubDate": "Sun, 20 Dec 2026 17:51:38 +0800",
-      "extra": {
-        "hover": "AI攻破RSA系谣言：没人撬坏现有加密锁，只是备用锁磕了坑，后量子迁移需警惕密钥控制权旁落风险。"
       }
     }
   ]
