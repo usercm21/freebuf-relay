@@ -1,6 +1,24 @@
 {
-  "updatedAt": 1798045248083,
+  "updatedAt": 1798062850177,
   "items": [
+    {
+      "id": "https://www.freebuf.com/articles/system/520012.html",
+      "title": "Linux内核单日公布548个CVE，含存在14年的内核内存读取漏洞",
+      "url": "https://www.freebuf.com/articles/system/520012.html",
+      "pubDate": "Wed, 23 Dec 2026 17:46:48 +0800",
+      "extra": {
+        "hover": "Linux内核单日公布548个CVE，含存在14年的低权限可利用内存读取漏洞，无凭证可触发存储服务崩溃，相关修复已上线，请及时核查升级。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/520010.html",
+      "title": "Redis披露开发系统入侵进展，被盗凭证被用于未授权访问",
+      "url": "https://www.freebuf.com/news/520010.html",
+      "pubDate": "Wed, 23 Dec 2026 17:39:21 +0800",
+      "extra": {
+        "hover": "Redis确认开发系统遭入侵，被盗凭证被用于未授权访问，暂未发现官方软件遭篡改、核心生产数据库受影响，正持续排查处置。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/news/519994.html",
       "title": "多款DNS解析器存在安全漏洞，伪造网址可通过合法性校验",
@@ -26,6 +44,15 @@
       "pubDate": "Wed, 23 Dec 2026 02:25:23 +0800",
       "extra": {
         "hover": "W3C公开HTML验证器遭9.8分高危漏洞入侵，攻击者窃取密码哈希等敏感数据，官方已重置全量账号密码、暂停受影响服务。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/vuls/520019.html",
+      "title": "实战挖洞实录：3 个真实漏洞从垂直越权到远程代码执行",
+      "url": "https://www.freebuf.com/articles/vuls/520019.html",
+      "pubDate": "Tue, 22 Dec 2026 16:04:04 +0800",
+      "extra": {
+        "hover": "多问一句、多试一下：AI挖出越权接管账号、OSS写凭证泄露、XFF绕403致RCE。"
       }
     },
     {
@@ -152,33 +179,6 @@
       "pubDate": "Mon, 21 Dec 2026 16:42:03 +0800",
       "extra": {
         "hover": "斗象科技正式认领此前在业界引发广泛关注的网络安全大模型（Cyber Model）──扫地僧模型MopMonk-DS-1.0-Preview。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/system/519521.html",
-      "title": "苹果修复macOS syslogd高危漏洞，本地应用可绕过密码获取root权限",
-      "url": "https://www.freebuf.com/articles/system/519521.html",
-      "pubDate": "Mon, 21 Dec 2026 16:28:45 +0800",
-      "extra": {
-        "hover": "苹果修复macOS syslogd高危漏洞CVE-2026-113929，本地应用可绕过密码获取root权限，用户需尽快升级至27.3版本规避提权风险。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/519500.html",
-      "title": "黑客向skills.sh投放超4000个恶意AI skills，传播Windows信息窃取程序",
-      "url": "https://www.freebuf.com/articles/ai-security/519500.html",
-      "pubDate": "Mon, 21 Dec 2026 14:54:20 +0800",
-      "extra": {
-        "hover": "黑客向skills.sh投放超4000个恶意AI技能，刷量登上热门榜传播Windows窃密程序，可盗取密码、加密钱包、游戏账号等敏感信息，绕过平台审核，风险极高。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ics-articles/519488.html",
-      "title": "欧洲关键基础设施IoT/OT威胁攀升，AI加剧攻击风险",
-      "url": "https://www.freebuf.com/articles/ics-articles/519488.html",
-      "pubDate": "Mon, 21 Dec 2026 11:48:36 +0800",
-      "extra": {
-        "hover": "欧洲关键基础设施IoT、OT系统网络威胁持续攀升，AI加剧攻击风险、压缩防御窗口，亟需构建分层防护筑牢安全防线。"
       }
     }
   ]
