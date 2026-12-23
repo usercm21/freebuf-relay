@@ -1,6 +1,15 @@
 {
-  "updatedAt": 1797962408995,
+  "updatedAt": 1797995180079,
   "items": [
+    {
+      "id": "https://www.freebuf.com/news/519623.html",
+      "title": "FreeBuf早报 | 苹果修复iPhone 0Day漏洞；微软CEO公开警示网络攻击新风险",
+      "url": "https://www.freebuf.com/news/519623.html",
+      "pubDate": "Tue, 22 Dec 2026 15:19:58 +0800",
+      "extra": {
+        "hover": "苹果推送全产品线安全更新，修复疑似已遭定向攻击利用的高风险iPhone零日漏洞，建议用户尽快升级防护。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/articles/519658.html",
       "title": "ARTEX、Strix 与 PentAGI：AI 攻击者横向实测",
@@ -170,15 +179,6 @@
       "pubDate": "Mon, 21 Dec 2026 08:32:31 +0800",
       "extra": {
         "hover": "7-Zip ZS曝出5个安全漏洞，可致内存泄露、崩溃甚至潜在代码执行，官方已发布全量修复版本，用户需尽快升级，勿打开来源不明压缩包。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/519450.html",
-      "title": "Samba披露15个安全漏洞，可致域接管、RCE及凭证窃取",
-      "url": "https://www.freebuf.com/news/519450.html",
-      "pubDate": "Mon, 21 Dec 2026 08:17:22 +0800",
-      "extra": {
-        "hover": "Samba修复15个高危漏洞，部分无需认证即可利用，可致域接管、root级代码执行、凭证窃取，相关版本用户需尽快升级补丁。"
       }
     }
   ]
