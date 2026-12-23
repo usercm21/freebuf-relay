@@ -1,6 +1,24 @@
 {
-  "updatedAt": 1798019497917,
+  "updatedAt": 1798045248083,
   "items": [
+    {
+      "id": "https://www.freebuf.com/news/519994.html",
+      "title": "多款DNS解析器存在安全漏洞，伪造网址可通过合法性校验",
+      "url": "https://www.freebuf.com/news/519994.html",
+      "pubDate": "Wed, 23 Dec 2026 11:53:27 +0800",
+      "extra": {
+        "hover": "多款DNS解析器存在DNSSEC高危漏洞，可让伪造网址通过合法性校验，相关补丁已发布，请及时升级防范风险。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/519992.html",
+      "title": "OpenWrt修复路由器高危漏洞，局域网用户无需密码可获root权限",
+      "url": "https://www.freebuf.com/news/519992.html",
+      "pubDate": "Wed, 23 Dec 2026 11:17:29 +0800",
+      "extra": {
+        "hover": "OpenWrt修复路由器高危漏洞，局域网攻击者无需密码即可获取root权限接管设备，用户需尽快升级加固。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/news/519870.html",
       "title": "攻击者利用HTML验证器高危漏洞入侵W3C，窃取密码哈希等敏感数据",
@@ -161,24 +179,6 @@
       "pubDate": "Mon, 21 Dec 2026 11:48:36 +0800",
       "extra": {
         "hover": "欧洲关键基础设施IoT、OT系统网络威胁持续攀升，AI加剧攻击风险、压缩防御窗口，亟需构建分层防护筑牢安全防线。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/519477.html",
-      "title": "微软CEO公开警示网络攻击新风险，AI Agent可让普通人发起国家级网络攻击",
-      "url": "https://www.freebuf.com/articles/ai-security/519477.html",
-      "pubDate": "Mon, 21 Dec 2026 11:34:19 +0800",
-      "extra": {
-        "hover": "微软CEO回应“从纵火犯手里买灭火器”质疑：AI Agent可让普通人发起国家级网络攻击，补丁响应窗口压缩至数分钟。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/518984.html",
-      "title": "FreeBuf早报 | Candiru间谍软件利用zero-click RCE漏洞通过好友申请攻击安卓微信",
-      "url": "https://www.freebuf.com/news/518984.html",
-      "pubDate": "Mon, 21 Dec 2026 10:23:00 +0800",
-      "extra": {
-        "hover": "间谍厂商Candiru利用安卓微信零点击漏洞，仅收到好友申请就可能被植入恶意代码，腾讯已完成修复，请尽快升级最新版本。"
       }
     }
   ]
