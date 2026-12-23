@@ -1,6 +1,15 @@
 {
-  "updatedAt": 1797995180079,
+  "updatedAt": 1798019497917,
   "items": [
+    {
+      "id": "https://www.freebuf.com/news/519870.html",
+      "title": "攻击者利用HTML验证器高危漏洞入侵W3C，窃取密码哈希等敏感数据",
+      "url": "https://www.freebuf.com/news/519870.html",
+      "pubDate": "Wed, 23 Dec 2026 02:25:23 +0800",
+      "extra": {
+        "hover": "W3C公开HTML验证器遭9.8分高危漏洞入侵，攻击者窃取密码哈希等敏感数据，官方已重置全量账号密码、暂停受影响服务。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/news/519623.html",
       "title": "FreeBuf早报 | 苹果修复iPhone 0Day漏洞；微软CEO公开警示网络攻击新风险",
@@ -170,15 +179,6 @@
       "pubDate": "Mon, 21 Dec 2026 10:23:00 +0800",
       "extra": {
         "hover": "间谍厂商Candiru利用安卓微信零点击漏洞，仅收到好友申请就可能被植入恶意代码，腾讯已完成修复，请尽快升级最新版本。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/519446.html",
-      "title": "7-Zip ZS曝出5个安全漏洞，可致内存泄露与潜在代码执行",
-      "url": "https://www.freebuf.com/news/519446.html",
-      "pubDate": "Mon, 21 Dec 2026 08:32:31 +0800",
-      "extra": {
-        "hover": "7-Zip ZS曝出5个安全漏洞，可致内存泄露、崩溃甚至潜在代码执行，官方已发布全量修复版本，用户需尽快升级，勿打开来源不明压缩包。"
       }
     }
   ]
