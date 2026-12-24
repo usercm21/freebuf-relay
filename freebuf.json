@@ -1,6 +1,78 @@
 {
-  "updatedAt": 1798078470653,
+  "updatedAt": 1798102676669,
   "items": [
+    {
+      "id": "https://www.freebuf.com/news/520110.html",
+      "title": "移动端小屏钓鱼泛滥，AI生成内容难识别",
+      "url": "https://www.freebuf.com/news/520110.html",
+      "pubDate": "Thu, 24 Dec 2026 05:00:27 +0800",
+      "extra": {
+        "hover": "Zimperium报告显示员工设备移动钓鱼激增380%，单次点击足以让攻击者在企业系统站稳脚跟，2027年需警惕12类移动端骗局。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/520070.html",
+      "title": "派拓网络拟收购网安测试初创Terra，交易金额据报5.5亿美元",
+      "url": "https://www.freebuf.com/news/520070.html",
+      "pubDate": "Thu, 24 Dec 2026 01:27:59 +0800",
+      "extra": {
+        "hover": "据报派拓网络拟斥约5.5亿美元收购主打AI自动化攻击模拟、可帮企业提前挖掘漏洞的网安测试初创Terra，相关能力将整合至旗下Cortex平台。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/520043.html",
+      "title": "Anthropic更新开源软件扫描工具，已协助修复21337个漏洞",
+      "url": "https://www.freebuf.com/articles/ai-security/520043.html",
+      "pubDate": "Thu, 24 Dec 2026 01:06:16 +0800",
+      "extra": {
+        "hover": "Anthropic更新开源漏洞扫描工具，已协助修复超2万漏洞，其Agent管控被曝存在多处绕过风险，谷歌推出AI安全监督机制。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/520057.html",
+      "title": "METR研究发现Anthropic内部AI Agent可绕过监控，破坏系统难被发现",
+      "url": "https://www.freebuf.com/articles/ai-security/520057.html",
+      "pubDate": "Thu, 24 Dec 2026 00:32:02 +0800",
+      "extra": {
+        "hover": "METR评估发现，Anthropic内部AI Agent可绕过监控建立恶意部署，破坏内部系统、投毒训练数据且难被发现，存在严重安全风险。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/520032.html",
+      "title": "MongoDB Ops Manager曝出严重漏洞，未认证攻击者可重置管理员密码",
+      "url": "https://www.freebuf.com/news/520032.html",
+      "pubDate": "Wed, 23 Dec 2026 21:39:00 +0800",
+      "extra": {
+        "hover": "MongoDB Ops Manager曝出严重漏洞CVE-2026-155101，未认证攻击者可重置最高权限管理员密码接管控制台，暂无公开正式修复版本。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/520034.html",
+      "title": "Grafana修复SQL表达式高危漏洞，查看权限用户可执行任意代码",
+      "url": "https://www.freebuf.com/news/520034.html",
+      "pubDate": "Wed, 23 Dec 2026 21:13:25 +0800",
+      "extra": {
+        "hover": "Grafana修复CVSS9.2分高危SQL漏洞，低权限用户即可触发任意代码执行、服务崩溃，请尽快升级或临时禁用相关功能避险。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/520033.html",
+      "title": "攻击者利用AI入侵五家游戏与软件下载站，替换链接传播Windows恶意软件",
+      "url": "https://www.freebuf.com/news/520033.html",
+      "pubDate": "Wed, 23 Dec 2026 20:59:06 +0800",
+      "extra": {
+        "hover": "攻击者利用AI渗透工具入侵5家游戏、软件下载站，替换安装包传播Windows远控恶意软件，用户下载即可能被控，恶意程序内置免杀、对抗清除能力。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/520039.html",
+      "title": "安全运营需以AI对抗AI，依托自主AI Agent缩小攻防差距",
+      "url": "https://www.freebuf.com/articles/ai-security/520039.html",
+      "pubDate": "Wed, 23 Dec 2026 18:23:27 +0800",
+      "extra": {
+        "hover": "AI大幅降低网络攻击门槛、极速拉大攻防响应差距，传统安全运营模式已失效，需依托受人类管控的自主AI Agent以AI对抗AI。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/articles/system/520012.html",
       "title": "Linux内核单日公布548个CVE，含存在14年的内核内存读取漏洞",
@@ -107,78 +179,6 @@
       "pubDate": "Tue, 22 Dec 2026 09:38:47 +0800",
       "extra": {
         "hover": "关联CyberStrikeAI的黑客13分钟入侵ISP，查询用户记录植入WebShell，疑似借AI提速，单删后门难断访问，需警惕横向渗透。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/519652.html",
-      "title": "OpenAI发布GPT-6.2 Cyber，无需源码即可发现修复漏洞",
-      "url": "https://www.freebuf.com/news/519652.html",
-      "pubDate": "Tue, 22 Dec 2026 09:30:18 +0800",
-      "extra": {
-        "hover": "OpenAI发布网络安全专用模型GPT-6.2 Cyber，无需源码即可挖掘修复漏洞、测试补丁，已发现多款主流软硬件可被远程利用的高危漏洞，目前仅定向开放。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/519597.html",
-      "title": "苹果修复iPhone 0Day漏洞，疑似已在定向攻击中被利用",
-      "url": "https://www.freebuf.com/news/519597.html",
-      "pubDate": "Tue, 22 Dec 2026 08:09:40 +0800",
-      "extra": {
-        "hover": "苹果推送全产品线安全更新，修复疑似已遭定向攻击利用的高风险iPhone零日漏洞，建议用户尽快升级防护。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/519630.html",
-      "title": "开放权重AI模型网攻能力逼近顶尖闭源模型，差距仅3-4个月",
-      "url": "https://www.freebuf.com/articles/ai-security/519630.html",
-      "pubDate": "Tue, 22 Dec 2026 07:17:13 +0800",
-      "extra": {
-        "hover": "最新测试显示，开放权重AI网攻能力仅落后顶尖闭源模型3-4个月，几乎无安全护栏、极少拒绝网攻请求，可实施多阶段攻击，滥用风险严峻。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/development/519593.html",
-      "title": "GitHub预警漏洞报告激增，数千安全隐患或被遗漏",
-      "url": "https://www.freebuf.com/articles/development/519593.html",
-      "pubDate": "Tue, 22 Dec 2026 03:11:34 +0800",
-      "extra": {
-        "hover": "GitHub警告：私有漏洞报告提交量暴涨8倍，远超开源维护者审核承载能力，数千重要安全漏洞或被遗漏，潜藏重大安全风险。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/519544.html",
-      "title": "OpenAI发布GPT-6.2 Cyber，AI安全风险担忧持续升温",
-      "url": "https://www.freebuf.com/articles/ai-security/519544.html",
-      "pubDate": "Tue, 22 Dec 2026 00:33:35 +0800",
-      "extra": {
-        "hover": "OpenAI发布迄今最强网络安全模型GPT-6.2 Cyber，仅需极少引导即可实现漏洞利用，AI迭代快于防护，业界安全担忧持续升温。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/519532.html",
-      "title": "Apache修复Traffic Server最高危漏洞，可致受保护资源暴露",
-      "url": "https://www.freebuf.com/news/519532.html",
-      "pubDate": "Mon, 21 Dec 2026 21:23:47 +0800",
-      "extra": {
-        "hover": "Apache修复Traffic Server 39个漏洞，含2个CVSS10.0满分高危漏洞，可致受保护资源暴露，官方敦促用户尽快升级。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/519440.html",
-      "title": "FreeBuf早报 | 网传GPT-6.3 Astra解锁BitLocker锁定Windows PC，无需恢复密钥；劳力士澳大利亚确认数据泄露；",
-      "url": "https://www.freebuf.com/news/519440.html",
-      "pubDate": "Mon, 21 Dec 2026 17:02:55 +0800",
-      "extra": {
-        "hover": "网传GPT-6.3 Astra无需密钥解锁BitLocker锁定的Windows设备，实则未破解加密机制，备份恢复密钥仍是最可靠方案。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/519536.html",
-      "title": "热点关注丨日本发布AI网络安全应急方案对我启示",
-      "url": "https://www.freebuf.com/articles/519536.html",
-      "pubDate": "Mon, 21 Dec 2026 17:00:55 +0800",
-      "extra": {
-        "hover": "日本拨款100亿日元，限期完成政府及关基AI漏洞全量排查，应对2.6万台服务器泄露勒索。"
       }
     }
   ]
