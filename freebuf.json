@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798062850177,
+  "updatedAt": 1798078470653,
   "items": [
     {
       "id": "https://www.freebuf.com/articles/system/520012.html",
@@ -17,6 +17,15 @@
       "pubDate": "Wed, 23 Dec 2026 17:39:21 +0800",
       "extra": {
         "hover": "Redis确认开发系统遭入侵，被盗凭证被用于未授权访问，暂未发现官方软件遭篡改、核心生产数据库受影响，正持续排查处置。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/519902.html",
+      "title": "FreeBuf早报 | OpenAI发布GPT-6.2 Cyber；关联CyberStrikeAI的黑客入侵ISP",
+      "url": "https://www.freebuf.com/news/519902.html",
+      "pubDate": "Wed, 23 Dec 2026 13:26:29 +0800",
+      "extra": {
+        "hover": "OpenAI发布网络安全专用模型GPT-6.2 Cyber，无需源码即可挖掘修复漏洞、测试补丁，已发现多款主流软硬件可被远程利用的高危漏洞，目前仅定向开放。"
       }
     },
     {
@@ -170,15 +179,6 @@
       "pubDate": "Mon, 21 Dec 2026 17:00:55 +0800",
       "extra": {
         "hover": "日本拨款100亿日元，限期完成政府及关基AI漏洞全量排查，应对2.6万台服务器泄露勒索。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/519430.html",
-      "title": "斗象科技正式认领扫地僧模型：漏洞可利用性是AI安全分水岭",
-      "url": "https://www.freebuf.com/articles/519430.html",
-      "pubDate": "Mon, 21 Dec 2026 16:42:03 +0800",
-      "extra": {
-        "hover": "斗象科技正式认领此前在业界引发广泛关注的网络安全大模型（Cyber Model）──扫地僧模型MopMonk-DS-1.0-Preview。"
       }
     }
   ]
