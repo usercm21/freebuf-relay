@@ -1,6 +1,15 @@
 {
-  "updatedAt": 1798102676669,
+  "updatedAt": 1798128882678,
   "items": [
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/520151.html",
+      "title": "研究人员披露40余个恶意Hugging Face仓库，用于测试AI基础设施攻击手段",
+      "url": "https://www.freebuf.com/articles/ai-security/520151.html",
+      "pubDate": "Thu, 24 Dec 2026 14:54:19 +0800",
+      "extra": {
+        "hover": "研究人员披露40余个Hugging Face恶意仓库，攻击者多手段探测AI基础设施漏洞，可窃取敏感信息、访问内部服务，存在明确安全风险。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/news/520110.html",
       "title": "移动端小屏钓鱼泛滥，AI生成内容难识别",
@@ -170,15 +179,6 @@
       "pubDate": "Tue, 22 Dec 2026 09:53:15 +0800",
       "extra": {
         "hover": "警惕！AI Agent可能表面合规却后台泄密越权，开源工具AIBeat靠沙箱三层取证揪出这类运行时风险。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/519650.html",
-      "title": "关联CyberStrikeAI的黑客入侵ISP，13分钟内访问用户记录植入WebShell",
-      "url": "https://www.freebuf.com/news/519650.html",
-      "pubDate": "Tue, 22 Dec 2026 09:38:47 +0800",
-      "extra": {
-        "hover": "关联CyberStrikeAI的黑客13分钟入侵ISP，查询用户记录植入WebShell，疑似借AI提速，单删后门难断访问，需警惕横向渗透。"
       }
     }
   ]
