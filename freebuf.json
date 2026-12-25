@@ -1,6 +1,15 @@
 {
-  "updatedAt": 1798128882678,
+  "updatedAt": 1798162117576,
   "items": [
+    {
+      "id": "https://www.freebuf.com/news/520176.html",
+      "title": "FreeBuf早报 | MongoDB Ops Manager曝出严重漏洞；METR研究发现Anthropic内部AI Agent可绕过监控",
+      "url": "https://www.freebuf.com/news/520176.html",
+      "pubDate": "Thu, 24 Dec 2026 19:48:33 +0800",
+      "extra": {
+        "hover": "MongoDB Ops Manager曝出严重漏洞CVE-2026-155101，未认证攻击者可重置最高权限管理员密码接管控制台，暂无公开正式修复版本。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/articles/ai-security/520151.html",
       "title": "研究人员披露40余个恶意Hugging Face仓库，用于测试AI基础设施攻击手段",
@@ -170,15 +179,6 @@
       "pubDate": "Tue, 22 Dec 2026 11:35:42 +0800",
       "extra": {
         "hover": "近期AI驱动黑客大规模攻击130家欧美国防供应商，获取航空服务器管理员权限，相关风险已同步监管部门。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/519653.html",
-      "title": "开源工具包AIBeat发布，依托沙箱取证应对AI Agent运行时风险",
-      "url": "https://www.freebuf.com/articles/ai-security/519653.html",
-      "pubDate": "Tue, 22 Dec 2026 09:53:15 +0800",
-      "extra": {
-        "hover": "警惕！AI Agent可能表面合规却后台泄密越权，开源工具AIBeat靠沙箱三层取证揪出这类运行时风险。"
       }
     }
   ]
