@@ -1,6 +1,24 @@
 {
-  "updatedAt": 1798185576802,
+  "updatedAt": 1798213043267,
   "items": [
+    {
+      "id": "https://www.freebuf.com/news/520415.html",
+      "title": "Lazarus组织重写版后门，可解密Chrome与Edge存储密码",
+      "url": "https://www.freebuf.com/news/520415.html",
+      "pubDate": "Fri, 25 Dec 2026 15:31:01 +0800",
+      "extra": {
+        "hover": "朝鲜Lazarus黑客组织部署重写版BLINDINGCAN后门，可解密Chrome、Edge存储密码，已针对日本目标发起攻击。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/system/520375.html",
+      "title": "iOS存在证书校验漏洞，附近攻击者可强制iPhone无点击打开AirDrop PDF",
+      "url": "https://www.freebuf.com/articles/system/520375.html",
+      "pubDate": "Fri, 25 Dec 2026 12:23:34 +0800",
+      "extra": {
+        "hover": "iOS存在AirDrop证书校验漏洞，附近攻击者可绕过确认无点击推送并自动打开PDF，苹果虽已推送修复补丁，但仍存未覆盖风险，用户需及时更新做好防护。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/news/520319.html",
       "title": "Zero-Click AirDrop攻击可接管iPhone，仅联系人模式无法防御",
@@ -146,39 +164,21 @@
       }
     },
     {
+      "id": "https://www.freebuf.com/articles/520325.html",
+      "title": "美国版“护网”行动来了！FBI帮关基设施防AI攻击",
+      "url": "https://www.freebuf.com/articles/520325.html",
+      "pubDate": "Wed, 23 Dec 2026 21:02:20 +0800",
+      "extra": {
+        "hover": "FBI启动Countershift，六大专项防AI智能体攻击；黑客借AI前所未有速度攻击。"
+      }
+    },
+    {
       "id": "https://www.freebuf.com/news/520033.html",
       "title": "攻击者利用AI入侵五家游戏与软件下载站，替换链接传播Windows恶意软件",
       "url": "https://www.freebuf.com/news/520033.html",
       "pubDate": "Wed, 23 Dec 2026 20:59:06 +0800",
       "extra": {
         "hover": "攻击者利用AI渗透工具入侵5家游戏、软件下载站，替换安装包传播Windows远控恶意软件，用户下载即可能被控，恶意程序内置免杀、对抗清除能力。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/520039.html",
-      "title": "安全运营需以AI对抗AI，依托自主AI Agent缩小攻防差距",
-      "url": "https://www.freebuf.com/articles/ai-security/520039.html",
-      "pubDate": "Wed, 23 Dec 2026 18:23:27 +0800",
-      "extra": {
-        "hover": "AI大幅降低网络攻击门槛、极速拉大攻防响应差距，传统安全运营模式已失效，需依托受人类管控的自主AI Agent以AI对抗AI。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/system/520012.html",
-      "title": "Linux内核单日公布548个CVE，含存在14年的内核内存读取漏洞",
-      "url": "https://www.freebuf.com/articles/system/520012.html",
-      "pubDate": "Wed, 23 Dec 2026 17:46:48 +0800",
-      "extra": {
-        "hover": "Linux内核单日公布548个CVE，含存在14年的低权限可利用内存读取漏洞，无凭证可触发存储服务崩溃，相关修复已上线，请及时核查升级。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/520010.html",
-      "title": "Redis披露开发系统入侵进展，被盗凭证被用于未授权访问",
-      "url": "https://www.freebuf.com/news/520010.html",
-      "pubDate": "Wed, 23 Dec 2026 17:39:21 +0800",
-      "extra": {
-        "hover": "Redis确认开发系统遭入侵，被盗凭证被用于未授权访问，暂未发现官方软件遭篡改、核心生产数据库受影响，正持续排查处置。"
       }
     }
   ]
