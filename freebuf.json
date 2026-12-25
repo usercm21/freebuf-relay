@@ -1,6 +1,42 @@
 {
-  "updatedAt": 1798162117576,
+  "updatedAt": 1798185576802,
   "items": [
+    {
+      "id": "https://www.freebuf.com/news/520319.html",
+      "title": "Zero-Click AirDrop攻击可接管iPhone，仅联系人模式无法防御",
+      "url": "https://www.freebuf.com/news/520319.html",
+      "pubDate": "Fri, 25 Dec 2026 03:56:08 +0800",
+      "extra": {
+        "hover": "零点击AirDrop攻击无需用户操作，可绕过“仅联系人”模式接管iPhone，苹果已推修复补丁，但凭证窃取类攻击仍存防护缺口。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/system/520297.html",
+      "title": "谷歌发现Debian Anacron后门，潜伏一年可root权限执行隐藏载荷",
+      "url": "https://www.freebuf.com/articles/system/520297.html",
+      "pubDate": "Fri, 25 Dec 2026 02:41:25 +0800",
+      "extra": {
+        "hover": "谷歌披露Debian的Anacron工具存在潜伏一年的后门，可获root权限执行恶意载荷，官方已推送修复，受影响用户需尽快核查升级。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/database/520280.html",
+      "title": "新加坡NHG Health发生数据泄露，110万人信息遭未授权访问",
+      "url": "https://www.freebuf.com/articles/database/520280.html",
+      "pubDate": "Fri, 25 Dec 2026 01:45:20 +0800",
+      "extra": {
+        "hover": "新加坡NHG Health遭网络攻击发生数据泄露，110万人行政信息被未授权访问，核心医疗财务系统未受波及，公众需警惕钓鱼欺诈。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/520262.html",
+      "title": "ARTEX Agent攻击美国政府机构，曾冒充空军上校身份",
+      "url": "https://www.freebuf.com/articles/ai-security/520262.html",
+      "pubDate": "Thu, 24 Dec 2026 22:54:33 +0800",
+      "extra": {
+        "hover": "SOCRadar报告披露，ARTEX自主AI Agent冒充空军上校攻击美国政府机构，入侵多系统窃密，攻击规模大到应急厂商无力承接新客户。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/news/520176.html",
       "title": "FreeBuf早报 | MongoDB Ops Manager曝出严重漏洞；METR研究发现Anthropic内部AI Agent可绕过监控",
@@ -11,12 +47,48 @@
       }
     },
     {
+      "id": "https://www.freebuf.com/news/520183.html",
+      "title": "攻击者在300余个支付页面植入窃密加载器，波及税务社保门户",
+      "url": "https://www.freebuf.com/news/520183.html",
+      "pubDate": "Thu, 24 Dec 2026 19:39:37 +0800",
+      "extra": {
+        "hover": "代号PartyLine的大规模刷卡窃密行动仍在扩张，波及8国税务、社保、零售等300余支付页面，借WebRTC规避检测窃取用户银行卡敏感信息。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/database/520233.html",
+      "title": "日本肯德基披露数据泄露事件，或波及1745万用户个人信息",
+      "url": "https://www.freebuf.com/articles/database/520233.html",
+      "pubDate": "Thu, 24 Dec 2026 17:54:34 +0800",
+      "extra": {
+        "hover": "日本肯德基第三方云服务遭未授权入侵，攻击者已导出客户数据，或致1745万App会员个人信息泄露，已封堵风险，提醒用户警惕钓鱼诈骗。"
+      }
+    },
+    {
       "id": "https://www.freebuf.com/articles/ai-security/520151.html",
       "title": "研究人员披露40余个恶意Hugging Face仓库，用于测试AI基础设施攻击手段",
       "url": "https://www.freebuf.com/articles/ai-security/520151.html",
       "pubDate": "Thu, 24 Dec 2026 14:54:19 +0800",
       "extra": {
         "hover": "研究人员披露40余个Hugging Face恶意仓库，攻击者多手段探测AI基础设施漏洞，可窃取敏感信息、访问内部服务，存在明确安全风险。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/520260.html",
+      "title": "从智能渗透比赛到 $15,000 赏金：Heimdall 的长程架构演进",
+      "url": "https://www.freebuf.com/articles/520260.html",
+      "pubDate": "Thu, 24 Dec 2026 12:15:13 +0800",
+      "extra": {
+        "hover": "作者反驳模型吊打一切：Heimdall以Context治理与评测闭环，28小时挖微软0day。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/sectool/516816.html",
+      "title": "用 Go 实现可续跑的资产盘点｜AScan 的流式任务、SQLite 断点与结果归并",
+      "url": "https://www.freebuf.com/articles/sectool/516816.html",
+      "pubDate": "Thu, 24 Dec 2026 10:52:30 +0800",
+      "extra": {
+        "hover": "这篇文章从一次本机盘点出发，讲三个实现决定。任务按批生成，进度按可恢复的边界保存，报告保留资产身份和执行状态。"
       }
     },
     {
@@ -107,78 +179,6 @@
       "pubDate": "Wed, 23 Dec 2026 17:39:21 +0800",
       "extra": {
         "hover": "Redis确认开发系统遭入侵，被盗凭证被用于未授权访问，暂未发现官方软件遭篡改、核心生产数据库受影响，正持续排查处置。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/519902.html",
-      "title": "FreeBuf早报 | OpenAI发布GPT-6.2 Cyber；关联CyberStrikeAI的黑客入侵ISP",
-      "url": "https://www.freebuf.com/news/519902.html",
-      "pubDate": "Wed, 23 Dec 2026 13:26:29 +0800",
-      "extra": {
-        "hover": "OpenAI发布网络安全专用模型GPT-6.2 Cyber，无需源码即可挖掘修复漏洞、测试补丁，已发现多款主流软硬件可被远程利用的高危漏洞，目前仅定向开放。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/519994.html",
-      "title": "多款DNS解析器存在安全漏洞，伪造网址可通过合法性校验",
-      "url": "https://www.freebuf.com/news/519994.html",
-      "pubDate": "Wed, 23 Dec 2026 11:53:27 +0800",
-      "extra": {
-        "hover": "多款DNS解析器存在DNSSEC高危漏洞，可让伪造网址通过合法性校验，相关补丁已发布，请及时升级防范风险。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/519992.html",
-      "title": "OpenWrt修复路由器高危漏洞，局域网用户无需密码可获root权限",
-      "url": "https://www.freebuf.com/news/519992.html",
-      "pubDate": "Wed, 23 Dec 2026 11:17:29 +0800",
-      "extra": {
-        "hover": "OpenWrt修复路由器高危漏洞，局域网攻击者无需密码即可获取root权限接管设备，用户需尽快升级加固。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/519870.html",
-      "title": "攻击者利用HTML验证器高危漏洞入侵W3C，窃取密码哈希等敏感数据",
-      "url": "https://www.freebuf.com/news/519870.html",
-      "pubDate": "Wed, 23 Dec 2026 02:25:23 +0800",
-      "extra": {
-        "hover": "W3C公开HTML验证器遭9.8分高危漏洞入侵，攻击者窃取密码哈希等敏感数据，官方已重置全量账号密码、暂停受影响服务。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/vuls/520019.html",
-      "title": "实战挖洞实录：3 个真实漏洞从垂直越权到远程代码执行",
-      "url": "https://www.freebuf.com/articles/vuls/520019.html",
-      "pubDate": "Tue, 22 Dec 2026 16:04:04 +0800",
-      "extra": {
-        "hover": "多问一句、多试一下：AI挖出越权接管账号、OSS写凭证泄露、XFF绕403致RCE。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/519623.html",
-      "title": "FreeBuf早报 | 苹果修复iPhone 0Day漏洞；微软CEO公开警示网络攻击新风险",
-      "url": "https://www.freebuf.com/news/519623.html",
-      "pubDate": "Tue, 22 Dec 2026 15:19:58 +0800",
-      "extra": {
-        "hover": "苹果推送全产品线安全更新，修复疑似已遭定向攻击利用的高风险iPhone零日漏洞，建议用户尽快升级防护。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/519658.html",
-      "title": "ARTEX、Strix 与 PentAGI：AI 攻击者横向实测",
-      "url": "https://www.freebuf.com/articles/519658.html",
-      "pubDate": "Tue, 22 Dec 2026 14:43:56 +0800",
-      "extra": {
-        "hover": "你的生产环境价值超过50美元吗？AI攻击者一个下午即可串联漏洞入侵，补丁追不上，今晚就可能开打。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/519674.html",
-      "title": "AI驱动黑客攻击130家国防供应商，获取航空服务器管理员权限",
-      "url": "https://www.freebuf.com/articles/ai-security/519674.html",
-      "pubDate": "Tue, 22 Dec 2026 11:35:42 +0800",
-      "extra": {
-        "hover": "近期AI驱动黑客大规模攻击130家欧美国防供应商，获取航空服务器管理员权限，相关风险已同步监管部门。"
       }
     }
   ]
