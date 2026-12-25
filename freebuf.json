@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798213043267,
+  "updatedAt": 1798231878635,
   "items": [
     {
       "id": "https://www.freebuf.com/news/520415.html",
@@ -8,6 +8,15 @@
       "pubDate": "Fri, 25 Dec 2026 15:31:01 +0800",
       "extra": {
         "hover": "朝鲜Lazarus黑客组织部署重写版BLINDINGCAN后门，可解密Chrome、Edge存储密码，已针对日本目标发起攻击。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/database/520419.html",
+      "title": "日本肯德基发生数据泄露，客户信息及预付卡PIN或遭窃",
+      "url": "https://www.freebuf.com/articles/database/520419.html",
+      "pubDate": "Fri, 25 Dec 2026 12:45:18 +0800",
+      "extra": {
+        "hover": "日本肯德基遭非法网络入侵，或泄露1745万App会员信息、预付卡PIN，存在卡内余额盗刷风险，已封堵攻击路径，提醒用户警惕钓鱼诈骗。"
       }
     },
     {
@@ -170,15 +179,6 @@
       "pubDate": "Wed, 23 Dec 2026 21:02:20 +0800",
       "extra": {
         "hover": "FBI启动Countershift，六大专项防AI智能体攻击；黑客借AI前所未有速度攻击。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/520033.html",
-      "title": "攻击者利用AI入侵五家游戏与软件下载站，替换链接传播Windows恶意软件",
-      "url": "https://www.freebuf.com/news/520033.html",
-      "pubDate": "Wed, 23 Dec 2026 20:59:06 +0800",
-      "extra": {
-        "hover": "攻击者利用AI渗透工具入侵5家游戏、软件下载站，替换安装包传播Windows远控恶意软件，用户下载即可能被控，恶意程序内置免杀、对抗清除能力。"
       }
     }
   ]
