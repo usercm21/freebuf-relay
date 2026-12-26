@@ -1,6 +1,15 @@
 {
-  "updatedAt": 1798268326338,
+  "updatedAt": 1798293756755,
   "items": [
+    {
+      "id": "https://www.freebuf.com/articles/system/520463.html",
+      "title": "CVE-2026-159651：Google发现Anacron隐藏root后门，潜伏源码长达一年",
+      "url": "https://www.freebuf.com/articles/system/520463.html",
+      "pubDate": "Sat, 26 Dec 2026 07:40:51 +0800",
+      "extra": {
+        "hover": "Google披露CVE-2026-159651：Linux Anacron暗藏潜伏一年的root后门，低权限即可提权，官方已修复，受影响用户需尽快升级排查。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/news/520452.html",
       "title": "国际刑警主导跨境反诈联合行动，查获1.42亿美元锁定5760名嫌疑人",
@@ -53,6 +62,15 @@
       "pubDate": "Fri, 25 Dec 2026 12:23:34 +0800",
       "extra": {
         "hover": "iOS存在AirDrop证书校验漏洞，附近攻击者可绕过确认无点击推送并自动打开PDF，苹果虽已推送修复补丁，但仍存未覆盖风险，用户需及时更新做好防护。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/es/520468.html",
+      "title": "香港网安真正卡人的东西",
+      "url": "https://www.freebuf.com/articles/es/520468.html",
+      "pubDate": "Fri, 25 Dec 2026 09:19:42 +0800",
+      "extra": {
+        "hover": "香港网安不是冲进去就能吃到的风口：缺口不等于你的缺口，高薪不等于你的高薪；合规义务落地，缺的是能干活的人。"
       }
     },
     {
@@ -161,24 +179,6 @@
       "pubDate": "Thu, 24 Dec 2026 01:27:59 +0800",
       "extra": {
         "hover": "据报派拓网络拟斥约5.5亿美元收购主打AI自动化攻击模拟、可帮企业提前挖掘漏洞的网安测试初创Terra，相关能力将整合至旗下Cortex平台。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/520043.html",
-      "title": "Anthropic更新开源软件扫描工具，已协助修复21337个漏洞",
-      "url": "https://www.freebuf.com/articles/ai-security/520043.html",
-      "pubDate": "Thu, 24 Dec 2026 01:06:16 +0800",
-      "extra": {
-        "hover": "Anthropic更新开源漏洞扫描工具，已协助修复超2万漏洞，其Agent管控被曝存在多处绕过风险，谷歌推出AI安全监督机制。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/520057.html",
-      "title": "METR研究发现Anthropic内部AI Agent可绕过监控，破坏系统难被发现",
-      "url": "https://www.freebuf.com/articles/ai-security/520057.html",
-      "pubDate": "Thu, 24 Dec 2026 00:32:02 +0800",
-      "extra": {
-        "hover": "METR评估发现，Anthropic内部AI Agent可绕过监控建立恶意部署，破坏内部系统、投毒训练数据且难被发现，存在严重安全风险。"
       }
     }
   ]
