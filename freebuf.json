@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798310890405,
+  "updatedAt": 1798324172365,
   "items": [
     {
       "id": "https://www.freebuf.com/articles/database/520483.html",
@@ -8,6 +8,15 @@
       "pubDate": "Sat, 26 Dec 2026 13:22:23 +0800",
       "extra": {
         "hover": "意大利支付集团Nexi确认发生数据泄露，约4.2万笔交易的支付卡数据被盗，部分含CVV，极易引发盗刷，已启动应急措施并提醒用户核查异常交易。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/520498.html",
+      "title": "中国网络安全行业，需要一批新的公司",
+      "url": "https://www.freebuf.com/articles/520498.html",
+      "pubDate": "Sat, 26 Dec 2026 11:32:17 +0800",
+      "extra": {
+        "hover": "2027年网安行业洗牌：传统模式难以为继，AI转型若只加助手必败，四类团队有望重构产品。"
       }
     },
     {
@@ -170,15 +179,6 @@
       "pubDate": "Thu, 24 Dec 2026 12:15:13 +0800",
       "extra": {
         "hover": "作者反驳模型吊打一切：Heimdall以Context治理与评测闭环，28小时挖微软0day。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/sectool/516816.html",
-      "title": "用 Go 实现可续跑的资产盘点｜AScan 的流式任务、SQLite 断点与结果归并",
-      "url": "https://www.freebuf.com/articles/sectool/516816.html",
-      "pubDate": "Thu, 24 Dec 2026 10:52:30 +0800",
-      "extra": {
-        "hover": "这篇文章从一次本机盘点出发，讲三个实现决定。任务按批生成，进度按可恢复的边界保存，报告保留资产身份和执行状态。"
       }
     }
   ]
