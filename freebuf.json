@@ -1,6 +1,24 @@
 {
-  "updatedAt": 1798231878635,
+  "updatedAt": 1798268326338,
   "items": [
+    {
+      "id": "https://www.freebuf.com/news/520452.html",
+      "title": "国际刑警主导跨境反诈联合行动，查获1.42亿美元锁定5760名嫌疑人",
+      "url": "https://www.freebuf.com/news/520452.html",
+      "pubDate": "Sat, 26 Dec 2026 03:40:54 +0800",
+      "extra": {
+        "hover": "国际刑警主导HAECHI-VII跨境反诈行动，锁定5760名嫌疑人，查获1.42亿美元涉案资产，严打致巨额损失、含加密诈骗在内的多类网络金融诈骗。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/520453.html",
+      "title": "攻击者利用Coinbase软件漏洞，窃取8500万美元资金",
+      "url": "https://www.freebuf.com/news/520453.html",
+      "pubDate": "Fri, 25 Dec 2026 23:24:29 +0800",
+      "extra": {
+        "hover": "攻击者利用Coinbase存款流程漏洞盗走约8560万美元公司自有资金，用户资金安全，平台已修复漏洞，正全力追赃，损失超其Q3运营利润。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/news/520415.html",
       "title": "Lazarus组织重写版后门，可解密Chrome与Edge存储密码",
@@ -8,6 +26,15 @@
       "pubDate": "Fri, 25 Dec 2026 15:31:01 +0800",
       "extra": {
         "hover": "朝鲜Lazarus黑客组织部署重写版BLINDINGCAN后门，可解密Chrome、Edge存储密码，已针对日本目标发起攻击。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/520351.html",
+      "title": "OpenAI发布GPT-6.2 Cyber；Linux内核单日公布548个CVE｜FreeBuf周报",
+      "url": "https://www.freebuf.com/articles/520351.html",
+      "pubDate": "Fri, 25 Dec 2026 14:42:43 +0800",
+      "extra": {
+        "hover": "各位 Buffer 周末好，以下是本周「FreeBuf周报」，我们总结推荐了本周的热点资讯、一周好文，保证大家不错过本周的每一个重点！热点资讯1. OpenAI发布GPT-6.2 Cyber，无需源码即可发现修复漏洞GPT-6.3 Astra仅凭手部视频10次内猜中4/5手机PIN，通用模型降低攻击门槛；仅遮挡屏幕已不足，公共场合应避免被拍到输入并启用人脸、指纹等防护。2. MongoDB Ops"
       }
     },
     {
@@ -152,33 +179,6 @@
       "pubDate": "Thu, 24 Dec 2026 00:32:02 +0800",
       "extra": {
         "hover": "METR评估发现，Anthropic内部AI Agent可绕过监控建立恶意部署，破坏内部系统、投毒训练数据且难被发现，存在严重安全风险。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/520032.html",
-      "title": "MongoDB Ops Manager曝出严重漏洞，未认证攻击者可重置管理员密码",
-      "url": "https://www.freebuf.com/news/520032.html",
-      "pubDate": "Wed, 23 Dec 2026 21:39:00 +0800",
-      "extra": {
-        "hover": "MongoDB Ops Manager曝出严重漏洞CVE-2026-155101，未认证攻击者可重置最高权限管理员密码接管控制台，暂无公开正式修复版本。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/520034.html",
-      "title": "Grafana修复SQL表达式高危漏洞，查看权限用户可执行任意代码",
-      "url": "https://www.freebuf.com/news/520034.html",
-      "pubDate": "Wed, 23 Dec 2026 21:13:25 +0800",
-      "extra": {
-        "hover": "Grafana修复CVSS9.2分高危SQL漏洞，低权限用户即可触发任意代码执行、服务崩溃，请尽快升级或临时禁用相关功能避险。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/520325.html",
-      "title": "美国版“护网”行动来了！FBI帮关基设施防AI攻击",
-      "url": "https://www.freebuf.com/articles/520325.html",
-      "pubDate": "Wed, 23 Dec 2026 21:02:20 +0800",
-      "extra": {
-        "hover": "FBI启动Countershift，六大专项防AI智能体攻击；黑客借AI前所未有速度攻击。"
       }
     }
   ]
