@@ -1,6 +1,15 @@
 {
-  "updatedAt": 1798293756755,
+  "updatedAt": 1798310890405,
   "items": [
+    {
+      "id": "https://www.freebuf.com/articles/database/520483.html",
+      "title": "Nexi确认发生数据泄露，4.2万笔交易卡数据及CVV被盗",
+      "url": "https://www.freebuf.com/articles/database/520483.html",
+      "pubDate": "Sat, 26 Dec 2026 13:22:23 +0800",
+      "extra": {
+        "hover": "意大利支付集团Nexi确认发生数据泄露，约4.2万笔交易的支付卡数据被盗，部分含CVV，极易引发盗刷，已启动应急措施并提醒用户核查异常交易。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/articles/system/520463.html",
       "title": "CVE-2026-159651：Google发现Anacron隐藏root后门，潜伏源码长达一年",
@@ -44,6 +53,15 @@
       "pubDate": "Fri, 25 Dec 2026 14:42:43 +0800",
       "extra": {
         "hover": "各位 Buffer 周末好，以下是本周「FreeBuf周报」，我们总结推荐了本周的热点资讯、一周好文，保证大家不错过本周的每一个重点！热点资讯1. OpenAI发布GPT-6.2 Cyber，无需源码即可发现修复漏洞GPT-6.3 Astra仅凭手部视频10次内猜中4/5手机PIN，通用模型降低攻击门槛；仅遮挡屏幕已不足，公共场合应避免被拍到输入并启用人脸、指纹等防护。2. MongoDB Ops"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/520490.html",
+      "title": "美国国防部引入「网络效应即服务」，商业黑客力量加速融入军事网络作战体系",
+      "url": "https://www.freebuf.com/articles/520490.html",
+      "pubDate": "Fri, 25 Dec 2026 14:04:25 +0800",
+      "extra": {
+        "hover": "美防部推CEaaS，拟让商业安全企业参与军事网络任务，从买工具转向买作战成果，或加剧网络冲突风险。"
       }
     },
     {
@@ -161,24 +179,6 @@
       "pubDate": "Thu, 24 Dec 2026 10:52:30 +0800",
       "extra": {
         "hover": "这篇文章从一次本机盘点出发，讲三个实现决定。任务按批生成，进度按可恢复的边界保存，报告保留资产身份和执行状态。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/520110.html",
-      "title": "移动端小屏钓鱼泛滥，AI生成内容难识别",
-      "url": "https://www.freebuf.com/news/520110.html",
-      "pubDate": "Thu, 24 Dec 2026 05:00:27 +0800",
-      "extra": {
-        "hover": "Zimperium报告显示员工设备移动钓鱼激增380%，单次点击足以让攻击者在企业系统站稳脚跟，2027年需警惕12类移动端骗局。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/520070.html",
-      "title": "派拓网络拟收购网安测试初创Terra，交易金额据报5.5亿美元",
-      "url": "https://www.freebuf.com/news/520070.html",
-      "pubDate": "Thu, 24 Dec 2026 01:27:59 +0800",
-      "extra": {
-        "hover": "据报派拓网络拟斥约5.5亿美元收购主打AI自动化攻击模拟、可帮企业提前挖掘漏洞的网安测试初创Terra，相关能力将整合至旗下Cortex平台。"
       }
     }
   ]
