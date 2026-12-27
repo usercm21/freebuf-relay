@@ -1,6 +1,24 @@
 {
-  "updatedAt": 1798324172365,
+  "updatedAt": 1798357910990,
   "items": [
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/520529.html",
+      "title": "AI驱动网络攻击波及国内超50家支付企业，操纵系统转账造成巨额资金损失",
+      "url": "https://www.freebuf.com/articles/ai-security/520529.html",
+      "pubDate": "Sun, 27 Dec 2026 00:02:40 +0800",
+      "extra": {
+        "hover": "超50家国内支付企业遭AI驱动网络攻击，攻击者篡改代码操纵转账，单家损失达数百万元，相关软件厂商已紧急发布防护指引。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/system/520516.html",
+      "title": "Linux TCP漏洞利用链串联两个旧内核漏洞，可无认证获取远程root权限",
+      "url": "https://www.freebuf.com/articles/system/520516.html",
+      "pubDate": "Sat, 26 Dec 2026 18:02:12 +0800",
+      "extra": {
+        "hover": "Linux TCP漏洞利用链串联两个旧内核漏洞，无需认证即可攻击普通TCP服务获取远程root权限，PoC已公开，Web服务、路由器均可能受影响。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/articles/database/520483.html",
       "title": "Nexi确认发生数据泄露，4.2万笔交易卡数据及CVV被盗",
@@ -8,6 +26,15 @@
       "pubDate": "Sat, 26 Dec 2026 13:22:23 +0800",
       "extra": {
         "hover": "意大利支付集团Nexi确认发生数据泄露，约4.2万笔交易的支付卡数据被盗，部分含CVV，极易引发盗刷，已启动应急措施并提醒用户核查异常交易。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/520524.html",
+      "title": "仅5小时完成全套入侵！AI进攻框架AOF实战爆发，CVE‑2026‑142748漏洞被AI批量武器化",
+      "url": "https://www.freebuf.com/articles/520524.html",
+      "pubDate": "Sat, 26 Dec 2026 11:59:26 +0800",
+      "extra": {
+        "hover": "AI黑客实战：提示词驱动AI利用.NET高危RCE，5小时完成入侵、横向与窃密。"
       }
     },
     {
@@ -44,6 +71,15 @@
       "pubDate": "Fri, 25 Dec 2026 23:24:29 +0800",
       "extra": {
         "hover": "攻击者利用Coinbase存款流程漏洞盗走约8560万美元公司自有资金，用户资金安全，平台已修复漏洞，正全力追赃，损失超其Q3运营利润。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/520546.html",
+      "title": "狩猎ARTEX：腾讯云安全中心Agentic SOC 的AI攻击防御实践",
+      "url": "https://www.freebuf.com/articles/520546.html",
+      "pubDate": "Fri, 25 Dec 2026 18:03:47 +0800",
+      "extra": {
+        "hover": "AI攻击框架44天攻破60家机构，人工研判难敌机器节奏；腾讯云以AI对抗AI守住云上主机。"
       }
     },
     {
@@ -143,42 +179,6 @@
       "pubDate": "Thu, 24 Dec 2026 19:48:33 +0800",
       "extra": {
         "hover": "MongoDB Ops Manager曝出严重漏洞CVE-2026-155101，未认证攻击者可重置最高权限管理员密码接管控制台，暂无公开正式修复版本。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/520183.html",
-      "title": "攻击者在300余个支付页面植入窃密加载器，波及税务社保门户",
-      "url": "https://www.freebuf.com/news/520183.html",
-      "pubDate": "Thu, 24 Dec 2026 19:39:37 +0800",
-      "extra": {
-        "hover": "代号PartyLine的大规模刷卡窃密行动仍在扩张，波及8国税务、社保、零售等300余支付页面，借WebRTC规避检测窃取用户银行卡敏感信息。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/database/520233.html",
-      "title": "日本肯德基披露数据泄露事件，或波及1745万用户个人信息",
-      "url": "https://www.freebuf.com/articles/database/520233.html",
-      "pubDate": "Thu, 24 Dec 2026 17:54:34 +0800",
-      "extra": {
-        "hover": "日本肯德基第三方云服务遭未授权入侵，攻击者已导出客户数据，或致1745万App会员个人信息泄露，已封堵风险，提醒用户警惕钓鱼诈骗。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/520151.html",
-      "title": "研究人员披露40余个恶意Hugging Face仓库，用于测试AI基础设施攻击手段",
-      "url": "https://www.freebuf.com/articles/ai-security/520151.html",
-      "pubDate": "Thu, 24 Dec 2026 14:54:19 +0800",
-      "extra": {
-        "hover": "研究人员披露40余个Hugging Face恶意仓库，攻击者多手段探测AI基础设施漏洞，可窃取敏感信息、访问内部服务，存在明确安全风险。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/520260.html",
-      "title": "从智能渗透比赛到 $15,000 赏金：Heimdall 的长程架构演进",
-      "url": "https://www.freebuf.com/articles/520260.html",
-      "pubDate": "Thu, 24 Dec 2026 12:15:13 +0800",
-      "extra": {
-        "hover": "作者反驳模型吊打一切：Heimdall以Context治理与评测闭环，28小时挖微软0day。"
       }
     }
   ]
