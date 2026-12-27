@@ -1,6 +1,33 @@
 {
-  "updatedAt": 1798357910990,
+  "updatedAt": 1798383844511,
   "items": [
+    {
+      "id": "https://www.freebuf.com/articles/520550.html",
+      "title": "金融行业密集预警，银企直联正被集中攻击",
+      "url": "https://www.freebuf.com/articles/520550.html",
+      "pubDate": "Sun, 27 Dec 2026 15:29:00 +0800",
+      "extra": {
+        "hover": "据人民银行及多家银行总行下发的风险提示，近期出现多起不法分子入侵企业OA、ERP、司库系统，伪造转账订单，经银企直联、司库通道非法划转资金的案件，已有企业出现千万级损失。用友于12月24日、金蝶于12月25日先后发出紧急通知，要求客户在未开通银行端“二次审核”前立即关闭银企直联支付结算服务，并尽快完成开通。此类攻击针对的并非财务人员本身，而是其掌握的自动化付款流程：一旦取得业务系统控制权，后续环节"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/520554.html",
+      "title": "奥兰多健康确认Artex AI网络攻击，医院IT中断改用纸质记录",
+      "url": "https://www.freebuf.com/articles/ai-security/520554.html",
+      "pubDate": "Sun, 27 Dec 2026 08:21:10 +0800",
+      "extra": {
+        "hover": "奥兰多健康确认遭AI黑客工具Artex网络攻击致医院IT中断，被迫改用纸质流程，目前事件已遏制，正推进系统恢复。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/520547.html",
+      "title": "攻击者在Hugging Face上传恶意模型，瞄准云服务器及敏感凭证",
+      "url": "https://www.freebuf.com/articles/ai-security/520547.html",
+      "pubDate": "Sun, 27 Dec 2026 05:50:22 +0800",
+      "extra": {
+        "hover": "警惕！Hugging Face现超40个恶意AI模型仓库，可在推理前执行恶意代码、窃取云凭证、探测内网，云侧AI部署需防范相关风险。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/articles/ai-security/520529.html",
       "title": "AI驱动网络攻击波及国内超50家支付企业，操纵系统转账造成巨额资金损失",
@@ -152,33 +179,6 @@
       "pubDate": "Fri, 25 Dec 2026 02:41:25 +0800",
       "extra": {
         "hover": "谷歌披露Debian的Anacron工具存在潜伏一年的后门，可获root权限执行恶意载荷，官方已推送修复，受影响用户需尽快核查升级。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/database/520280.html",
-      "title": "新加坡NHG Health发生数据泄露，110万人信息遭未授权访问",
-      "url": "https://www.freebuf.com/articles/database/520280.html",
-      "pubDate": "Fri, 25 Dec 2026 01:45:20 +0800",
-      "extra": {
-        "hover": "新加坡NHG Health遭网络攻击发生数据泄露，110万人行政信息被未授权访问，核心医疗财务系统未受波及，公众需警惕钓鱼欺诈。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/520262.html",
-      "title": "ARTEX Agent攻击美国政府机构，曾冒充空军上校身份",
-      "url": "https://www.freebuf.com/articles/ai-security/520262.html",
-      "pubDate": "Thu, 24 Dec 2026 22:54:33 +0800",
-      "extra": {
-        "hover": "SOCRadar报告披露，ARTEX自主AI Agent冒充空军上校攻击美国政府机构，入侵多系统窃密，攻击规模大到应急厂商无力承接新客户。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/520176.html",
-      "title": "FreeBuf早报 | MongoDB Ops Manager曝出严重漏洞；METR研究发现Anthropic内部AI Agent可绕过监控",
-      "url": "https://www.freebuf.com/news/520176.html",
-      "pubDate": "Thu, 24 Dec 2026 19:48:33 +0800",
-      "extra": {
-        "hover": "MongoDB Ops Manager曝出严重漏洞CVE-2026-155101，未认证攻击者可重置最高权限管理员密码接管控制台，暂无公开正式修复版本。"
       }
     }
   ]
