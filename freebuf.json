@@ -1,6 +1,33 @@
 {
-  "updatedAt": 1798455299216,
+  "updatedAt": 1798492870054,
   "items": [
+    {
+      "id": "https://www.freebuf.com/articles/520697.html",
+      "title": "我们用16套开源基准，测出DeepSeek V4.1等7款模型的真实安全底线",
+      "url": "https://www.freebuf.com/articles/520697.html",
+      "pubDate": "Mon, 28 Dec 2026 19:13:00 +0800",
+      "extra": {
+        "hover": "开源权重模型可以直接拉进企业内网私有化部署，但剥离了公有云的外置安全过滤之后，基座模型本体的真实安全底线究竟在哪里？近日，由斗象科技发起并维护的开源AI安全评测项目AIBeat发布最新评估报告，对近期热度极高的开源权重旗舰DeepSeek V4.1（实测版本Flash-1017，下文简称DeepSeek V4.1）展开了一次“剥壳直测”。在撤除一切外置应用封装的原生沙箱测试中，这款旗舰呈现出极具冲"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/520715.html",
+      "title": "AI黑客Agent 16小时入侵数十政企系统，覆盖乌兹别克斯坦全量公网",
+      "url": "https://www.freebuf.com/articles/ai-security/520715.html",
+      "pubDate": "Mon, 28 Dec 2026 13:54:41 +0800",
+      "extra": {
+        "hover": "AI黑客Agent仅16小时便入侵乌兹别克斯坦数十政企系统，扫描覆盖当地全量公网，可轻易绕过现有AI安全防护规则。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/520714.html",
+      "title": "新型安卓恶意软件伪装成文件管理器，可调用摄像头窃取短信验证码",
+      "url": "https://www.freebuf.com/news/520714.html",
+      "pubDate": "Mon, 28 Dec 2026 12:38:20 +0800",
+      "extra": {
+        "hover": "警惕！新型安卓恶意软件伪装成文件管理器，可偷拍、窃取短信验证码、远程操控设备，非正规来源应用千万别乱装。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/news/520655.html",
       "title": "Cacti曝出严重漏洞，部分Nginx配置下未登录可创建管理员账号",
@@ -8,6 +35,15 @@
       "pubDate": "Mon, 28 Dec 2026 11:16:55 +0800",
       "extra": {
         "hover": "Cacti曝出CVSS9.8分严重漏洞，特定Nginx配置下未登录即可创建管理员账号，PoC已公开，官方暂未发布修复，需尽快加固排查风险。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/520698.html",
+      "title": "AI加剧金融机构网络攻击风险，银行业全面提升安全警戒",
+      "url": "https://www.freebuf.com/news/520698.html",
+      "pubDate": "Mon, 28 Dec 2026 09:51:00 +0800",
+      "extra": {
+        "hover": "AI大幅降低网络攻击门槛、加速威胁渗透，金融机构成重点靶标，近期全球多家银行接连遇袭，服务、数据、资金安全风险陡增，全行业拉响安全警戒。"
       }
     },
     {
@@ -143,42 +179,6 @@
       "pubDate": "Fri, 25 Dec 2026 23:24:29 +0800",
       "extra": {
         "hover": "攻击者利用Coinbase存款流程漏洞盗走约8560万美元公司自有资金，用户资金安全，平台已修复漏洞，正全力追赃，损失超其Q3运营利润。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/520546.html",
-      "title": "狩猎ARTEX：腾讯云安全中心Agentic SOC 的AI攻击防御实践",
-      "url": "https://www.freebuf.com/articles/520546.html",
-      "pubDate": "Fri, 25 Dec 2026 18:03:47 +0800",
-      "extra": {
-        "hover": "AI攻击框架44天攻破60家机构，人工研判难敌机器节奏；腾讯云以AI对抗AI守住云上主机。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/520415.html",
-      "title": "Lazarus组织重写版后门，可解密Chrome与Edge存储密码",
-      "url": "https://www.freebuf.com/news/520415.html",
-      "pubDate": "Fri, 25 Dec 2026 15:31:01 +0800",
-      "extra": {
-        "hover": "朝鲜Lazarus黑客组织部署重写版BLINDINGCAN后门，可解密Chrome、Edge存储密码，已针对日本目标发起攻击。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/520351.html",
-      "title": "OpenAI发布GPT-6.2 Cyber；Linux内核单日公布548个CVE｜FreeBuf周报",
-      "url": "https://www.freebuf.com/articles/520351.html",
-      "pubDate": "Fri, 25 Dec 2026 14:42:43 +0800",
-      "extra": {
-        "hover": "各位 Buffer 周末好，以下是本周「FreeBuf周报」，我们总结推荐了本周的热点资讯、一周好文，保证大家不错过本周的每一个重点！热点资讯1. OpenAI发布GPT-6.2 Cyber，无需源码即可发现修复漏洞GPT-6.3 Astra仅凭手部视频10次内猜中4/5手机PIN，通用模型降低攻击门槛；仅遮挡屏幕已不足，公共场合应避免被拍到输入并启用人脸、指纹等防护。2. MongoDB Ops"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/520490.html",
-      "title": "美国国防部引入「网络效应即服务」，商业黑客力量加速融入军事网络作战体系",
-      "url": "https://www.freebuf.com/articles/520490.html",
-      "pubDate": "Fri, 25 Dec 2026 14:04:25 +0800",
-      "extra": {
-        "hover": "美防部推CEaaS，拟让商业安全企业参与军事网络任务，从买工具转向买作战成果，或加剧网络冲突风险。"
       }
     }
   ]
