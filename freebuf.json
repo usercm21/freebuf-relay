@@ -1,13 +1,31 @@
 {
-  "updatedAt": 1798383844511,
+  "updatedAt": 1798426577214,
   "items": [
+    {
+      "id": "https://www.freebuf.com/articles/database/520589.html",
+      "title": "沃达丰英国遭遇网络攻击，已联系2.5万名受影响客户",
+      "url": "https://www.freebuf.com/articles/database/520589.html",
+      "pubDate": "Sun, 27 Dec 2026 21:57:18 +0800",
+      "extra": {
+        "hover": "沃达丰英国遭遇网络攻击，近2.5万客户有限信息被非法获取，核心通信服务未受影响，已通知受影响客户，系年末英国企业集中遭网攻的最新一例，攻击潮持续升温。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/articles/520550.html",
       "title": "金融行业密集预警，银企直联正被集中攻击",
       "url": "https://www.freebuf.com/articles/520550.html",
       "pubDate": "Sun, 27 Dec 2026 15:29:00 +0800",
       "extra": {
-        "hover": "据人民银行及多家银行总行下发的风险提示，近期出现多起不法分子入侵企业OA、ERP、司库系统，伪造转账订单，经银企直联、司库通道非法划转资金的案件，已有企业出现千万级损失。用友于12月24日、金蝶于12月25日先后发出紧急通知，要求客户在未开通银行端“二次审核”前立即关闭银企直联支付结算服务，并尽快完成开通。此类攻击针对的并非财务人员本身，而是其掌握的自动化付款流程：一旦取得业务系统控制权，后续环节"
+        "hover": "用友于12月24日、金蝶于12月25日先后发出紧急通知，要求客户在未开通银行端“二次审核”前立即关闭银企直联支付结算服务，并尽快完成开通。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/database/520585.html",
+      "title": "AI发现抗量子加密潜在弱点，无结构机制安全性更优",
+      "url": "https://www.freebuf.com/articles/database/520585.html",
+      "pubDate": "Sun, 27 Dec 2026 12:59:00 +0800",
+      "extra": {
+        "hover": "AI擅长识别模式，已发现抗量子加密理论裂缝，NSA要求加快迁移，无固定模式的加密更安全，机构需具备加密敏捷性应对潜在风险。"
       }
     },
     {
@@ -137,6 +155,15 @@
       }
     },
     {
+      "id": "https://www.freebuf.com/news/520339.html",
+      "title": "FreeBuf早报 | 谷歌发现Debian Anacron后门，潜伏一年可root权限执行隐藏载荷",
+      "url": "https://www.freebuf.com/news/520339.html",
+      "pubDate": "Fri, 25 Dec 2026 13:17:48 +0800",
+      "extra": {
+        "hover": "谷歌披露Debian的Anacron工具存在潜伏一年的后门，可获root权限执行恶意载荷，官方已推送修复，受影响用户需尽快核查升级。"
+      }
+    },
+    {
       "id": "https://www.freebuf.com/articles/database/520419.html",
       "title": "日本肯德基发生数据泄露，客户信息及预付卡PIN或遭窃",
       "url": "https://www.freebuf.com/articles/database/520419.html",
@@ -152,33 +179,6 @@
       "pubDate": "Fri, 25 Dec 2026 12:23:34 +0800",
       "extra": {
         "hover": "iOS存在AirDrop证书校验漏洞，附近攻击者可绕过确认无点击推送并自动打开PDF，苹果虽已推送修复补丁，但仍存未覆盖风险，用户需及时更新做好防护。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/es/520468.html",
-      "title": "香港网安真正卡人的东西",
-      "url": "https://www.freebuf.com/articles/es/520468.html",
-      "pubDate": "Fri, 25 Dec 2026 09:19:42 +0800",
-      "extra": {
-        "hover": "香港网安不是冲进去就能吃到的风口：缺口不等于你的缺口，高薪不等于你的高薪；合规义务落地，缺的是能干活的人。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/520319.html",
-      "title": "Zero-Click AirDrop攻击可接管iPhone，仅联系人模式无法防御",
-      "url": "https://www.freebuf.com/news/520319.html",
-      "pubDate": "Fri, 25 Dec 2026 03:56:08 +0800",
-      "extra": {
-        "hover": "零点击AirDrop攻击无需用户操作，可绕过“仅联系人”模式接管iPhone，苹果已推修复补丁，但凭证窃取类攻击仍存防护缺口。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/system/520297.html",
-      "title": "谷歌发现Debian Anacron后门，潜伏一年可root权限执行隐藏载荷",
-      "url": "https://www.freebuf.com/articles/system/520297.html",
-      "pubDate": "Fri, 25 Dec 2026 02:41:25 +0800",
-      "extra": {
-        "hover": "谷歌披露Debian的Anacron工具存在潜伏一年的后门，可获root权限执行恶意载荷，官方已推送修复，受影响用户需尽快核查升级。"
       }
     }
   ]
