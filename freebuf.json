@@ -1,6 +1,33 @@
 {
-  "updatedAt": 1798426577214,
+  "updatedAt": 1798455299216,
   "items": [
+    {
+      "id": "https://www.freebuf.com/news/520655.html",
+      "title": "Cacti曝出严重漏洞，部分Nginx配置下未登录可创建管理员账号",
+      "url": "https://www.freebuf.com/news/520655.html",
+      "pubDate": "Mon, 28 Dec 2026 11:16:55 +0800",
+      "extra": {
+        "hover": "Cacti曝出CVSS9.8分严重漏洞，特定Nginx配置下未登录即可创建管理员账号，PoC已公开，官方暂未发布修复，需尽快加固排查风险。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/520634.html",
+      "title": "Vim存在高危漏洞，严格modeline检查下打开文本文件仍可执行命令",
+      "url": "https://www.freebuf.com/news/520634.html",
+      "pubDate": "Mon, 28 Dec 2026 08:34:29 +0800",
+      "extra": {
+        "hover": "终端版Vim曝高危漏洞，严格防护形同虚设，仅打开特制文本无需额外操作就会被执行恶意命令，官方已发补丁请尽快升级。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/520663.html",
+      "title": "新型ZR Agent恶意软件可监控屏幕，远程控制Windows主机",
+      "url": "https://www.freebuf.com/news/520663.html",
+      "pubDate": "Mon, 28 Dec 2026 07:21:03 +0800",
+      "extra": {
+        "hover": "新型ZR Agent恶意软件可监控屏幕、上报窗口活动、远程控制Windows主机，关联涉乌攻击组织，极易引发数据泄露，需警惕定向入侵风险。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/articles/database/520589.html",
       "title": "沃达丰英国遭遇网络攻击，已联系2.5万名受影响客户",
@@ -152,33 +179,6 @@
       "pubDate": "Fri, 25 Dec 2026 14:04:25 +0800",
       "extra": {
         "hover": "美防部推CEaaS，拟让商业安全企业参与军事网络任务，从买工具转向买作战成果，或加剧网络冲突风险。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/520339.html",
-      "title": "FreeBuf早报 | 谷歌发现Debian Anacron后门，潜伏一年可root权限执行隐藏载荷",
-      "url": "https://www.freebuf.com/news/520339.html",
-      "pubDate": "Fri, 25 Dec 2026 13:17:48 +0800",
-      "extra": {
-        "hover": "谷歌披露Debian的Anacron工具存在潜伏一年的后门，可获root权限执行恶意载荷，官方已推送修复，受影响用户需尽快核查升级。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/database/520419.html",
-      "title": "日本肯德基发生数据泄露，客户信息及预付卡PIN或遭窃",
-      "url": "https://www.freebuf.com/articles/database/520419.html",
-      "pubDate": "Fri, 25 Dec 2026 12:45:18 +0800",
-      "extra": {
-        "hover": "日本肯德基遭非法网络入侵，或泄露1745万App会员信息、预付卡PIN，存在卡内余额盗刷风险，已封堵攻击路径，提醒用户警惕钓鱼诈骗。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/system/520375.html",
-      "title": "iOS存在证书校验漏洞，附近攻击者可强制iPhone无点击打开AirDrop PDF",
-      "url": "https://www.freebuf.com/articles/system/520375.html",
-      "pubDate": "Fri, 25 Dec 2026 12:23:34 +0800",
-      "extra": {
-        "hover": "iOS存在AirDrop证书校验漏洞，附近攻击者可绕过确认无点击推送并自动打开PDF，苹果虽已推送修复补丁，但仍存未覆盖风险，用户需及时更新做好防护。"
       }
     }
   ]
