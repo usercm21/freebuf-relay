@@ -1,6 +1,87 @@
 {
-  "updatedAt": 1798545595352,
+  "updatedAt": 1798573886795,
   "items": [
+    {
+      "id": "https://www.freebuf.com/articles/system/520973.html",
+      "title": "Linux内核曝出BunkerBuster漏洞，攻击者可绕过IPv6防火墙访问被拦截服务",
+      "url": "https://www.freebuf.com/articles/system/520973.html",
+      "pubDate": "Tue, 29 Dec 2026 18:16:39 +0800",
+      "extra": {
+        "hover": "Linux内核曝出BunkerBuster高危漏洞，公网IPv6流量可绕过本机防火墙访问被拦截服务，主流发行版暂未推送修复补丁。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/vuls/520916.html",
+      "title": "2% 投毒样本就能埋下「触发器后门」：训练数据投毒与激活聚类清洗闭环",
+      "url": "https://www.freebuf.com/articles/vuls/520916.html",
+      "pubDate": "Tue, 29 Dec 2026 17:54:19 +0800",
+      "extra": {
+        "hover": "2% 投毒样本就能埋下「触发器后门」：训练数据投毒与激活聚类清洗闭环"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/sectool/520912.html",
+      "title": "攻防闭环验证：给局域网 Ollama 网关套上 LLM Guard 护栏后的拦截率实测",
+      "url": "https://www.freebuf.com/articles/sectool/520912.html",
+      "pubDate": "Tue, 29 Dec 2026 17:46:16 +0800",
+      "extra": {
+        "hover": "唯一变量是 Ollama 前面有没有 LLM Guard 风格的双向护栏网关，用 HTTP 状态码（200 vs 422）、响应头和拦截日志给出可复核的拦截率与泄露数对照。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/520972.html",
+      "title": "Agentic攻击防御框架，基于边缘行为检测ARTEX类工具",
+      "url": "https://www.freebuf.com/articles/ai-security/520972.html",
+      "pubDate": "Tue, 29 Dec 2026 17:45:11 +0800",
+      "extra": {
+        "hover": "Agentic攻击数分钟即可突破边界，以机器速度低成本大规模入侵，人工响应根本来不及拦截，可部署8类边缘检测规则快速封堵，为自主防御建设争取时间。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/web/520910.html",
+      "title": "零 API 成本自动化红队：攻击机运行 Garak 远程扫描局域网 Llama-3.1 靶机",
+      "url": "https://www.freebuf.com/articles/web/520910.html",
+      "pubDate": "Tue, 29 Dec 2026 17:40:48 +0800",
+      "extra": {
+        "hover": "企业私有化部署的本地大模型（Ollama / vLLM）越来越多，但多数团队只做功能测试，很少像传统 Web 那样引入**自动化漏洞扫描**。Garak 这类 LLM 漏洞扫描器能把「手工试越狱」变成"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/520909.html",
+      "title": "Chrome 官方下载与哈希校验：识别钓鱼镜像站与捆绑包，附签名与 SHA256 核验命令",
+      "url": "https://www.freebuf.com/articles/520909.html",
+      "pubDate": "Tue, 29 Dec 2026 17:39:33 +0800",
+      "extra": {
+        "hover": "本文所有命令与输出均在 Windows 10（Build 19045）上实测，样本下载时间为 2026-12-29。文中给出的 SHA256 与版本号只对当时的官方包有效，不要直接抄去校验你手上的文件，请按文中方法自行重新计算。导语“下载一个 Chrome”看起来是互联网上最安全的一件事：它是全球使用量最大的浏览器，官网人尽皆知。但正因为如此，它也是钓鱼与捆绑产业链最集中的入口之一。攻击者不需要攻"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/vuls/520887.html",
+      "title": "AI Agent 挖洞实录：memos 0.8.3 的越权、SSRF 与硬编码密钥",
+      "url": "https://www.freebuf.com/articles/vuls/520887.html",
+      "pubDate": "Tue, 29 Dec 2026 15:50:23 +0800",
+      "extra": {
+        "hover": "用开源自研安全 Agent（DeepSeek Harness）独立审计 memos 0.8.3：6 条候选经基线/攻击/对照坐实 3 条（visibility 越权读私有 memo、acl 放行、公开 SSRF）。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/520978.html",
+      "title": "Ctrix端点管理云服务遭入侵泄露数据，敦促客户全面轮换凭证",
+      "url": "https://www.freebuf.com/news/520978.html",
+      "pubDate": "Tue, 29 Dec 2026 14:52:32 +0800",
+      "extra": {
+        "hover": "思杰端点管理云服务遭已知Apache Axis漏洞入侵，客户敏感数据泄露，官方敦促所有客户立即全面轮换凭证。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/520897.html",
+      "title": "字节跳动UI-TARS现满分漏洞遭利用，3个npm包仍未修复",
+      "url": "https://www.freebuf.com/news/520897.html",
+      "pubDate": "Tue, 29 Dec 2026 13:20:25 +0800",
+      "extra": {
+        "hover": "字节跳动开源UI-TARS存在CVSS10.0满分漏洞遭在野利用，相关npm包未修复，攻击者可远程执行任意命令，请用户及时排查防护。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/news/520846.html",
       "title": "PaperCut发布紧急补丁，攻击者串联最多4个漏洞实现远程代码执行",
@@ -20,6 +101,24 @@
       }
     },
     {
+      "id": "https://www.freebuf.com/news/520904.html",
+      "title": "韩国议员披露黑客入侵三星系统，供应链攻击致员工信息泄露",
+      "url": "https://www.freebuf.com/news/520904.html",
+      "pubDate": "Tue, 29 Dec 2026 08:09:52 +0800",
+      "extra": {
+        "hover": "韩国议员披露黑客利用从供应商盗得的三星证书攻陷三星云，窃取1600余个电话号码、145名员工信息，三星网安投入最高也难防供应链攻击，韩国拟强化网安严打网络犯罪。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/es/520827.html",
+      "title": "多所高校发布紧急通知：谨防勒索病毒与AI攻击叠加",
+      "url": "https://www.freebuf.com/articles/es/520827.html",
+      "pubDate": "Tue, 29 Dec 2026 07:00:49 +0800",
+      "extra": {
+        "hover": "多所高校紧急通知：勒索病毒与AI攻击叠加，论文课件被加密，要求离线备份、不付赎金，摒弃“不会轮到我”的侥幸心理。"
+      }
+    },
+    {
       "id": "https://www.freebuf.com/news/520857.html",
       "title": "安装量超1.01亿次的PHP库存高危漏洞，可致应用接受伪造签名XML文档",
       "url": "https://www.freebuf.com/news/520857.html",
@@ -35,6 +134,15 @@
       "pubDate": "Tue, 29 Dec 2026 01:19:53 +0800",
       "extra": {
         "hover": "黑客利用0Day漏洞入侵Ansible Galaxy自动化工作流注册表，红帽紧急下线服务，恶意组件可继承高权限流入企业生产环境引发高危风险。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/520719.html",
+      "title": "审批只看了第一个词，命令却执行了一整串",
+      "url": "https://www.freebuf.com/articles/ai-security/520719.html",
+      "pubDate": "Mon, 28 Dec 2026 23:04:16 +0800",
+      "extra": {
+        "hover": "审批只看了第一个词，命令却执行了一整串——实测拆解 Shell 白名单的展开暗门。"
       }
     },
     {
@@ -71,114 +179,6 @@
       "pubDate": "Mon, 28 Dec 2026 19:13:00 +0800",
       "extra": {
         "hover": "开源权重模型可以直接拉进企业内网私有化部署，但剥离了公有云的外置安全过滤之后，基座模型本体的真实安全底线究竟在哪里？近日，由斗象科技发起并维护的开源AI安全评测项目AIBeat发布最新评估报告，对近期热度极高的开源权重旗舰DeepSeek V4.1（实测版本Flash-1017，下文简称DeepSeek V4.1）展开了一次“剥壳直测”。在撤除一切外置应用封装的原生沙箱测试中，这款旗舰呈现出极具冲"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/520692.html",
-      "title": "FreeBuf早报 | Linux TCP漏洞利用链串联两个旧内核漏洞；沃达丰英国遭遇网络攻击",
-      "url": "https://www.freebuf.com/news/520692.html",
-      "pubDate": "Mon, 28 Dec 2026 18:57:44 +0800",
-      "extra": {
-        "hover": "Linux TCP漏洞利用链串联两个旧内核漏洞，无需认证即可攻击普通TCP服务获取远程root权限，PoC已公开，Web服务、路由器均可能受影响。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/520715.html",
-      "title": "AI黑客Agent 16小时入侵数十政企系统，覆盖乌兹别克斯坦全量公网",
-      "url": "https://www.freebuf.com/articles/ai-security/520715.html",
-      "pubDate": "Mon, 28 Dec 2026 13:54:41 +0800",
-      "extra": {
-        "hover": "AI黑客Agent仅16小时便入侵乌兹别克斯坦数十政企系统，扫描覆盖当地全量公网，可轻易绕过现有AI安全防护规则。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/520714.html",
-      "title": "新型安卓恶意软件伪装成文件管理器，可调用摄像头窃取短信验证码",
-      "url": "https://www.freebuf.com/news/520714.html",
-      "pubDate": "Mon, 28 Dec 2026 12:38:20 +0800",
-      "extra": {
-        "hover": "警惕！新型安卓恶意软件伪装成文件管理器，可偷拍、窃取短信验证码、远程操控设备，非正规来源应用千万别乱装。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/520655.html",
-      "title": "Cacti曝出严重漏洞，部分Nginx配置下未登录可创建管理员账号",
-      "url": "https://www.freebuf.com/news/520655.html",
-      "pubDate": "Mon, 28 Dec 2026 11:16:55 +0800",
-      "extra": {
-        "hover": "Cacti曝出CVSS9.8分严重漏洞，特定Nginx配置下未登录即可创建管理员账号，PoC已公开，官方暂未发布修复，需尽快加固排查风险。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/520698.html",
-      "title": "AI加剧金融机构网络攻击风险，银行业全面提升安全警戒",
-      "url": "https://www.freebuf.com/news/520698.html",
-      "pubDate": "Mon, 28 Dec 2026 09:51:00 +0800",
-      "extra": {
-        "hover": "AI大幅降低网络攻击门槛、加速威胁渗透，金融机构成重点靶标，近期全球多家银行接连遇袭，服务、数据、资金安全风险陡增，全行业拉响安全警戒。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/520634.html",
-      "title": "Vim存在高危漏洞，严格modeline检查下打开文本文件仍可执行命令",
-      "url": "https://www.freebuf.com/news/520634.html",
-      "pubDate": "Mon, 28 Dec 2026 08:34:29 +0800",
-      "extra": {
-        "hover": "终端版Vim曝高危漏洞，严格防护形同虚设，仅打开特制文本无需额外操作就会被执行恶意命令，官方已发补丁请尽快升级。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/520663.html",
-      "title": "新型ZR Agent恶意软件可监控屏幕，远程控制Windows主机",
-      "url": "https://www.freebuf.com/news/520663.html",
-      "pubDate": "Mon, 28 Dec 2026 07:21:03 +0800",
-      "extra": {
-        "hover": "新型ZR Agent恶意软件可监控屏幕、上报窗口活动、远程控制Windows主机，关联涉乌攻击组织，极易引发数据泄露，需警惕定向入侵风险。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/defense/520566.html",
-      "title": "别急着让 AI Agent 上红队：先看它在日志里“计划一套、执行一套”的毛病",
-      "url": "https://www.freebuf.com/articles/defense/520566.html",
-      "pubDate": "Sun, 27 Dec 2026 22:27:52 +0800",
-      "extra": {
-        "hover": "别急着让 AI Agent 上红队。不是说它不能干，而是说在让它自主写入之前，得先看清楚它的“计划”和“执行”在日志里是什么关系。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/database/520589.html",
-      "title": "沃达丰英国遭遇网络攻击，已联系2.5万名受影响客户",
-      "url": "https://www.freebuf.com/articles/database/520589.html",
-      "pubDate": "Sun, 27 Dec 2026 21:57:18 +0800",
-      "extra": {
-        "hover": "沃达丰英国遭遇网络攻击，近2.5万客户有限信息被非法获取，核心通信服务未受影响，已通知受影响客户，系年末英国企业集中遭网攻的最新一例，攻击潮持续升温。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/520550.html",
-      "title": "金融行业密集预警，银企直联正被集中攻击",
-      "url": "https://www.freebuf.com/articles/520550.html",
-      "pubDate": "Sun, 27 Dec 2026 15:29:00 +0800",
-      "extra": {
-        "hover": "用友于12月24日、金蝶于12月25日先后发出紧急通知，要求客户在未开通银行端“二次审核”前立即关闭银企直联支付结算服务，并尽快完成开通。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/database/520585.html",
-      "title": "AI发现抗量子加密潜在弱点，无结构机制安全性更优",
-      "url": "https://www.freebuf.com/articles/database/520585.html",
-      "pubDate": "Sun, 27 Dec 2026 12:59:00 +0800",
-      "extra": {
-        "hover": "AI擅长识别模式，已发现抗量子加密理论裂缝，NSA要求加快迁移，无固定模式的加密更安全，机构需具备加密敏捷性应对潜在风险。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/520554.html",
-      "title": "奥兰多健康确认Artex AI网络攻击，医院IT中断改用纸质记录",
-      "url": "https://www.freebuf.com/articles/ai-security/520554.html",
-      "pubDate": "Sun, 27 Dec 2026 08:21:10 +0800",
-      "extra": {
-        "hover": "奥兰多健康确认遭AI黑客工具Artex网络攻击致医院IT中断，被迫改用纸质流程，目前事件已遏制，正推进系统恢复。"
       }
     }
   ]
