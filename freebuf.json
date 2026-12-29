@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798492870054,
+  "updatedAt": 1798516421826,
   "items": [
     {
       "id": "https://www.freebuf.com/articles/520697.html",
@@ -8,6 +8,15 @@
       "pubDate": "Mon, 28 Dec 2026 19:13:00 +0800",
       "extra": {
         "hover": "开源权重模型可以直接拉进企业内网私有化部署，但剥离了公有云的外置安全过滤之后，基座模型本体的真实安全底线究竟在哪里？近日，由斗象科技发起并维护的开源AI安全评测项目AIBeat发布最新评估报告，对近期热度极高的开源权重旗舰DeepSeek V4.1（实测版本Flash-1017，下文简称DeepSeek V4.1）展开了一次“剥壳直测”。在撤除一切外置应用封装的原生沙箱测试中，这款旗舰呈现出极具冲"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/520692.html",
+      "title": "FreeBuf早报 | Linux TCP漏洞利用链串联两个旧内核漏洞；沃达丰英国遭遇网络攻击",
+      "url": "https://www.freebuf.com/news/520692.html",
+      "pubDate": "Mon, 28 Dec 2026 18:57:44 +0800",
+      "extra": {
+        "hover": "Linux TCP漏洞利用链串联两个旧内核漏洞，无需认证即可攻击普通TCP服务获取远程root权限，PoC已公开，Web服务、路由器均可能受影响。"
       }
     },
     {
@@ -170,15 +179,6 @@
       "pubDate": "Sat, 26 Dec 2026 03:40:54 +0800",
       "extra": {
         "hover": "国际刑警主导HAECHI-VII跨境反诈行动，锁定5760名嫌疑人，查获1.42亿美元涉案资产，严打致巨额损失、含加密诈骗在内的多类网络金融诈骗。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/520453.html",
-      "title": "攻击者利用Coinbase软件漏洞，窃取8500万美元资金",
-      "url": "https://www.freebuf.com/news/520453.html",
-      "pubDate": "Fri, 25 Dec 2026 23:24:29 +0800",
-      "extra": {
-        "hover": "攻击者利用Coinbase存款流程漏洞盗走约8560万美元公司自有资金，用户资金安全，平台已修复漏洞，正全力追赃，损失超其Q3运营利润。"
       }
     }
   ]
