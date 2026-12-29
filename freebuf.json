@@ -1,6 +1,69 @@
 {
-  "updatedAt": 1798516421826,
+  "updatedAt": 1798545595352,
   "items": [
+    {
+      "id": "https://www.freebuf.com/news/520846.html",
+      "title": "PaperCut发布紧急补丁，攻击者串联最多4个漏洞实现远程代码执行",
+      "url": "https://www.freebuf.com/news/520846.html",
+      "pubDate": "Tue, 29 Dec 2026 09:06:54 +0800",
+      "extra": {
+        "hover": "PaperCut推送紧急安全补丁，攻击者可串联最多4个漏洞实现远程代码执行，已现少量定向攻击，仅打补丁无法修复已发生的入侵，需尽快升级排查。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/520843.html",
+      "title": "安全团队为AI设定目标而非任务，重塑网络防御响应节奏",
+      "url": "https://www.freebuf.com/articles/ai-security/520843.html",
+      "pubDate": "Tue, 29 Dec 2026 08:48:00 +0800",
+      "extra": {
+        "hover": "凌晨2点攻击者靠AI20分钟无需碰键盘即可攻入内网，任务型AI存在响应时差，防御方需落地目标型AI跟上攻防节奏。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/520857.html",
+      "title": "安装量超1.01亿次的PHP库存高危漏洞，可致应用接受伪造签名XML文档",
+      "url": "https://www.freebuf.com/news/520857.html",
+      "pubDate": "Tue, 29 Dec 2026 05:21:02 +0800",
+      "extra": {
+        "hover": "安装量超1.01亿次的PHP xmlseclibs库曝高危漏洞，可致应用接受伪造签名XML文档，官方已发修复补丁，请相关用户及时升级排查。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/520795.html",
+      "title": "黑客入侵Ansible Galaxy工作流注册表，0Day漏洞致服务下线",
+      "url": "https://www.freebuf.com/news/520795.html",
+      "pubDate": "Tue, 29 Dec 2026 01:19:53 +0800",
+      "extra": {
+        "hover": "黑客利用0Day漏洞入侵Ansible Galaxy自动化工作流注册表，红帽紧急下线服务，恶意组件可继承高权限流入企业生产环境引发高危风险。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/520755.html",
+      "title": "攻击者利用React2Shell窃取LiteLLM主密钥，创建百万美元额度虚拟密钥",
+      "url": "https://www.freebuf.com/articles/ai-security/520755.html",
+      "pubDate": "Mon, 28 Dec 2026 21:57:40 +0800",
+      "extra": {
+        "hover": "攻击者针对LiteLLM等AI网关发起多类攻击，窃取凭证、伪造百万美元额度密钥，企图接管云账户，AI网关已成高价值攻击目标。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/development/520756.html",
+      "title": "CryRaster在npm包SVG中藏64MB安装包，投递CryBound RAT",
+      "url": "https://www.freebuf.com/articles/development/520756.html",
+      "pubDate": "Mon, 28 Dec 2026 21:34:50 +0800",
+      "extra": {
+        "hover": "CryRaster借npm包拆分藏恶意载荷投递窃密RAT，多开源项目CI遭入侵密钥泄露，中招可致账号、加密资产失窃，需警惕供应链风险。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/520753.html",
+      "title": "谷歌禁止Gemini用于破解加密，跟进OpenAI、Anthropic同类政策",
+      "url": "https://www.freebuf.com/articles/ai-security/520753.html",
+      "pubDate": "Mon, 28 Dec 2026 21:17:05 +0800",
+      "extra": {
+        "hover": "谷歌跟进OpenAI、Anthropic为Gemini增设防护，禁止用其破解加密，防范AI威胁互联网加密安全，产业正加速后量子密码迁移。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/articles/520697.html",
       "title": "我们用16套开源基准，测出DeepSeek V4.1等7款模型的真实安全底线",
@@ -74,6 +137,15 @@
       }
     },
     {
+      "id": "https://www.freebuf.com/articles/defense/520566.html",
+      "title": "别急着让 AI Agent 上红队：先看它在日志里“计划一套、执行一套”的毛病",
+      "url": "https://www.freebuf.com/articles/defense/520566.html",
+      "pubDate": "Sun, 27 Dec 2026 22:27:52 +0800",
+      "extra": {
+        "hover": "别急着让 AI Agent 上红队。不是说它不能干，而是说在让它自主写入之前，得先看清楚它的“计划”和“执行”在日志里是什么关系。"
+      }
+    },
+    {
       "id": "https://www.freebuf.com/articles/database/520589.html",
       "title": "沃达丰英国遭遇网络攻击，已联系2.5万名受影响客户",
       "url": "https://www.freebuf.com/articles/database/520589.html",
@@ -107,78 +179,6 @@
       "pubDate": "Sun, 27 Dec 2026 08:21:10 +0800",
       "extra": {
         "hover": "奥兰多健康确认遭AI黑客工具Artex网络攻击致医院IT中断，被迫改用纸质流程，目前事件已遏制，正推进系统恢复。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/520547.html",
-      "title": "攻击者在Hugging Face上传恶意模型，瞄准云服务器及敏感凭证",
-      "url": "https://www.freebuf.com/articles/ai-security/520547.html",
-      "pubDate": "Sun, 27 Dec 2026 05:50:22 +0800",
-      "extra": {
-        "hover": "警惕！Hugging Face现超40个恶意AI模型仓库，可在推理前执行恶意代码、窃取云凭证、探测内网，云侧AI部署需防范相关风险。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/520529.html",
-      "title": "AI驱动网络攻击波及国内超50家支付企业，操纵系统转账造成巨额资金损失",
-      "url": "https://www.freebuf.com/articles/ai-security/520529.html",
-      "pubDate": "Sun, 27 Dec 2026 00:02:40 +0800",
-      "extra": {
-        "hover": "超50家国内支付企业遭AI驱动网络攻击，攻击者篡改代码操纵转账，单家损失达数百万元，相关软件厂商已紧急发布防护指引。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/system/520516.html",
-      "title": "Linux TCP漏洞利用链串联两个旧内核漏洞，可无认证获取远程root权限",
-      "url": "https://www.freebuf.com/articles/system/520516.html",
-      "pubDate": "Sat, 26 Dec 2026 18:02:12 +0800",
-      "extra": {
-        "hover": "Linux TCP漏洞利用链串联两个旧内核漏洞，无需认证即可攻击普通TCP服务获取远程root权限，PoC已公开，Web服务、路由器均可能受影响。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/database/520483.html",
-      "title": "Nexi确认发生数据泄露，4.2万笔交易卡数据及CVV被盗",
-      "url": "https://www.freebuf.com/articles/database/520483.html",
-      "pubDate": "Sat, 26 Dec 2026 13:22:23 +0800",
-      "extra": {
-        "hover": "意大利支付集团Nexi确认发生数据泄露，约4.2万笔交易的支付卡数据被盗，部分含CVV，极易引发盗刷，已启动应急措施并提醒用户核查异常交易。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/520524.html",
-      "title": "仅5小时完成全套入侵！AI进攻框架AOF实战爆发，CVE‑2026‑142748漏洞被AI批量武器化",
-      "url": "https://www.freebuf.com/articles/520524.html",
-      "pubDate": "Sat, 26 Dec 2026 11:59:26 +0800",
-      "extra": {
-        "hover": "AI黑客实战：提示词驱动AI利用.NET高危RCE，5小时完成入侵、横向与窃密。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/520498.html",
-      "title": "中国网络安全行业，需要一批新的公司",
-      "url": "https://www.freebuf.com/articles/520498.html",
-      "pubDate": "Sat, 26 Dec 2026 11:32:17 +0800",
-      "extra": {
-        "hover": "2027年网安行业洗牌：传统模式难以为继，AI转型若只加助手必败，四类团队有望重构产品。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/system/520463.html",
-      "title": "CVE-2026-159651：Google发现Anacron隐藏root后门，潜伏源码长达一年",
-      "url": "https://www.freebuf.com/articles/system/520463.html",
-      "pubDate": "Sat, 26 Dec 2026 07:40:51 +0800",
-      "extra": {
-        "hover": "Google披露CVE-2026-159651：Linux Anacron暗藏潜伏一年的root后门，低权限即可提权，官方已修复，受影响用户需尽快升级排查。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/520452.html",
-      "title": "国际刑警主导跨境反诈联合行动，查获1.42亿美元锁定5760名嫌疑人",
-      "url": "https://www.freebuf.com/news/520452.html",
-      "pubDate": "Sat, 26 Dec 2026 03:40:54 +0800",
-      "extra": {
-        "hover": "国际刑警主导HAECHI-VII跨境反诈行动，锁定5760名嫌疑人，查获1.42亿美元涉案资产，严打致巨额损失、含加密诈骗在内的多类网络金融诈骗。"
       }
     }
   ]
