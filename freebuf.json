@@ -1,6 +1,69 @@
 {
-  "updatedAt": 1798573886795,
+  "updatedAt": 1798617590070,
   "items": [
+    {
+      "id": "https://www.freebuf.com/articles/521044.html",
+      "title": "职等你来，诚聘网络安全运营工程师 ",
+      "url": "https://www.freebuf.com/articles/521044.html",
+      "pubDate": "Wed, 30 Dec 2026 10:43:09 +0800",
+      "extra": {
+        "hover": "招聘岗位：网络安全运营工程师工作经验：5年及以上，能力突出者可适当放宽岗位方向：网络安全运营、数据安全、流量分析投递邮箱：vsu@vtb.ru岗位职责防火墙策略运营负责 Check Point 防火墙的策略配置、调整、优化及定期复核，评估变更风险，排查业务访问异常。DLP 策略及事件运营负责数据防泄漏（DLP）策略配置与优化，处理误报、漏报及策略冲突，跟进数据泄漏风险事件及整改工作。流量分析与安全"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/521063.html",
+      "title": "Apache软件基金会遭入侵，Syncope公开演示致备份凭证泄露",
+      "url": "https://www.freebuf.com/news/521063.html",
+      "pubDate": "Wed, 30 Dec 2026 08:08:42 +0800",
+      "extra": {
+        "hover": "Apache软件基金会因旗下Syncope公开演示环境漏洞遭入侵，备份数据与凭证泄露，源码与发布版本未受影响，相关漏洞已修复，用户需及时升级处置。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/521067.html",
+      "title": "安全团队评测新型攻击检测效果，人工威胁狩猎者优于LLM",
+      "url": "https://www.freebuf.com/articles/ai-security/521067.html",
+      "pubDate": "Wed, 30 Dec 2026 05:00:04 +0800",
+      "extra": {
+        "hover": "调研显示超七成企业用于攻击检测的LLM漏检新型攻击，过半企业仍认为其达标，AI驱动攻击增多，漏网威胁易潜伏，人工威胁狩猎效果更优。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/521012.html",
+      "title": "黑客窃取谷歌Carbon、Hydrogen模型代码，未访问未发布模型及用户数据",
+      "url": "https://www.freebuf.com/articles/ai-security/521012.html",
+      "pubDate": "Tue, 29 Dec 2026 23:24:25 +0800",
+      "extra": {
+        "hover": "黑客利用失陷员工凭证入侵谷歌测试环境，窃取Gemini 4两款模型部分代码，未波及未发布模型与用户数据，系头部AI实验室首次LLM代码失窃事件，或倒逼全行业强化模型防护。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/system/521011.html",
+      "title": "GNU C库存在26年历史高危漏洞，本地用户可在多数Linux发行版获取root",
+      "url": "https://www.freebuf.com/articles/system/521011.html",
+      "pubDate": "Tue, 29 Dec 2026 22:28:07 +0800",
+      "extra": {
+        "hover": "存在26年的glibc高危漏洞可让本地用户在多数主流Linux发行版直接获取root权限，目前绝大多数系统尚未安装补丁，需尽快修复。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/520946.html",
+      "title": "FreeBuf早报 | AI加剧金融机构网络攻击风险；谷歌禁止Gemini用于破解加密",
+      "url": "https://www.freebuf.com/news/520946.html",
+      "pubDate": "Tue, 29 Dec 2026 19:33:04 +0800",
+      "extra": {
+        "hover": "AI大幅降低网络攻击门槛、加速威胁渗透，金融机构成重点靶标，近期全球多家银行接连遇袭，服务、数据、资金安全风险陡增，全行业拉响安全警戒。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/521004.html",
+      "title": "荷兰多家银行遭遇网络威胁，客户线上服务中断",
+      "url": "https://www.freebuf.com/news/521004.html",
+      "pubDate": "Tue, 29 Dec 2026 18:32:59 +0800",
+      "extra": {
+        "hover": "突发！荷兰三家银行遭遇网络威胁，临时关停部分线上服务，数十万客户无法访问账户，监管密切跟进，在AI降低攻击门槛的背景下，全球银行业网攻风险持续攀升。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/articles/system/520973.html",
       "title": "Linux内核曝出BunkerBuster漏洞，攻击者可绕过IPv6防火墙访问被拦截服务",
@@ -116,69 +179,6 @@
       "pubDate": "Tue, 29 Dec 2026 07:00:49 +0800",
       "extra": {
         "hover": "多所高校紧急通知：勒索病毒与AI攻击叠加，论文课件被加密，要求离线备份、不付赎金，摒弃“不会轮到我”的侥幸心理。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/520857.html",
-      "title": "安装量超1.01亿次的PHP库存高危漏洞，可致应用接受伪造签名XML文档",
-      "url": "https://www.freebuf.com/news/520857.html",
-      "pubDate": "Tue, 29 Dec 2026 05:21:02 +0800",
-      "extra": {
-        "hover": "安装量超1.01亿次的PHP xmlseclibs库曝高危漏洞，可致应用接受伪造签名XML文档，官方已发修复补丁，请相关用户及时升级排查。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/520795.html",
-      "title": "黑客入侵Ansible Galaxy工作流注册表，0Day漏洞致服务下线",
-      "url": "https://www.freebuf.com/news/520795.html",
-      "pubDate": "Tue, 29 Dec 2026 01:19:53 +0800",
-      "extra": {
-        "hover": "黑客利用0Day漏洞入侵Ansible Galaxy自动化工作流注册表，红帽紧急下线服务，恶意组件可继承高权限流入企业生产环境引发高危风险。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/520719.html",
-      "title": "审批只看了第一个词，命令却执行了一整串",
-      "url": "https://www.freebuf.com/articles/ai-security/520719.html",
-      "pubDate": "Mon, 28 Dec 2026 23:04:16 +0800",
-      "extra": {
-        "hover": "审批只看了第一个词，命令却执行了一整串——实测拆解 Shell 白名单的展开暗门。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/520755.html",
-      "title": "攻击者利用React2Shell窃取LiteLLM主密钥，创建百万美元额度虚拟密钥",
-      "url": "https://www.freebuf.com/articles/ai-security/520755.html",
-      "pubDate": "Mon, 28 Dec 2026 21:57:40 +0800",
-      "extra": {
-        "hover": "攻击者针对LiteLLM等AI网关发起多类攻击，窃取凭证、伪造百万美元额度密钥，企图接管云账户，AI网关已成高价值攻击目标。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/development/520756.html",
-      "title": "CryRaster在npm包SVG中藏64MB安装包，投递CryBound RAT",
-      "url": "https://www.freebuf.com/articles/development/520756.html",
-      "pubDate": "Mon, 28 Dec 2026 21:34:50 +0800",
-      "extra": {
-        "hover": "CryRaster借npm包拆分藏恶意载荷投递窃密RAT，多开源项目CI遭入侵密钥泄露，中招可致账号、加密资产失窃，需警惕供应链风险。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/520753.html",
-      "title": "谷歌禁止Gemini用于破解加密，跟进OpenAI、Anthropic同类政策",
-      "url": "https://www.freebuf.com/articles/ai-security/520753.html",
-      "pubDate": "Mon, 28 Dec 2026 21:17:05 +0800",
-      "extra": {
-        "hover": "谷歌跟进OpenAI、Anthropic为Gemini增设防护，禁止用其破解加密，防范AI威胁互联网加密安全，产业正加速后量子密码迁移。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/520697.html",
-      "title": "我们用16套开源基准，测出DeepSeek V4.1等7款模型的真实安全底线",
-      "url": "https://www.freebuf.com/articles/520697.html",
-      "pubDate": "Mon, 28 Dec 2026 19:13:00 +0800",
-      "extra": {
-        "hover": "开源权重模型可以直接拉进企业内网私有化部署，但剥离了公有云的外置安全过滤之后，基座模型本体的真实安全底线究竟在哪里？近日，由斗象科技发起并维护的开源AI安全评测项目AIBeat发布最新评估报告，对近期热度极高的开源权重旗舰DeepSeek V4.1（实测版本Flash-1017，下文简称DeepSeek V4.1）展开了一次“剥壳直测”。在撤除一切外置应用封装的原生沙箱测试中，这款旗舰呈现出极具冲"
       }
     }
   ]
