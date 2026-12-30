@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798646260994,
+  "updatedAt": 1798667692584,
   "items": [
     {
       "id": "https://www.freebuf.com/articles/ics-articles/521136.html",
@@ -101,6 +101,15 @@
       }
     },
     {
+      "id": "https://www.freebuf.com/articles/521066.html",
+      "title": "AI 攻击来势汹汹，我们吃完散伙饭，安全团队减半",
+      "url": "https://www.freebuf.com/articles/521066.html",
+      "pubDate": "Wed, 30 Dec 2026 11:35:41 +0800",
+      "extra": {
+        "hover": "AI攻击凌晨三小时完成转账，安全团队却吃散伙饭，防御战线变短，人手减半被迫被动救火。"
+      }
+    },
+    {
       "id": "https://www.freebuf.com/articles/521044.html",
       "title": "职等你来，诚聘网络安全运营工程师 ",
       "url": "https://www.freebuf.com/articles/521044.html",
@@ -170,15 +179,6 @@
       "pubDate": "Wed, 30 Dec 2026 07:11:54 +0800",
       "extra": {
         "hover": "ARTEX AI黑客工具支持长期网络攻击，可跨会话留存攻击进度，无需从头开始，最快3小时即可获取目标系统特权访问，FBI已发布风险警告。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/521067.html",
-      "title": "安全团队评测新型攻击检测效果，人工威胁狩猎者优于LLM",
-      "url": "https://www.freebuf.com/articles/ai-security/521067.html",
-      "pubDate": "Wed, 30 Dec 2026 05:00:04 +0800",
-      "extra": {
-        "hover": "调研显示超七成企业用于攻击检测的LLM漏检新型攻击，过半企业仍认为其达标，AI驱动攻击增多，漏网威胁易潜伏，人工威胁狩猎效果更优。"
       }
     }
   ]
