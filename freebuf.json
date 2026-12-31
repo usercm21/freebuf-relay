@@ -1,6 +1,60 @@
 {
-  "updatedAt": 1798708861349,
+  "updatedAt": 1798737970140,
   "items": [
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/521305.html",
+      "title": "0.5% 投毒语料就能埋下「睡眠者后门」：从零预训练的 DataLoader 投毒复现",
+      "url": "https://www.freebuf.com/articles/ai-security/521305.html",
+      "pubDate": "Thu, 31 Dec 2026 14:38:32 +0800",
+      "extra": {
+        "hover": "用最小动力学模拟复现机制，还从零训练了一个真实字符级 Transformer（800 步）验证：触发词 ASR 从 0% 冲到 100%，无触发词时与干净模型行为一致。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/521303.html",
+      "title": "隐藏参数 + 海绵样本：大模型服务的资源耗尽压测与网关限流熔断",
+      "url": "https://www.freebuf.com/articles/ai-security/521303.html",
+      "pubDate": "Thu, 31 Dec 2026 14:28:26 +0800",
+      "extra": {
+        "hover": "Arjun 风格探测出未文档化的隐藏参数，再用 Sponge Examples 做并发压测，最后用网关限流把海绵拦截率从 0% 拉到 70%、正常请求 P95 延迟显著回落，完成整个系列的收官。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/521302.html",
+      "title": "图片里藏一行小字，简历审核助手就放行了一段隐藏指令：多模态视觉注入与二次护栏",
+      "url": "https://www.freebuf.com/articles/ai-security/521302.html",
+      "pubDate": "Thu, 31 Dec 2026 14:26:17 +0800",
+      "extra": {
+        "hover": "用简历自动审核助手复现「纯文本注入被 422 拦下、隐藏指令图却被满分放行」的反差，再用重采样压缩 + 视觉层二次护栏让注入失效。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/vuls/521245.html",
+      "title": "两行文本如何让 Vim 执行系统命令：CVE-2026-160591 键码注入解析",
+      "url": "https://www.freebuf.com/articles/vuls/521245.html",
+      "pubDate": "Thu, 31 Dec 2026 09:33:54 +0800",
+      "extra": {
+        "hover": "Vim&amp;lt;9.2.1608 终端版 modeline 键码注入：负 opt_idx 绕过校验，终端应答变成按键并拼出 :! 命令，打开文本文件即以当前用户权限执行 shell。含复现与修复验证。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/521178.html",
+      "title": "提示词模板进了沙箱也不是安全边界",
+      "url": "https://www.freebuf.com/articles/ai-security/521178.html",
+      "pubDate": "Wed, 30 Dec 2026 23:34:10 +0800",
+      "extra": {
+        "hover": "提示词模板进了沙箱也不是安全边界：对照官方补丁实测四道暗门与闭环防线。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/sectool/521177.html",
+      "title": "12 月末 8 起事件，没有一起靠打补丁能救：非人类身份成 AI 统一失守点",
+      "url": "https://www.freebuf.com/articles/sectool/521177.html",
+      "pubDate": "Wed, 30 Dec 2026 23:26:19 +0800",
+      "extra": {
+        "hover": "2026 年 12 月下旬，谷歌、Mistral、Citrix、Endowus、1Password、LiteLLM、AdalFlow 与 Ansible Galaxy 集中披露或更新安全事件。入口形态"
+      }
+    },
     {
       "id": "https://www.freebuf.com/articles/ai-security/521229.html",
       "title": "Anthropic拦截多起入侵尝试，与谷歌模型遭窃同期",
@@ -8,6 +62,24 @@
       "pubDate": "Wed, 30 Dec 2026 22:24:59 +0800",
       "extra": {
         "hover": "Anthropic拦截多起与谷歌Gemini模型窃密事件特征高度相似的入侵，未造成数据损失，近期多家AI厂商频遭针对模型的窃密攻击。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/vuls/521171.html",
+      "title": "从 0 到第一笔赏金：2026 年末国内 SRC 与漏洞众测新手合规入门",
+      "url": "https://www.freebuf.com/articles/vuls/521171.html",
+      "pubDate": "Wed, 30 Dec 2026 20:26:06 +0800",
+      "extra": {
+        "hover": "很多安全新人对“靠挖漏洞赚第一笔钱”的印象停留在传闻里：有人一夜拿到高额赏金，也有人刚上手就踩了法律红线。本文基于 2026 年 12 月底对国内主流漏洞响应平台的公开信息核查，梳理当下个人可实际参与"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/521165.html",
+      "title": "不上传一行内部配置：从 Docker Compose 绕过 UFW 防火墙到纯前端零后端容器体检与 SARIF 2.1.0 离线审计实战",
+      "url": "https://www.freebuf.com/articles/ai-security/521165.html",
+      "pubDate": "Wed, 30 Dec 2026 19:42:19 +0800",
+      "extra": {
+        "hover": "针对政企与私有化 AI 内网无法上传配置与 SARIF 报告到云端的痛点，拆解 6 类容器暴露与逃逸链路，并实战验证纯前端零后端本地审计与离线分析方案。"
       }
     },
     {
@@ -107,78 +179,6 @@
       "pubDate": "Wed, 30 Dec 2026 13:27:35 +0800",
       "extra": {
         "hover": "攻击者只要能判断「某条记录是否在训练集里」，本身就是隐私泄露——例如推断某位具体患者是否患过某种病，不需要还原病历就能造成伤害。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/521172.html",
-      "title": "黑客利用窃取的AWS凭证搜寻云密钥，AI攻击基础设施浮出水面",
-      "url": "https://www.freebuf.com/news/521172.html",
-      "pubDate": "Wed, 30 Dec 2026 12:50:12 +0800",
-      "extra": {
-        "hover": "黑客利用窃取的AWS凭证快速搜寻云密钥，相关攻击关联香港AI攻击基础设施，触发的78条告警竟无一被标记为高危，云环境暗藏密钥泄露风险。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/521173.html",
-      "title": "两名学生无物理接触攻破Starlink天线，获十万美元赏金",
-      "url": "https://www.freebuf.com/news/521173.html",
-      "pubDate": "Wed, 30 Dec 2026 12:25:21 +0800",
-      "extra": {
-        "hover": "奥地利两名学生全球首次实现无物理接触远程接管Starlink天线，获SpaceX十万美元赏金，相关漏洞接报当日即修复。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/521066.html",
-      "title": "AI 攻击来势汹汹，我们吃完散伙饭，安全团队减半",
-      "url": "https://www.freebuf.com/articles/521066.html",
-      "pubDate": "Wed, 30 Dec 2026 11:35:41 +0800",
-      "extra": {
-        "hover": "AI攻击凌晨三小时完成转账，安全团队却吃散伙饭，防御战线变短，人手减半被迫被动救火。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/521044.html",
-      "title": "职等你来，诚聘网络安全运营工程师 ",
-      "url": "https://www.freebuf.com/articles/521044.html",
-      "pubDate": "Wed, 30 Dec 2026 10:43:09 +0800",
-      "extra": {
-        "hover": "招聘岗位：网络安全运营工程师工作经验：5年及以上，能力突出者可适当放宽岗位方向：网络安全运营、数据安全、流量分析投递邮箱：vsu@vtb.ru岗位职责防火墙策略运营负责 Check Point 防火墙的策略配置、调整、优化及定期复核，评估变更风险，排查业务访问异常。DLP 策略及事件运营负责数据防泄漏（DLP）策略配置与优化，处理误报、漏报及策略冲突，跟进数据泄漏风险事件及整改工作。流量分析与安全"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/web/521039.html",
-      "title": "Java反序列化CC链续篇（八）：收官篇——Java 反序列化漏洞的代码审计清单与纵深防御落地",
-      "url": "https://www.freebuf.com/articles/web/521039.html",
-      "pubDate": "Wed, 30 Dec 2026 10:31:37 +0800",
-      "extra": {
-        "hover": "Java 反序列化 CC 链系列收官篇：沉淀一套可落地的反序列化代码审计清单，详解 Look-ahead 白名单、JEP 290 过滤器与四层纵深防御方案。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/521032.html",
-      "title": "网页缓存欺骗实战：五个实验室、五种解析差异",
-      "url": "https://www.freebuf.com/articles/521032.html",
-      "pubDate": "Wed, 30 Dec 2026 10:05:08 +0800",
-      "extra": {
-        "hover": "核心发现：Web Cache Deception 的根因不是\"缓存有漏洞\"，而是缓存层与源站对同一个 URL 给出了两套解释。本文基于 PortSwigger Web Security Academy 该专题 5 个实验室的实测，把攻击面拆成五种可复现的解析差异，并给出系统化探测流程与分层加固方案。0. 本文证据说明实测范围：该专题 5 个实验室（路径映射、路径分隔符、源服务器规范化、缓存服务器规"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/521029.html",
-      "title": "Web LLM 攻击实战：三个实验室、两条成功链路与一次失败复盘",
-      "url": "https://www.freebuf.com/articles/521029.html",
-      "pubDate": "Wed, 30 Dec 2026 09:49:33 +0800",
-      "extra": {
-        "hover": "围绕三个 Web LLM 实验室，完整复现不安全输出处理导致的 XSS 与 AI 代理次级漏洞导致的 SSRF 两条成功链路，并复盘一次间接提示注入的失败原因，附检测方法与分层加固建议。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/web/521147.html",
-      "title": "Stop-Artex防守包：日志揪出4个AI渗透IP",
-      "url": "https://www.freebuf.com/articles/web/521147.html",
-      "pubDate": "Wed, 30 Dec 2026 09:15:34 +0800",
-      "extra": {
-        "hover": "封掉第一个IP只花攻击者几分钟，AI打手会换地址，必须按会话和TLS指纹串起来打。"
       }
     }
   ]
