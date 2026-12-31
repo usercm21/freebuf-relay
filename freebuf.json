@@ -1,6 +1,15 @@
 {
-  "updatedAt": 1798682918424,
+  "updatedAt": 1798708861349,
   "items": [
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/521229.html",
+      "title": "Anthropic拦截多起入侵尝试，与谷歌模型遭窃同期",
+      "url": "https://www.freebuf.com/articles/ai-security/521229.html",
+      "pubDate": "Wed, 30 Dec 2026 22:24:59 +0800",
+      "extra": {
+        "hover": "Anthropic拦截多起与谷歌Gemini模型窃密事件特征高度相似的入侵，未造成数据损失，近期多家AI厂商频遭针对模型的窃密攻击。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/news/521159.html",
       "title": "FreeBuf早报 | 黑客窃取谷歌Carbon、Hydrogen模型代码；开源监控工具Cacti曝出严重0Day漏洞",
@@ -35,6 +44,15 @@
       "pubDate": "Wed, 30 Dec 2026 15:42:54 +0800",
       "extra": {
         "hover": "沙箱里关着的不再是静态应用代码，而是能够根据沙箱响应自适应调整探测策略的推理者。过去关于沙箱的评估范式，需要重新审视。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/521176.html",
+      "title": "2026年网络犯罪规模再破纪录，已形成全球化运作产业",
+      "url": "https://www.freebuf.com/news/521176.html",
+      "pubDate": "Wed, 30 Dec 2026 14:40:47 +0800",
+      "extra": {
+        "hover": "2026年网络犯罪已形成全球化产业，规模屡破纪录，损失同比涨26%，漏洞利用量涨近7倍，勒索、AI诈骗等威胁激增，安全形势严峻。"
       }
     },
     {
@@ -161,24 +179,6 @@
       "pubDate": "Wed, 30 Dec 2026 09:15:34 +0800",
       "extra": {
         "hover": "封掉第一个IP只花攻击者几分钟，AI打手会换地址，必须按会话和TLS指纹串起来打。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/521128.html",
-      "title": "Jio Payments Bank确认网络安全事件，17分钟内被转走3630万卢比",
-      "url": "https://www.freebuf.com/news/521128.html",
-      "pubDate": "Wed, 30 Dec 2026 08:19:59 +0800",
-      "extra": {
-        "hover": "Jio Payments Bank确认供应商系统遭网络入侵，17分钟内被转走3630万卢比，警方已冻结部分涉案资金，事件已上报监管。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/521063.html",
-      "title": "Apache软件基金会遭入侵，Syncope公开演示致备份凭证泄露",
-      "url": "https://www.freebuf.com/news/521063.html",
-      "pubDate": "Wed, 30 Dec 2026 08:08:42 +0800",
-      "extra": {
-        "hover": "Apache软件基金会因旗下Syncope公开演示环境漏洞遭入侵，备份数据与凭证泄露，源码与发布版本未受影响，相关漏洞已修复，用户需及时升级处置。"
       }
     }
   ]
