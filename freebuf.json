@@ -1,6 +1,15 @@
 {
-  "updatedAt": 1798667692584,
+  "updatedAt": 1798682918424,
   "items": [
+    {
+      "id": "https://www.freebuf.com/news/521159.html",
+      "title": "FreeBuf早报 | 黑客窃取谷歌Carbon、Hydrogen模型代码；开源监控工具Cacti曝出严重0Day漏洞",
+      "url": "https://www.freebuf.com/news/521159.html",
+      "pubDate": "Wed, 30 Dec 2026 19:13:07 +0800",
+      "extra": {
+        "hover": "黑客利用失陷员工凭证入侵谷歌测试环境，窃取Gemini 4两款模型部分代码，未波及未发布模型与用户数据，系头部AI实验室首次LLM代码失窃事件，或倒逼全行业强化模型防护。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/articles/ics-articles/521136.html",
       "title": "当可信支付链被突破：2026年银企直联AI辅助攻击事件深度分析",
@@ -170,15 +179,6 @@
       "pubDate": "Wed, 30 Dec 2026 08:08:42 +0800",
       "extra": {
         "hover": "Apache软件基金会因旗下Syncope公开演示环境漏洞遭入侵，备份数据与凭证泄露，源码与发布版本未受影响，相关漏洞已修复，用户需及时升级处置。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/521124.html",
-      "title": "ARTEX AI黑客工具支持长期网络攻击，跨会话无需从头开始",
-      "url": "https://www.freebuf.com/articles/ai-security/521124.html",
-      "pubDate": "Wed, 30 Dec 2026 07:11:54 +0800",
-      "extra": {
-        "hover": "ARTEX AI黑客工具支持长期网络攻击，可跨会话留存攻击进度，无需从头开始，最快3小时即可获取目标系统特权访问，FBI已发布风险警告。"
       }
     }
   ]
