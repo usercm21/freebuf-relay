@@ -1,6 +1,15 @@
 {
-  "updatedAt": 1798802914618,
+  "updatedAt": 1798829942353,
   "items": [
+    {
+      "id": "https://www.freebuf.com/articles/database/521450.html",
+      "title": "Anthropic误向反欺诈厂商共享数据，涉及Claude用户聊天标题与位置信息",
+      "url": "https://www.freebuf.com/articles/database/521450.html",
+      "pubDate": "Fri, 01 Jan 2027 12:38:49 +0800",
+      "extra": {
+        "hover": "Anthropic误向反欺诈厂商Sift超范围共享Claude用户聊天标题、位置数据，引发隐私担忧，正推进涉事数据删除、审计第三方数据共享情况。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/news/521433.html",
       "title": "黑客入侵福昕，利用窃取凭证访问客户Microsoft Entra ID应用",
@@ -170,15 +179,6 @@
       "pubDate": "Wed, 30 Dec 2026 13:37:43 +0800",
       "extra": {
         "hover": "用Gitleaks / Trivy / Checkov 风格扫描一份虚构缺陷项目，审计出 19 项 findings，再按 OWASP SAMM 逐级整改到 0，补全整个靶场系列最底层的「地基」视角。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/521081.html",
-      "title": "从非官方渠道下载一个 .pkl 就等于执行任意代码：模型供应链 RCE 与 Safetensors 迁移",
-      "url": "https://www.freebuf.com/articles/ai-security/521081.html",
-      "pubDate": "Wed, 30 Dec 2026 13:35:28 +0800",
-      "extra": {
-        "hover": "用恶意 .pkl 触发 canary RCE，拆出 BUILD / GLOBAL / REDUCE 三类危险 opcode，再给出「静态扫描 gate + 迁移 Safetensors」的供应链防线。"
       }
     }
   ]
