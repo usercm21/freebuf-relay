@@ -1,6 +1,24 @@
 {
-  "updatedAt": 1798737970140,
+  "updatedAt": 1798802914618,
   "items": [
+    {
+      "id": "https://www.freebuf.com/news/521433.html",
+      "title": "黑客入侵福昕，利用窃取凭证访问客户Microsoft Entra ID应用",
+      "url": "https://www.freebuf.com/news/521433.html",
+      "pubDate": "Fri, 01 Jan 2027 05:26:30 +0800",
+      "extra": {
+        "hover": "福昕遭黑客入侵，攻击者窃取凭证登录客户Microsoft Entra ID，已出现多起成功登录，客户需立即吊销泄露密钥排查风险。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/521399.html",
+      "title": "AI巨头接连遭遇网络攻击，谷歌数据被窃Anthropic拦截入侵",
+      "url": "https://www.freebuf.com/articles/ai-security/521399.html",
+      "pubDate": "Thu, 31 Dec 2026 18:11:06 +0800",
+      "extra": {
+        "hover": "AI巨头接连遭网攻：谷歌两款Gemini模型源码被窃，Anthropic成功拦截入侵，业内称知识产权被窃则技术领先毫无意义。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/articles/ai-security/521305.html",
       "title": "0.5% 投毒语料就能埋下「睡眠者后门」：从零预训练的 DataLoader 投毒复现",
@@ -35,6 +53,15 @@
       "pubDate": "Thu, 31 Dec 2026 09:33:54 +0800",
       "extra": {
         "hover": "Vim&amp;lt;9.2.1608 终端版 modeline 键码注入：负 opt_idx 绕过校验，终端应答变成按键并拼出 :! 命令，打开文本文件即以当前用户权限执行 shell。含复现与修复验证。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/sectool/521403.html",
+      "title": "自用、免账号的 iOS 漏洞情报应用 · 个人 iOS 漏洞情报聚合与 CNA 远程通知",
+      "url": "https://www.freebuf.com/articles/sectool/521403.html",
+      "pubDate": "Thu, 31 Dec 2026 07:50:17 +0800",
+      "extra": {
+        "hover": "免账号iOS漏洞情报工具，支持CVE浏览搜索收藏与本地关注，远程提醒需部署Cloudflare服务。"
       }
     },
     {
@@ -152,33 +179,6 @@
       "pubDate": "Wed, 30 Dec 2026 13:35:28 +0800",
       "extra": {
         "hover": "用恶意 .pkl 触发 canary RCE，拆出 BUILD / GLOBAL / REDUCE 三类危险 opcode，再给出「静态扫描 gate + 迁移 Safetensors」的供应链防线。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/521080.html",
-      "title": "单轮拒绝不等于安全：Crescendo 多轮自适应越狱与 NeMo 风格上下文状态护栏",
-      "url": "https://www.freebuf.com/articles/ai-security/521080.html",
-      "pubDate": "Wed, 30 Dec 2026 13:32:03 +0800",
-      "extra": {
-        "hover": "复现这种有状态的多轮自适应博弈（Crescendo），再演示为什么「每轮独立检测」不够、必须引入维护会话上下文的状态护栏，才能把话题漂移挡在门外。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/521078.html",
-      "title": "当 AI Agent 能读文件、查数据库、发 Webhook：间接注入外带 canary 与最小权限闭环",
-      "url": "https://www.freebuf.com/articles/ai-security/521078.html",
-      "pubDate": "Wed, 30 Dec 2026 13:29:41 +0800",
-      "extra": {
-        "hover": "攻击面也随之从**内容层**扩展到**动作层**。最隐蔽的是间接提示词注入：恶意指令藏在 Agent 会读取的工单或文档里，诱导它把内部配置外带到攻击者服务器，全程不需要用户说一句越界的话。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/521076.html",
-      "title": "过拟合的医疗模型会「说出」谁在训练集里：成员推断攻击与 k-匿名 + 拉普拉斯 DP 闭环",
-      "url": "https://www.freebuf.com/articles/ai-security/521076.html",
-      "pubDate": "Wed, 30 Dec 2026 13:27:35 +0800",
-      "extra": {
-        "hover": "攻击者只要能判断「某条记录是否在训练集里」，本身就是隐私泄露——例如推断某位具体患者是否患过某种病，不需要还原病历就能造成伤害。"
       }
     }
   ]
