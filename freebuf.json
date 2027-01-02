@@ -1,6 +1,42 @@
 {
-  "updatedAt": 1798829942353,
+  "updatedAt": 1798873380128,
   "items": [
+    {
+      "id": "https://www.freebuf.com/news/521486.html",
+      "title": "新型d0wnp0ur漏洞利用工具包攻击iOS 27用户，通过被黑网站传播无需交互",
+      "url": "https://www.freebuf.com/news/521486.html",
+      "pubDate": "Sat, 02 Jan 2027 07:22:58 +0800",
+      "extra": {
+        "hover": "新型d0wnp0ur漏洞利用工具包针对iOS27，通过被黑网页发起无交互攻击，漏洞公开仅14小时即被武器化，可窃取钥匙串等核心敏感数据，用户需尽快升级系统防范。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/521487.html",
+      "title": "米其林确认遭遇网络安全事件，隔离IT系统，服务面临中断风险",
+      "url": "https://www.freebuf.com/news/521487.html",
+      "pubDate": "Sat, 02 Jan 2027 03:29:43 +0800",
+      "extra": {
+        "hover": "2027年1月米其林确认遭遇网络安全事件，已隔离受影响IT系统，暂未披露攻击细节，相关服务存在中断风险，恢复暂无明确时间表。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/521479.html",
+      "title": "新型IoT僵尸网络Linux/VC2现身，整合DDoS、代理滥用与远程控制能力",
+      "url": "https://www.freebuf.com/news/521479.html",
+      "pubDate": "Fri, 01 Jan 2027 18:53:42 +0800",
+      "extra": {
+        "hover": "新型Linux/VC2 IoT僵尸网络整合DDoS、代理滥用、远控能力，常规清除手段失效，可快速集成新漏洞，严重威胁Linux联网设备安全。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/news/521478.html",
+      "title": "朝鲜靠网络犯罪创收，支撑国家财政开支",
+      "url": "https://www.freebuf.com/news/521478.html",
+      "pubDate": "Fri, 01 Jan 2027 16:59:54 +0800",
+      "extra": {
+        "hover": "朝鲜军方主导开展加密货币盗窃、虚假身份远程务工等网络犯罪，年盗窃金额占全球加密货币失窃总额八成以上，非法收入支撑国家财政与核导项目，严重威胁全球网络安全。"
+      }
+    },
     {
       "id": "https://www.freebuf.com/articles/database/521450.html",
       "title": "Anthropic误向反欺诈厂商共享数据，涉及Claude用户聊天标题与位置信息",
@@ -17,6 +53,15 @@
       "pubDate": "Fri, 01 Jan 2027 05:26:30 +0800",
       "extra": {
         "hover": "福昕遭黑客入侵，攻击者窃取凭证登录客户Microsoft Entra ID，已出现多起成功登录，客户需立即吊销泄露密钥排查风险。"
+      }
+    },
+    {
+      "id": "https://www.freebuf.com/articles/ai-security/521477.html",
+      "title": "多方研判2027年成AI反噬之年，行业应对准备明显不足",
+      "url": "https://www.freebuf.com/articles/ai-security/521477.html",
+      "pubDate": "Thu, 31 Dec 2026 20:30:56 +0800",
+      "extra": {
+        "hover": "多方研判2027年将成AI反噬之年，Meta高管妄称人类“低能”将过时，监管听证将至，AI攻击频发，全行业应对准备明显不足。"
       }
     },
     {
@@ -134,51 +179,6 @@
       "pubDate": "Wed, 30 Dec 2026 17:50:17 +0800",
       "extra": {
         "hover": "银企直联、ERP、业务逻辑安全、第三方接口、支付授权、攻击链还原、AI辅助攻击、金融网络安全"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/web/521118.html",
-      "title": "实战挖洞实录：从一个工作流 Code 节点，读到服务器 etcpasswd",
-      "url": "https://www.freebuf.com/articles/web/521118.html",
-      "pubDate": "Wed, 30 Dec 2026 16:56:14 +0800",
-      "extra": {
-        "hover": "最近测了一个带工作流编排的平台。画布上能拖一个 Code 节点，写几行 Python，点运行，结果就回到节点输出里。注册也不麻烦，一个邮箱加任意密码就能进。一个能提交代码、服务端执行、还能读回结果的地方，对做安全的人来说，第一反应就是：它到底跑在什么进程里？和平台其它部分共享了什么？后面这条链，就是顺着这两个问题摸出来的：一个只允许读写 node_modules的 Python 代码节点，最后读到"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/web/521110.html",
-      "title": "Agent 沙箱的三层逃逸评估：边界、信任链、隔离语义",
-      "url": "https://www.freebuf.com/articles/web/521110.html",
-      "pubDate": "Wed, 30 Dec 2026 15:42:54 +0800",
-      "extra": {
-        "hover": "沙箱里关着的不再是静态应用代码，而是能够根据沙箱响应自适应调整探测策略的推理者。过去关于沙箱的评估范式，需要重新审视。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/521176.html",
-      "title": "2026年网络犯罪规模再破纪录，已形成全球化运作产业",
-      "url": "https://www.freebuf.com/news/521176.html",
-      "pubDate": "Wed, 30 Dec 2026 14:40:47 +0800",
-      "extra": {
-        "hover": "2026年网络犯罪已形成全球化产业，规模屡破纪录，损失同比涨26%，漏洞利用量涨近7倍，勒索、AI诈骗等威胁激增，安全形势严峻。"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/news/521084.html",
-      "title": "动手之前先过安检：拆解 DeepMind 给 AI 智能体装上的神经符号安全监督员",
-      "url": "https://www.freebuf.com/news/521084.html",
-      "pubDate": "Wed, 30 Dec 2026 14:01:28 +0800",
-      "extra": {
-        "hover": "本文基于 Google DeepMind 于 2026 年 12 月 21 日发布的博客《Bringing real-time security oversight to AI agents》及其公开技术白皮书《A stateful neuro-symbolic security oversight agent for autonomous coding agents》（白皮书标注日期 2026-"
-      }
-    },
-    {
-      "id": "https://www.freebuf.com/articles/ai-security/521082.html",
-      "title": "模型之外，先看看跑模型的地基：AI 基础设施凭据、CVE 与容器逃逸配置审计",
-      "url": "https://www.freebuf.com/articles/ai-security/521082.html",
-      "pubDate": "Wed, 30 Dec 2026 13:37:43 +0800",
-      "extra": {
-        "hover": "用Gitleaks / Trivy / Checkov 风格扫描一份虚构缺陷项目，审计出 19 项 findings，再按 OWASP SAMM 逐级整改到 0，补全整个靶场系列最底层的「地基」视角。"
       }
     }
   ]
